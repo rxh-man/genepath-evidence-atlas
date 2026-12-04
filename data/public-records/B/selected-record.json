@@ -1,0 +1,128 @@
+{
+  "uid": "5042834",
+  "obj_type": "Duplication",
+  "accession": "VCV005042834",
+  "accession_version": "VCV005042834.1",
+  "title": "NM_000277.3(PAH):c.451dup (p.Asp151fs)",
+  "variation_set": [
+    {
+      "measure_id": "5153157",
+      "variation_xrefs": [],
+      "variation_name": "NM_000277.3(PAH):c.451dup (p.Asp151fs)",
+      "cdna_change": "c.451dup",
+      "aliases": [],
+      "variation_loc": [
+        {
+          "status": "current",
+          "assembly_name": "GRCh38",
+          "chr": "12",
+          "band": "12q23.2",
+          "start": "102866653",
+          "stop": "102866654",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "102866653",
+          "display_stop": "102866654",
+          "assembly_acc_ver": "GCF_000001405.38",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        },
+        {
+          "status": "previous",
+          "assembly_name": "GRCh37",
+          "chr": "12",
+          "band": "12q23.2",
+          "start": "103260431",
+          "stop": "103260432",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "103260431",
+          "display_stop": "103260432",
+          "assembly_acc_ver": "GCF_000001405.25",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        }
+      ],
+      "allele_freq_set": [],
+      "variant_type": "Duplication",
+      "canonical_spdi": "NC_000012.12:102866653:C:CC",
+      "common_name": ""
+    }
+  ],
+  "supporting_submissions": {
+    "scv": [
+      "SCV008146126"
+    ],
+    "rcv": [
+      "RCV007130820"
+    ]
+  },
+  "germline_classification": {
+    "description": "Pathogenic",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "criteria provided, single submitter",
+    "fda_recognized_database": "",
+    "trait_set": [
+      {
+        "trait_xrefs": [
+          {
+            "db_source": "Orphanet",
+            "db_id": "716"
+          },
+          {
+            "db_source": "MedGen",
+            "db_id": "C0031485"
+          },
+          {
+            "db_source": "MONDO",
+            "db_id": "MONDO:0009861"
+          },
+          {
+            "db_source": "OMIM",
+            "db_id": "261600"
+          }
+        ],
+        "trait_name": "Phenylketonuria"
+      }
+    ]
+  },
+  "clinical_impact_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "oncogenicity_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "record_status": "",
+  "gene_sort": "PAH",
+  "chr_sort": "12",
+  "location_sort": "00000000000102866653",
+  "variation_set_name": "",
+  "variation_set_id": "",
+  "genes": [
+    {
+      "symbol": "PAH",
+      "geneid": "5053",
+      "strand": "-",
+      "source": "submitted"
+    }
+  ],
+  "molecular_consequence_list": [
+    "frameshift variant"
+  ],
+  "protein_change": "D151fs",
+  "fda_recognized_database": ""
+}

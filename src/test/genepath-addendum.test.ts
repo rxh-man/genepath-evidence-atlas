@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { verificationBadge, orderSources } from "@/lib/genepath/evidence-rules";
-import log from "@/lib/genepath/run-log.json";
-import result from "@/lib/genepath/result.json";
+import result from "@/lib/genepath/profiles/result_A.json";
+const log = result.runLog;
 
 describe("GENEPATH addendum rules", () => {
   it("never verifies a claim solely because a source opened", () => {
@@ -69,7 +69,7 @@ describe("GENEPATH addendum rules", () => {
     for (const a of log.agents) expect(a.usesLanguageModel).toBe(false);
   });
   it("links every handoff to a named recorded file and receiving role", () => {
-    expect(log.handoffs).toHaveLength(12);
+    expect(log.handoffs).toHaveLength(9);
     for (const h of log.handoffs) {
       const sender = log.agents.find((a) => a.id === h.from);
       const recipient = log.agents.find((a) => a.id === h.to);

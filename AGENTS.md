@@ -33,8 +33,8 @@ use the editor.
 
 ## Application architecture
 
-- Keep the public demo frontend-only with an in-memory, run-bound fictional approval; no personal data is collected or persisted.
-- Generate the static result and source register with the offline Python pipeline; every report consumes the same checked snapshot to prevent divergent claims.
+- Keep the public-record prototype frontend-only with an in-memory, run-bound constructed review; no personal data is collected or persisted.
+- Generate one independent result file per public-record case with the offline Python pipeline; lazily load only the selected case and reset review state on changes to prevent mixed evidence.
 - Pin vendored ClawBio code and retain its MIT licence; distinguish classification-engine execution from the deferred annotation CLI so execution claims stay accurate.
 - Store raw fetched snapshots under data/raw and serve only processed public summaries; unverified usage terms withhold biomedical assertions.
 - Define visual styling and motion in src/styles.css with semantic tokens; reusable report controls use the existing design-system buttons.
@@ -42,3 +42,5 @@ use the editor.
 - Generate agent roles, Why panels, event timing and handoff metadata from measured Python execution logs; never fabricate outcomes or mark replay as live.
 - Keep an exact-claim verification registry separate from source access; only an opened source, matched claim and dated record can produce a Verified badge.
 - Use a shared evidence drawer for report facts and a stable Qatar-first source ordering; institution identity does not verify biomedical or event claims.
+
+- Apply ClinVar API returned order with exact gene membership and review-status star mapping before selecting the first qualifying record; never reinterpret missing criteria as a review star.

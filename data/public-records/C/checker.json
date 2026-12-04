@@ -1,0 +1,21 @@
+{
+  "case": "C",
+  "gene": "SMN1",
+  "agent": "checker",
+  "output": {
+    "status": "Checked",
+    "decisions": [
+      "Independent result checks passed."
+    ],
+    "declined": [
+      "Source references alone do not prove medicine guidance."
+    ],
+    "why": [
+      {
+        "rule": "Independent public-profile checker",
+        "decision": "Independent result checks passed.",
+        "reason": "Independent public-record source and missing-data checks. Not a biomedical accuracy assessment."
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "uid": "5039830",
+  "obj_type": "single nucleotide variant",
+  "accession": "VCV005039830",
+  "accession_version": "VCV005039830.1",
+  "title": "NM_000492.4(CFTR):c.3318T>C (p.Ile1106=)",
+  "variation_set": [
+    {
+      "measure_id": "5150547",
+      "variation_xrefs": [],
+      "variation_name": "NM_000492.4(CFTR):c.3318T>C (p.Ile1106=)",
+      "cdna_change": "c.3318T>C",
+      "aliases": [],
+      "variation_loc": [
+        {
+          "status": "current",
+          "assembly_name": "GRCh38",
+          "chr": "7",
+          "band": "7q31.2",
+          "start": "117611759",
+          "stop": "117611759",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "117611759",
+          "display_stop": "117611759",
+          "assembly_acc_ver": "GCF_000001405.38",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        },
+        {
+          "status": "previous",
+          "assembly_name": "GRCh37",
+          "chr": "7",
+          "band": "7q31.2",
+          "start": "117251813",
+          "stop": "117251813",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "117251813",
+          "display_stop": "117251813",
+          "assembly_acc_ver": "GCF_000001405.25",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        }
+      ],
+      "allele_freq_set": [],
+      "variant_type": "single nucleotide variant",
+      "canonical_spdi": "NC_000007.14:117611758:T:C",
+      "common_name": ""
+    }
+  ],
+  "supporting_submissions": {
+    "scv": [
+      "SCV008137559"
+    ],
+    "rcv": [
+      "RCV007127845"
+    ]
+  },
+  "germline_classification": {
+    "description": "Likely benign",
+    "last_evaluated": "2026/08/01 00:00",
+    "review_status": "criteria provided, single submitter",
+    "fda_recognized_database": "",
+    "trait_set": [
+      {
+        "trait_xrefs": [
+          {
+            "db_source": "MedGen",
+            "db_id": "C3661900"
+          }
+        ],
+        "trait_name": "not provided"
+      }
+    ]
+  },
+  "clinical_impact_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "oncogenicity_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "record_status": "",
+  "gene_sort": "CFTR-AS2",
+  "chr_sort": "07",
+  "location_sort": "00000000000117611759",
+  "variation_set_name": "",
+  "variation_set_id": "",
+  "genes": [
+    {
+      "symbol": "CFTR-AS2",
+      "geneid": "140577507",
+      "strand": "-",
+      "source": "submitted"
+    },
+    {
+      "symbol": "LOC111674472",
+      "geneid": "111674472",
+      "strand": "+",
+      "source": "submitted"
+    },
+    {
+      "symbol": "CFTR",
+      "geneid": "1080",
+      "strand": "+",
+      "source": "submitted"
+    }
+  ],
+  "molecular_consequence_list": [
+    "synonymous variant"
+  ],
+  "protein_change": "",
+  "fda_recognized_database": ""
+}

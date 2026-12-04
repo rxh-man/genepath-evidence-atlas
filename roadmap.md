@@ -16,3 +16,13 @@
 - [x] Extend downloads, tests and desktop/phone verification before publishing.
 
 Qatar Biobank could not be reached. Five institution identities and ten Qatar author affiliations were checked in opened sources; these checks do not verify biomedical claims. Publishing awaits approval.
+
+## Public-record profiles
+- [x] Apply the declared ClinVar first-qualifying-record selection for CFTR, PAH, SMN1 and DMD.
+- [x] Generate independent result_A.json through result_D.json, timed logs and exact claim verification.
+- [x] Replace invented-profile wording across all pages and keep prototype disclaimers.
+- [x] Add case switching with case-specific evidence, logs, family lock and downloads.
+- [x] Animate the real variant through steps with a schematic magnifier and medicine facts.
+- [x] Verify accessions, switching, wording, evidence drawers and mobile/desktop layouts.
+
+All four records were selected and their API fields verified on 2026-12-04. ClinVar HTML pages show a browser check in this environment. All final outcomes are not assessed because unsupported frequency criteria were flagged; raw engine uncertainty is retained separately.

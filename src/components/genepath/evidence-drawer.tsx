@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, FileSearch, ShieldCheck } from "lucide-react";
-import result from "@/lib/genepath/result.json";
+import { useProfile } from "./profile-context";
 import registry from "@/lib/genepath/verified-claims.json";
 import { verificationBadge, orderSources } from "@/lib/genepath/evidence-rules";
 type Fact = {
@@ -47,6 +47,8 @@ export function FactButton({
   );
 }
 export function EvidenceProvider({ children }: { children: ReactNode }) {
+  const { profile } = useProfile();
+  const claims = [...registry, ...(profile?.verifiedClaims ?? [])];
   const [fact, setFact] = useState<Fact | null>(null);
   const path = useRouterState({ select: (s) => s.location.pathname });
   const root = useRef<HTMLDivElement>(null);
@@ -56,7 +58,7 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
     const enhance = () => {
       node
         .querySelectorAll<HTMLElement>(
-          "main p, main li, main td, main .data-note, main .medicine-fact, main .match-bar, main .insight > strong, main .pill, main .hero-assurance > span, main .hero-bottom > span, main .demo-stat > strong, footer p",
+          "main p, main li, main td, main .data-note, main .medicine-fact, main .match-bar, main .insight > strong, main .pill, main .hero-assurance > span, main .hero-bottom > span, main .profile-stat > strong, footer p",
         )
         .forEach((el) => {
           if (
@@ -77,7 +79,8 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
     const observer = new MutationObserver(enhance);
     observer.observe(node, { childList: true, subtree: true });
     return () => observer.disconnect();
-  }, [path]);
+  }, [path, profile]);
+  useEffect(() => setFact(null), [profile]);
   function inspect(target: EventTarget | null) {
     if (!(target instanceof Element) || target.closest('button,a,input,summary,[role="dialog"]'))
       return;
@@ -89,15 +92,15 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
       text,
       sourceIds: sourceId ? [sourceId] : [],
       record: null,
-      kind: /fictional|invented|synthetic/i.test(text) ? "fictional demonstration" : "claim",
+      kind: "public-record profile claim",
       reason:
         "This displayed claim has no exact verification record. Source access alone does not verify it.",
     });
   }
-  const verified = fact ? registry.find((c) => c.text === fact.text) : undefined;
+  const verified = fact ? claims.find((c) => c.text === fact.text) : undefined;
   const badge = verificationBadge(verified);
   const ids = verified?.sourceIds ?? fact?.sourceIds ?? [];
-  const sources = orderSources(result.sources.filter((s) => ids.includes(s.id)));
+  const sources = orderSources((profile?.sources ?? []).filter((s) => ids.includes(s.id)));
   return (
     <Context.Provider value={setFact}>
       <div
@@ -174,7 +177,7 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
               ))
             ) : (
               <p>
-                No exact external source attached. Fictional statements are not verified public
+                No exact external source attached. Unmatched statements are not verified public
                 medical evidence.
               </p>
             )}

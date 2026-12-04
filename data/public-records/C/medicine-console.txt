@@ -1,0 +1,9 @@
+ClinPGx: querying 1 item(s) from https://api.clinpgx.org/v1
+
+  Querying gene: SMN1
+  Fetching clinical annotations...
+  ERROR querying gene SMN1: 404 Client Error: Not Found for url: https://api.clinpgx.org/v1/data/clinicalAnnotation?location.genes.symbol=SMN1
+
+Report written to /dev-server/data/public-records/C/clinpgx/report.md
+
+Full output in /dev-server/data/public-records/C/clinpgx/

@@ -1,0 +1,21 @@
+{
+  "case": "A",
+  "gene": "CFTR",
+  "agent": "medicine",
+  "output": {
+    "status": "Queried",
+    "decisions": [
+      "Retain three separate unverified medicine facts."
+    ],
+    "declined": [
+      "No allele guidance inferred from a gene-only query; Qatar access remains NOT VERIFIED."
+    ],
+    "why": [
+      {
+        "rule": "ClawBio clinpgx, gene-only query",
+        "decision": "Retain three separate unverified medicine facts.",
+        "reason": "Actual ClinPGx query ran; original terms and exact labels still need claim-level checks."
+      }
+    ]
+  }
+}

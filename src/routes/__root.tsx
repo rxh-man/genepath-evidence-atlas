@@ -86,14 +86,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "A fictional CFTR research demonstration with sourced explanations for clinical teams and families.",
+          "A public-record genetic research prototype with sourced explanations for clinical teams and families.",
       },
       { name: "author", content: "GENEPATH" },
       { property: "og:title", content: "GENEPATH | Evidence before conclusions" },
       {
         property: "og:description",
         content:
-          "A fictional CFTR research demonstration with sourced explanations for clinical teams and families.",
+          "A public-record genetic research prototype with sourced explanations for clinical teams and families.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -15,17 +15,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { BrandMark } from "./visuals";
 import { EvidenceProvider } from "./evidence-drawer";
-import { canViewFamily, type DemoApproval } from "@/lib/genepath/rules";
+import { ProfileProvider, useProfile } from "./profile-context";
 
-const DemoContext = createContext<{
-  approval: DemoApproval | null;
-  approve: () => void;
-  revoke: () => void;
-}>({ approval: null, approve: () => {}, revoke: () => {} });
-export function useDemo() {
-  const context = useContext(DemoContext);
-  return { ...context, unlocked: canViewFamily(context.approval, "GP-DEMO-001") };
-}
 const mainLinks = [
   { to: "/" as const, label: "Overview" },
   { to: "/agents" as const, label: "Agents" },
@@ -37,28 +28,16 @@ const mainLinks = [
 const moreLinks = [
   { to: "/sources" as const, label: "Sources, Qatar first", icon: Database },
   { to: "/pitch" as const, label: "The pitch", icon: BookOpen },
-  { to: "/cases" as const, label: "Fictional cases", icon: Network },
+  { to: "/cases" as const, label: "Public cases", icon: Network },
   { to: "/evidence-data" as const, label: "Public data", icon: Database },
   { to: "/skills" as const, label: "ClawBio skills", icon: Boxes },
   { to: "/about" as const, label: "The hospital path", icon: Building2 },
   { to: "/downloads" as const, label: "Downloads", icon: Download },
 ];
 export function SiteShell({ children }: { children: ReactNode }) {
-  const [approval, setApproval] = useState<DemoApproval | null>(null);
   const [menu, setMenu] = useState(false);
   return (
-    <DemoContext.Provider
-      value={{
-        approval,
-        approve: () =>
-          setApproval({
-            runId: "GP-DEMO-001",
-            clinician: "Dr Noor, fictional clinician",
-            fictional: true,
-          }),
-        revoke: () => setApproval(null),
-      }}
-    >
+    <ProfileProvider>
       <EvidenceProvider>
         <header className="site-header">
           <div className="header-inner">
@@ -81,9 +60,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
               ))}
             </nav>
             <div className="header-actions">
-              <span className="demo-badge">
+              <span className="public-badge">
                 <span className="status-dot" />
-                DEMO
+                PUBLIC RECORDS
               </span>
               <Button
                 variant="ghost"
@@ -135,9 +114,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </div>
             <div className="footer-bottom">
               <div>
-                <p>Synthetic demo data. Research prototype, not a medical device.</p>
+                <p>Research prototype, not a medical device.</p>
                 <p>
-                  Public references and fictional cases only. No personal data collected.{" "}
+                  Built from public genetic records. No patient data is used. Each case is a profile
+                  constructed from public variant records, not a real patient.{" "}
                   <Link className="footer-credit" to="/skills">
                     Powered in part by ClawBio · MIT licensed{" "}
                     <ArrowUpRight className="inline size-2.5" />
@@ -152,6 +132,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </div>
         </footer>
       </EvidenceProvider>
-    </DemoContext.Provider>
+    </ProfileProvider>
   );
 }

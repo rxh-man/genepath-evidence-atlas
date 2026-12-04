@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { DownloadsPage } from "@/components/genepath/secondary";
+import { DownloadsPage } from "@/components/genepath/public-pages";
 import { pageHead } from "@/components/genepath/shared";
 
 export const Route = createFileRoute("/downloads")({
   head: () =>
     pageHead(
       "GENEPATH downloads",
-      "Download checked fictional results, the synthetic VCF and challenge report.",
+      "Download four checked public-record results and challenge report.",
     ),
   component: DownloadsPage,
 });

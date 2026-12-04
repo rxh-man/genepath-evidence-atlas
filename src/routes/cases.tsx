@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CasesPage } from "@/components/genepath/secondary";
+import { CasesPage } from "@/components/genepath/public-pages";
 import { pageHead } from "@/components/genepath/shared";
 
 export const Route = createFileRoute("/cases")({
   head: () =>
     pageHead(
-      "Fictional case connections",
-      "Explore a network of invented cases linked by gene calls and symptom terms.",
+      "Public-record profiles",
+      "Explore four independently selected public genetic records.",
     ),
   component: CasesPage,
 });

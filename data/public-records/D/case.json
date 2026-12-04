@@ -1,0 +1,21 @@
+{
+  "case": "D",
+  "gene": "DMD",
+  "agent": "case",
+  "output": {
+    "status": "Constructed",
+    "decisions": [
+      "Keep the declared gene and public accession together."
+    ],
+    "declined": [
+      "No past patient case or symptom history invented."
+    ],
+    "why": [
+      {
+        "rule": "Public metadata only",
+        "decision": "Keep the declared gene and public accession together.",
+        "reason": "A public variant record is not a patient record."
+      }
+    ]
+  }
+}

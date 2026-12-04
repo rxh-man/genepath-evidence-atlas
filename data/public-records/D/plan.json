@@ -1,0 +1,21 @@
+{
+  "case": "D",
+  "gene": "DMD",
+  "agent": "orchestrator",
+  "output": {
+    "status": "Recorded",
+    "decisions": [
+      "Case D uses the first qualifying DMD record."
+    ],
+    "declined": [
+      "No outcome-based record selection."
+    ],
+    "why": [
+      {
+        "rule": "First classification + review star",
+        "decision": "Case D uses the first qualifying DMD record.",
+        "reason": "2 records checked in API order."
+      }
+    ]
+  }
+}

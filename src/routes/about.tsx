@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { AboutPage } from "@/components/genepath/secondary";
+import { AboutPage } from "@/components/genepath/public-pages";
 import { pageHead } from "@/components/genepath/shared";
 
 export const Route = createFileRoute("/about")({

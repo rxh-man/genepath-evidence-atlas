@@ -1,0 +1,21 @@
+{
+  "case": "B",
+  "gene": "PAH",
+  "agent": "classification",
+  "output": {
+    "status": "Engine executed",
+    "decisions": [
+      "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence."
+    ],
+    "declined": [
+      "No patient conclusion, treatment or invented phenotype; unsupported frequency criteria are flagged."
+    ],
+    "why": [
+      {
+        "rule": "Pinned ClawBio ACMG/AMP engine + audit",
+        "decision": "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence.",
+        "reason": "ClinVar alone is not the complete ACMG evidence set. No genotype or read support is assumed."
+      }
+    ]
+  }
+}

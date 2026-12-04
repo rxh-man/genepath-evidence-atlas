@@ -1,0 +1,23 @@
+{
+  "skill": "clinpgx",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T12:11:00.861838+00:00",
+  "input_checksum": "",
+  "datasets": [],
+  "summary": {
+    "genes_queried": 1,
+    "drugs_queried": 0,
+    "annotations_found": 0,
+    "guidelines_found": 0,
+    "labels_found": 0
+  },
+  "data": {
+    "gene_results": [
+      {
+        "symbol": "DMD",
+        "found": false
+      }
+    ],
+    "drug_results": []
+  }
+}

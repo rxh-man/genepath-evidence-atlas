@@ -1,0 +1,21 @@
+{
+  "case": "B",
+  "gene": "PAH",
+  "agent": "sign-off",
+  "output": {
+    "status": "Awaiting human review",
+    "decisions": [
+      "Keep the family view locked for this specific run."
+    ],
+    "declined": [
+      "No agent signs off; no real clinician identity collected."
+    ],
+    "why": [
+      {
+        "rule": "Human review only",
+        "decision": "Keep the family view locked for this specific run.",
+        "reason": "Recorded time is gate preparation, not a completed clinical review."
+      }
+    ]
+  }
+}

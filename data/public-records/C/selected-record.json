@@ -1,0 +1,116 @@
+{
+  "uid": "5038473",
+  "obj_type": "single nucleotide variant",
+  "accession": "VCV005038473",
+  "accession_version": "VCV005038473.1",
+  "title": "NM_000344.4(SMN1):c.800G>A (p.Trp267Ter)",
+  "variation_set": [
+    {
+      "measure_id": "5149619",
+      "variation_xrefs": [],
+      "variation_name": "NM_000344.4(SMN1):c.800G>A (p.Trp267Ter)",
+      "cdna_change": "c.800G>A",
+      "aliases": [],
+      "variation_loc": [
+        {
+          "status": "current",
+          "assembly_name": "GRCh38",
+          "chr": "5",
+          "band": "5q13.2",
+          "start": "70946142",
+          "stop": "70946142",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "70946142",
+          "display_stop": "70946142",
+          "assembly_acc_ver": "GCF_000001405.38",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        },
+        {
+          "status": "previous",
+          "assembly_name": "GRCh37",
+          "chr": "5",
+          "band": "5q13.2",
+          "start": "70241969",
+          "stop": "70241969",
+          "inner_start": "",
+          "inner_stop": "",
+          "outer_start": "",
+          "outer_stop": "",
+          "display_start": "70241969",
+          "display_stop": "70241969",
+          "assembly_acc_ver": "GCF_000001405.25",
+          "annotation_release": "",
+          "alt": "",
+          "ref": ""
+        }
+      ],
+      "allele_freq_set": [],
+      "variant_type": "single nucleotide variant",
+      "canonical_spdi": "NC_000005.10:70946141:G:A",
+      "common_name": ""
+    }
+  ],
+  "supporting_submissions": {
+    "scv": [
+      "SCV008133407"
+    ],
+    "rcv": [
+      "RCV007124504"
+    ]
+  },
+  "germline_classification": {
+    "description": "Likely pathogenic",
+    "last_evaluated": "2026/09/01 00:00",
+    "review_status": "criteria provided, single submitter",
+    "fda_recognized_database": "",
+    "trait_set": [
+      {
+        "trait_xrefs": [
+          {
+            "db_source": "MedGen",
+            "db_id": "C3661900"
+          }
+        ],
+        "trait_name": "not provided"
+      }
+    ]
+  },
+  "clinical_impact_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "oncogenicity_classification": {
+    "description": "",
+    "last_evaluated": "1/01/01 00:00",
+    "review_status": "",
+    "fda_recognized_database": "",
+    "trait_set": []
+  },
+  "record_status": "",
+  "gene_sort": "SMN1",
+  "chr_sort": "05",
+  "location_sort": "00000000000070946142",
+  "variation_set_name": "",
+  "variation_set_id": "",
+  "genes": [
+    {
+      "symbol": "SMN1",
+      "geneid": "6606",
+      "strand": "+",
+      "source": "submitted"
+    }
+  ],
+  "molecular_consequence_list": [
+    "nonsense"
+  ],
+  "protein_change": "W235*, W267*",
+  "fda_recognized_database": ""
+}

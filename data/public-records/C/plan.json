@@ -1,0 +1,21 @@
+{
+  "case": "C",
+  "gene": "SMN1",
+  "agent": "orchestrator",
+  "output": {
+    "status": "Recorded",
+    "decisions": [
+      "Case C uses the first qualifying SMN1 record."
+    ],
+    "declined": [
+      "No outcome-based record selection."
+    ],
+    "why": [
+      {
+        "rule": "First classification + review star",
+        "decision": "Case C uses the first qualifying SMN1 record.",
+        "reason": "1 records checked in API order."
+      }
+    ]
+  }
+}

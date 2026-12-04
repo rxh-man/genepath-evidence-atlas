@@ -1,0 +1,21 @@
+{
+  "case": "D",
+  "gene": "DMD",
+  "agent": "annotation",
+  "output": {
+    "status": "Parsed",
+    "decisions": [
+      "Retained 1 variant entries from the record."
+    ],
+    "declined": [
+      "Full variant-annotation skill not executed; no frequency invented."
+    ],
+    "why": [
+      {
+        "rule": "Source-only annotation",
+        "decision": "Retained 1 variant entries from the record.",
+        "reason": "Positions are read from canonical SPDI or explicit GRCh38 location. Missing bases stay missing."
+      }
+    ]
+  }
+}

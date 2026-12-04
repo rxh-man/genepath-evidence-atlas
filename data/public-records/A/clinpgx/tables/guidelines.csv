@@ -1,0 +1,3 @@
+id,name,gene,drug,source,dosing_info
+PA166114461,Annotation of CPIC Clinical Guideline for ivacaftor and CFTR,CFTR,ivacaftor,CPIC,False
+PA166178241,Annotation of CFF Clinical Guideline for ivacaftor and CFTR,CFTR,ivacaftor,CFF,False

@@ -1,5 +1,3 @@
-import { useState, type PointerEvent } from "react";
-
 export function BrandMark() {
   return (
     <svg className="brand-mark" viewBox="0 0 36 44" fill="none" aria-hidden="true">
@@ -75,7 +73,7 @@ export function Helix() {
       </g>
       <path className="scene-tick" d="M401 193h70v-25M352 404h94v30M150 441h-39v25" fill="none" />
       <text className="scene-label" x="456" y="155">
-        CFTR
+        PUBLIC GENES
       </text>
       <text className="scene-label" x="401" y="450">
         EVIDENCE FIRST
@@ -84,7 +82,7 @@ export function Helix() {
         ILLUSTRATIVE
       </text>
       <text className="scene-label" x="426" y="568">
-        CHR 07 · SCHEMATIC
+        DNA · SCHEMATIC
       </text>
       <g className="scene-tick">
         <path d="M510 96v420" />
@@ -92,155 +90,6 @@ export function Helix() {
           <line key={i} x1="510" x2={i % 4 === 0 ? 521 : 516} y1={96 + i * 15} y2={96 + i * 15} />
         ))}
       </g>
-    </svg>
-  );
-}
-export function GeneMap() {
-  return (
-    <svg
-      className="gene-map"
-      viewBox="0 0 1000 118"
-      role="img"
-      aria-label="Six fictional CFTR gene positions. Schematic, not to scale."
-    >
-      <text x="0" y="17">
-        CFTR · FICTIONAL POSITIONS
-      </text>
-      <text x="750" y="17">
-        Schematic, not to scale.
-      </text>
-      <line x1="20" x2="980" y1="57" y2="57" />
-      {Array.from({ length: 18 }, (_, i) => (
-        <rect
-          className="gene-block"
-          key={i}
-          x={35 + i * 53}
-          y="47"
-          width={i % 3 === 0 ? 22 : 12}
-          height="20"
-          rx="1"
-        />
-      ))}
-      {Array.from({ length: 6 }, (_, i) => (
-        <g key={i}>
-          <circle className="gene-position" cx={95 + i * 160} cy="57" r="5" />
-          <line x1={95 + i * 160} x2={95 + i * 160} y1="68" y2="83" />
-          <text x={95 + i * 160} y="101" textAnchor="middle">
-            DEMO 0{i + 1}
-          </text>
-        </g>
-      ))}
-    </svg>
-  );
-}
-type Case = { id: string; name: string; variantIds: string[]; termIds: string[] };
-export function CaseNetwork({
-  cases,
-  selected,
-  onSelect,
-}: {
-  cases: Case[];
-  selected: string | null;
-  onSelect: (id: string) => void;
-}) {
-  const [positions, setPositions] = useState([
-    { x: 460, y: 225 },
-    { x: 215, y: 130 },
-    { x: 685, y: 100 },
-    { x: 745, y: 285 },
-    { x: 275, y: 340 },
-    { x: 505, y: 365 },
-  ]);
-  const [drag, setDrag] = useState<number | null>(null);
-  function move(event: PointerEvent<SVGSVGElement>) {
-    if (drag === null) return;
-    const rect = event.currentTarget.getBoundingClientRect();
-    const point = {
-      x: Math.max(80, Math.min(840, ((event.clientX - rect.left) * 920) / rect.width)),
-      y: Math.max(60, Math.min(400, ((event.clientY - rect.top) * 450) / rect.height)),
-    };
-    setPositions((old) => old.map((p, i) => (i === drag ? point : p)));
-  }
-  const edges = cases.flatMap((a, i) =>
-    cases.slice(i + 1).flatMap((b, j) => {
-      const variant = a.variantIds.some((v) => b.variantIds.includes(v));
-      const symptom = a.termIds.some((v) => b.termIds.includes(v));
-      return variant || symptom ? [{ a: i + 1, b: i + j + 2, variant }] : [];
-    }),
-  );
-  return (
-    <svg
-      className="network"
-      viewBox="0 0 920 450"
-      role="img"
-      aria-label="Fictional case network with draggable nodes"
-      onPointerMove={move}
-      onPointerUp={() => setDrag(null)}
-      onPointerCancel={() => setDrag(null)}
-    >
-      <defs>
-        <pattern id="case-grid" width="25" height="25" patternUnits="userSpaceOnUse">
-          <circle cx="1" cy="1" r=".65" className="gene-position" opacity=".15" />
-        </pattern>
-      </defs>
-      <rect width="920" height="450" fill="url(#case-grid)" />
-      {cases.map((_, i) => {
-        const a = positions[0],
-          b = positions[i + 1];
-        return a && b ? (
-          <line className="network-link" key={`main-${i}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} />
-        ) : null;
-      })}
-      {edges.map((e, i) => {
-        const a = positions[e.a],
-          b = positions[e.b];
-        return a && b ? (
-          <line
-            key={i}
-            className={`network-link ${e.variant ? "shared-variant" : ""}`}
-            x1={a.x}
-            y1={a.y}
-            x2={b.x}
-            y2={b.y}
-          />
-        ) : null;
-      })}
-      {positions.map((p, i) => (
-        <g
-          key={i}
-          onPointerDown={(e) => {
-            setDrag(i);
-            e.currentTarget.ownerSVGElement?.setPointerCapture(e.pointerId);
-            if (i > 0) {
-              const c = cases[i - 1];
-              if (c) onSelect(c.id);
-            }
-          }}
-        >
-          <circle
-            className={`network-node ${i === 0 ? "main" : ""}`}
-            cx={p.x}
-            cy={p.y}
-            r={i === 0 ? 47 : selected === cases[i - 1]?.id ? 34 : 29}
-          />
-          <text
-            className={i === 0 ? "network-main-label" : "network-label"}
-            x={p.x}
-            y={p.y + 4}
-            textAnchor="middle"
-          >
-            {i === 0 ? "Demo file" : cases[i - 1]?.name}
-          </text>
-          <text
-            className="network-sublabel"
-            x={p.x}
-            y={p.y + (i === 0 ? 68 : 50)}
-            textAnchor="middle"
-          >
-            {i === 0 ? "FICTIONAL INPUT" : "FICTIONAL CASE"}
-          </text>
-        </g>
-      ))}
     </svg>
   );
 }

@@ -1,0 +1,21 @@
+{
+  "case": "B",
+  "gene": "PAH",
+  "agent": "orchestrator",
+  "output": {
+    "status": "Recorded",
+    "decisions": [
+      "Case B uses the first qualifying PAH record."
+    ],
+    "declined": [
+      "No outcome-based record selection."
+    ],
+    "why": [
+      {
+        "rule": "First classification + review star",
+        "decision": "Case B uses the first qualifying PAH record.",
+        "reason": "1 records checked in API order."
+      }
+    ]
+  }
+}

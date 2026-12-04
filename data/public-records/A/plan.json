@@ -1,0 +1,21 @@
+{
+  "case": "A",
+  "gene": "CFTR",
+  "agent": "orchestrator",
+  "output": {
+    "status": "Recorded",
+    "decisions": [
+      "Case A uses the first qualifying CFTR record."
+    ],
+    "declined": [
+      "No outcome-based record selection."
+    ],
+    "why": [
+      {
+        "rule": "First classification + review star",
+        "decision": "Case A uses the first qualifying CFTR record.",
+        "reason": "1 records checked in API order."
+      }
+    ]
+  }
+}

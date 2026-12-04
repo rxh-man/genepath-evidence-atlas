@@ -1,0 +1,10 @@
+ClinPGx: querying 1 item(s) from https://api.clinpgx.org/v1
+
+  Querying gene: PAH
+  Fetching clinical annotations...
+  Fetching guidelines...
+  ERROR querying gene PAH: 404 Client Error: Not Found for url: https://api.clinpgx.org/v1/data/guidelineAnnotation?relatedGenes.accessionId=PA32911
+
+Report written to /dev-server/data/public-records/B/clinpgx/report.md
+
+Full output in /dev-server/data/public-records/B/clinpgx/

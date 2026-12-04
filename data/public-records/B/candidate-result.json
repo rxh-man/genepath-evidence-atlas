@@ -1,0 +1,58 @@
+{
+  "accession": "VCV005042834.1",
+  "reviewStars": 1,
+  "reviewStatus": "criteria provided, single submitter",
+  "variants": [
+    {
+      "id": "VCV005042834.1:1",
+      "accession": "VCV005042834.1",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5042834/",
+      "name": "NM_000277.3(PAH):c.451dup (p.Asp151fs)",
+      "gene": "PAH",
+      "position": 102866654,
+      "reference": "C",
+      "alternate": "CC",
+      "chromosome": "12",
+      "assembly": "GRCh38",
+      "spdi": "NC_000012.12:102866653:C:CC",
+      "sourceClassification": "Pathogenic",
+      "reviewStatus": "criteria provided, single submitter",
+      "reviewStars": 1,
+      "fetchedAt": "2026-12-04",
+      "agentOutcome": "not assessed",
+      "classification": null,
+      "criteria": [
+        "PM2"
+      ],
+      "phase": "unknown",
+      "phaseNote": "No patient genotype is supplied. The record cannot establish whether changes sit on the same copy of a gene.",
+      "frequency": null,
+      "frequencyNote": "Not yet verified. No population frequency inferred.",
+      "matchedTerms": [],
+      "symptomNote": "No patient symptom terms are supplied. No symptom match score is computed.",
+      "medicine": {
+        "name": "Gene-medicine pair not assessed",
+        "facts": [
+          {
+            "label": "CPIC guidance covers this gene and medicine pair",
+            "value": "Not yet verified"
+          },
+          {
+            "label": "The guideline names this allele",
+            "value": "Not yet verified"
+          },
+          {
+            "label": "A drug label lists this variant",
+            "value": "Not yet verified"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      },
+      "engineOutcome": "Uncertain Significance",
+      "sourceAuditFlags": [
+        "UNSUPPORTED_FREQUENCY_CRITERION"
+      ],
+      "agentReason": "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence."
+    }
+  ]
+}

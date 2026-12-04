@@ -1,0 +1,21 @@
+{
+  "case": "D",
+  "gene": "DMD",
+  "agent": "ranking",
+  "output": {
+    "status": "Recorded",
+    "decisions": [
+      "Retain the variant entries produced by this record."
+    ],
+    "declined": [
+      "No symptom counts or fixed variant number imposed."
+    ],
+    "why": [
+      {
+        "rule": "Gaps first, no invented matches",
+        "decision": "Retain the variant entries produced by this record.",
+        "reason": "No patient symptom file is present."
+      }
+    ]
+  }
+}

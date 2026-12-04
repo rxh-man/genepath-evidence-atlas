@@ -1,0 +1,8 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&term=DMD%5Bgene%5D&retmode=json&retmax=100&retstart=0",
+  "fetchedAt": "2026-12-04",
+  "version": "E-utilities response snapshot",
+  "httpStatus": 200,
+  "license": "NCBI public metadata policy",
+  "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/"
+}

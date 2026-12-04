@@ -1,0 +1,21 @@
+{
+  "case": "C",
+  "gene": "SMN1",
+  "agent": "writer",
+  "output": {
+    "status": "Produced",
+    "decisions": [
+      "Write clinician, family and evidence views for this case only."
+    ],
+    "declined": [
+      "No language model and no invented patient story."
+    ],
+    "why": [
+      {
+        "rule": "Case-bound report template",
+        "decision": "Write clinician, family and evidence views for this case only.",
+        "reason": "The shared selected-case result drives every view."
+      }
+    ]
+  }
+}

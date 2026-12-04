@@ -1,0 +1,21 @@
+{
+  "case": "D",
+  "gene": "DMD",
+  "agent": "input",
+  "output": {
+    "status": "Parsed",
+    "decisions": [
+      "Retain accession VCV005043104.1."
+    ],
+    "declined": [
+      "No patient genotype, read counts or symptoms assumed."
+    ],
+    "why": [
+      {
+        "rule": "Public record identity",
+        "decision": "Retain accession VCV005043104.1.",
+        "reason": "Only opened ClinVar metadata is read."
+      }
+    ]
+  }
+}
