@@ -51,14 +51,21 @@
       "coordinate": "7:117480101 A>G",
       "position": 117480101,
       "genotype": "0/1",
-      "reads": [82, 2],
+      "reads": [
+        82,
+        2
+      ],
       "status": "undecided",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": false,
-      "auditCodes": ["ALLELE_IMBALANCE"],
+      "auditCodes": [
+        "ALLELE_IMBALANCE"
+      ],
       "phase": "unknown",
       "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
       "matchedTerms": [
@@ -90,7 +97,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -122,14 +131,21 @@
       "coordinate": "7:117482201 C>T",
       "position": 117482201,
       "genotype": "./.",
-      "reads": [30, 0],
+      "reads": [
+        30,
+        0
+      ],
       "status": "undecided",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": false,
-      "auditCodes": ["NO_GENOTYPE_CALL"],
+      "auditCodes": [
+        "NO_GENOTYPE_CALL"
+      ],
       "phase": "unknown",
       "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
       "matchedTerms": [
@@ -157,7 +173,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -189,12 +207,17 @@
       "coordinate": "7:117485301 G>A",
       "position": 117485301,
       "genotype": "0/1",
-      "reads": [31, 29],
+      "reads": [
+        31,
+        29
+      ],
       "status": "not assessed",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": true,
       "auditCodes": [],
       "phase": "unknown",
@@ -228,7 +251,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -260,12 +285,17 @@
       "coordinate": "7:117489401 T>C",
       "position": 117489401,
       "genotype": "0/1",
-      "reads": [38, 34],
+      "reads": [
+        38,
+        34
+      ],
       "status": "not assessed",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": true,
       "auditCodes": [],
       "phase": "unknown",
@@ -295,7 +325,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -327,12 +359,17 @@
       "coordinate": "7:117493501 A>C",
       "position": 117493501,
       "genotype": "0/1",
-      "reads": [26, 24],
+      "reads": [
+        26,
+        24
+      ],
       "status": "not assessed",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": true,
       "auditCodes": [],
       "phase": "unknown",
@@ -358,7 +395,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -390,12 +429,17 @@
       "coordinate": "7:117497601 C>G",
       "position": 117497601,
       "genotype": "0/1",
-      "reads": [42, 39],
+      "reads": [
+        42,
+        39
+      ],
       "status": "not assessed",
       "classification": null,
       "engineOutput": "Uncertain Significance",
       "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
-      "triggeredCriteria": ["PM2"],
+      "triggeredCriteria": [
+        "PM2"
+      ],
       "auditPassed": true,
       "auditCodes": [],
       "phase": "unknown",
@@ -421,7 +465,9 @@
         {
           "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
           "kind": "public",
-          "sourceIds": ["clawbio"]
+          "sourceIds": [
+            "clawbio"
+          ]
         }
       ],
       "medicine": {
@@ -451,36 +497,59 @@
     {
       "id": "F-01",
       "name": "Case A",
-      "variantIds": ["DEMO-CFTR-01", "DEMO-CFTR-03"],
-      "termIds": ["HP:0012735", "HP:0002110"],
+      "variantIds": [
+        "DEMO-CFTR-01",
+        "DEMO-CFTR-03"
+      ],
+      "termIds": [
+        "HP:0012735",
+        "HP:0002110"
+      ],
       "note": "Shared cough and lung symptom terms."
     },
     {
       "id": "F-02",
       "name": "Case B",
-      "variantIds": ["DEMO-CFTR-03"],
-      "termIds": ["HP:0001508"],
+      "variantIds": [
+        "DEMO-CFTR-03"
+      ],
+      "termIds": [
+        "HP:0001508"
+      ],
       "note": "Shared slow-growth term."
     },
     {
       "id": "F-03",
       "name": "Case C",
-      "variantIds": ["DEMO-CFTR-04"],
-      "termIds": ["HP:0012735"],
+      "variantIds": [
+        "DEMO-CFTR-04"
+      ],
+      "termIds": [
+        "HP:0012735"
+      ],
       "note": "Shared cough term."
     },
     {
       "id": "F-04",
       "name": "Case D",
-      "variantIds": ["DEMO-CFTR-01"],
-      "termIds": ["HP:0100582"],
+      "variantIds": [
+        "DEMO-CFTR-01"
+      ],
+      "termIds": [
+        "HP:0100582"
+      ],
       "note": "Shared invented gene change."
     },
     {
       "id": "F-05",
       "name": "Case E",
-      "variantIds": ["DEMO-CFTR-06"],
-      "termIds": ["HP:0002110", "HP:0001508"],
+      "variantIds": [
+        "DEMO-CFTR-06"
+      ],
+      "termIds": [
+        "HP:0002110",
+        "HP:0001508"
+      ],
       "note": "Shared lung and growth terms."
     }
   ],
@@ -501,6 +570,310 @@
   },
   "sources": [
     {
+      "id": "sidra",
+      "name": "Sidra Medical and Research Center",
+      "url": "https://www.sidra.org/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.sidra.org/",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 0,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Sidra Medicine.",
+      "httpStatus": 200
+    },
+    {
+      "id": "hamad",
+      "name": "Hamad Medical Corporation",
+      "url": "https://www.hamad.qa/EN/Pages/default.aspx",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.hamad.qa/EN/Pages/default.aspx",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 1,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Hamad Medical Corporation.",
+      "httpStatus": 200
+    },
+    {
+      "id": "moph",
+      "name": "Qatar Ministry of Public Health",
+      "url": "https://www.moph.gov.qa/english/Pages/default.aspx",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.moph.gov.qa/english/Pages/default.aspx",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 2,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Ministry of Public Health.",
+      "httpStatus": 200
+    },
+    {
+      "id": "qna",
+      "name": "Qatar News Agency",
+      "url": "https://www.qna.org.qa/en",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qna.org.qa/en",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 3,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Qatar News Agency.",
+      "httpStatus": 200
+    },
+    {
+      "id": "biobank",
+      "name": "Qatar Biobank",
+      "url": "https://www.qatarbiobank.org.qa/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qatarbiobank.org.qa/",
+      "status": "unavailable",
+      "note": "Source could not be reached: HTTPSConnectionPool(host='www.qatarbiobank.org.qa', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='",
+      "region": "Qatar",
+      "priority": 4,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "This opened page identifies Qatar Biobank."
+    },
+    {
+      "id": "qf",
+      "name": "Qatar Foundation",
+      "url": "https://www.qf.org.qa/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qf.org.qa/",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 5,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Qatar Foundation.",
+      "httpStatus": 200
+    },
+    {
+      "id": "qatar-papers",
+      "name": "Qatar-authored CFTR papers / PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+Qatar%5BAffiliation%5D&retmode=json&retmax=10",
+      "fetchedAt": "2026-12-04",
+      "version": "E-utilities response snapshot",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar author affiliations were found in ten opened PubMed XML records. This verifies affiliation metadata only, not medical claims.",
+      "region": "Qatar",
+      "priority": 6,
+      "opened": true,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "These paper records have verified Qatar author affiliations."
+    },
+    {
+      "id": "qatar-paper-32300549",
+      "name": "Qatar-authored paper / PMID 32300549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32300549/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 32300549 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-32674984",
+      "name": "Qatar-authored paper / PMID 32674984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32674984/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 32674984 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-34377682",
+      "name": "Qatar-authored paper / PMID 34377682",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34377682/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 34377682 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-35944004",
+      "name": "Qatar-authored paper / PMID 35944004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35944004/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 35944004 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-36983631",
+      "name": "Qatar-authored paper / PMID 36983631",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36983631/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 36983631 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-38089672",
+      "name": "Qatar-authored paper / PMID 38089672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38089672/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 38089672 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-40102290",
+      "name": "Qatar-authored paper / PMID 40102290",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40102290/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 40102290 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-40733537",
+      "name": "Qatar-authored paper / PMID 40733537",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40733537/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 40733537 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-42724044",
+      "name": "Qatar-authored paper / PMID 42724044",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42724044/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 42724044 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-42884638",
+      "name": "Qatar-authored paper / PMID 42884638",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42884638/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 42884638 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
       "id": "clawbio",
       "name": "ClawBio catalogue",
       "url": "https://clawbio.ai/skills.html",
@@ -509,7 +882,13 @@
       "license": "MIT, verified in repository LICENSE",
       "licenseUrl": "https://github.com/ClawBio/ClawBio/blob/main/LICENSE",
       "status": "fetched",
-      "note": "Catalogue is reference metadata. Unknown means not executed in this demo. Purposes paraphrased for site wording rules."
+      "note": "Catalogue is reference metadata. Unknown means not executed in this demo. Purposes paraphrased for site wording rules.",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "ensembl",
@@ -521,7 +900,13 @@
       "licenseUrl": "https://www.ensembl.org/info/about/legal/disclaimer.html",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "clinvar",
@@ -533,7 +918,13 @@
       "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "hpo",
@@ -545,7 +936,13 @@
       "licenseUrl": "https://hpo.jax.org/app/license",
       "status": "fetched",
       "note": "Ontology version read from raw header. Licence page returned 404; ontology text and public gene matches withheld.",
-      "termsStatus": "unavailable"
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "hpo-links",
@@ -557,7 +954,13 @@
       "licenseUrl": "https://raw.githubusercontent.com/monarch-initiative/hpo-annotation/master/LICENSE",
       "status": "fetched",
       "note": "Original association URL returned 404. Official release download succeeded, but licence verification remains incomplete; public coverage withheld.",
-      "termsStatus": "unavailable"
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "clinpgx",
@@ -569,7 +972,13 @@
       "licenseUrl": "https://www.clinpgx.org/page/dataUsagePolicy",
       "status": "fetched",
       "note": "Actual CFTR and ivacaftor API queries executed. Original usage policy is JavaScript-only. Biomedical guidance is withheld.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "cpic",
@@ -581,7 +990,13 @@
       "licenseUrl": "https://cpicpgx.org/",
       "status": "fetched",
       "note": "Guideline redirects to a JavaScript-only ClinPGx page. G551D and F508del coverage not verified.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "gnomad",
@@ -593,7 +1008,13 @@
       "licenseUrl": "https://gnomad.broadinstitute.org/terms",
       "status": "unavailable",
       "note": "robots.txt disallows collection Biomedical figures and allele assertions withheld until terms and content can be verified.",
-      "termsStatus": "unavailable"
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "pubmed",
@@ -605,7 +1026,13 @@
       "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "ecfs",
@@ -617,7 +1044,13 @@
       "licenseUrl": "https://www.ecfs.eu/",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed. Biomedical figures and allele assertions withheld until terms and content can be verified.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "cftr2",
@@ -629,7 +1062,13 @@
       "licenseUrl": "https://cftr2.org/",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed. Biomedical figures and allele assertions withheld until terms and content can be verified.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "trials",
@@ -641,7 +1080,13 @@
       "licenseUrl": "https://clinicaltrials.gov/about-site/terms-conditions",
       "status": "fetched",
       "note": "Data fetched; no exhaustive CFTR collection claimed.",
-      "termsStatus": "fetched"
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     },
     {
       "id": "cff-screening",
@@ -652,7 +1097,13 @@
       "license": "Not verified; blocked response, content withheld",
       "licenseUrl": "https://www.cff.org/terms-use",
       "status": "unavailable",
-      "note": "Direct request returned HTTP 403. No screening rate or outcome claim is asserted."
+      "note": "Direct request returned HTTP 403. No screening rate or outcome claim is asserted.",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
     }
   ],
   "skills": [

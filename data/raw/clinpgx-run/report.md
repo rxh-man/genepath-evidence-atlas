@@ -1,6 +1,6 @@
 # ClinPGx Report
 
-**Date**: 2026-12-04 11:45 UTC
+**Date**: 2026-12-04 12:02 UTC
 **Query**: Genes: CFTR; Drugs: ivacaftor
 **API**: ClinPGx REST API v1 (https://api.clinpgx.org/v1)
 **License**: CC BY-SA 4.0

@@ -22,6 +22,8 @@ import gene from "@/lib/genepath/gene.json";
 import clinvar from "@/lib/genepath/clinvar.json";
 import pubmed from "@/lib/genepath/pubmed.json";
 import { PublicationChart } from "./publication-chart";
+import { SourceRegister } from "./sources";
+import { FactButton } from "./evidence-drawer";
 
 const story = [
   [
@@ -193,7 +195,14 @@ export function PublicDataPage() {
           <div className="insight-grid">
             <article className="insight">
               <h3>CFTR records returned by ClinVar search</h3>
-              <strong>{clinvar.esearchresult.count}</strong>
+              <strong>
+                <FactButton
+                  text={`${clinvar.esearchresult.count} query matches for CFTR[gene].`}
+                  sourceIds={["clinvar"]}
+                >
+                  {clinvar.esearchresult.count}
+                </FactButton>
+              </strong>
               <p>
                 Count of search matches, not unique classifications. Computed from NCBI ClinVar
                 E-utilities, {result.createdAt}. Query: CFTR[gene].
@@ -204,7 +213,14 @@ export function PublicDataPage() {
             </article>
             <article className="insight">
               <h3>CFTR publication search</h3>
-              <strong>{pubmed.esearchresult.count}</strong>
+              <strong>
+                <FactButton
+                  text={`${pubmed.esearchresult.count} query matches for CFTR.`}
+                  sourceIds={["pubmed"]}
+                >
+                  {pubmed.esearchresult.count}
+                </FactButton>
+              </strong>
               <p>
                 Count of PubMed search matches, not a medical conclusion. Computed from NCBI
                 E-utilities, {result.createdAt}. Query: CFTR.
@@ -276,40 +292,7 @@ export function PublicDataPage() {
         <PublicationChart />
         <section className="mt-10">
           <h2 className="text-2xl font-medium">Source register</h2>
-          <div className="source-list">
-            {result.sources.map((s) => (
-              <article key={s.id} className="source-row">
-                <div>
-                  <h3>{s.name}</h3>
-                  <p>
-                    Fetched / attempted: {s.fetchedAt}
-                    <br />
-                    {s.version}
-                  </p>
-                </div>
-                <div>
-                  <a className="source-url" href={s.url} target="_blank" rel="noreferrer">
-                    {s.url} <ArrowUpRight className="inline size-3" />
-                  </a>
-                  <p>
-                    <strong>Licence:</strong> {s.license}{" "}
-                    <a
-                      href={s.licenseUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-primary underline"
-                    >
-                      Terms ↗
-                    </a>
-                  </p>
-                  <p className="mt-2">{s.note}</p>
-                </div>
-                <Pill tone={s.status === "fetched" ? "teal" : "warning"}>
-                  {s.status === "fetched" ? "Fetched" : "Unavailable"}
-                </Pill>
-              </article>
-            ))}
-          </div>
+          <SourceRegister />
         </section>
       </div>
     </>
@@ -525,6 +508,18 @@ export function DownloadsPage() {
           patient data.
         </Notice>
         {[
+          {
+            name: "run-log.json",
+            icon: FileJson2,
+            path: "/downloads/run-log.json",
+            text: "Ten recorded roles, their tools, measured durations, Why panels and shared-file handoffs.",
+          },
+          {
+            name: "verified-claims.json",
+            icon: FileJson2,
+            path: "/downloads/verified-claims.json",
+            text: "Exact claims found in opened sources with dates. All other statements remain Not yet verified.",
+          },
           {
             name: "result.json",
             icon: FileJson2,

@@ -1,0 +1,18 @@
+{
+  "id": "qf",
+  "name": "Qatar Foundation",
+  "url": "https://www.qf.org.qa/",
+  "fetchedAt": "2026-12-04",
+  "version": "Institution homepage snapshot",
+  "license": "Not yet verified; homepage text not republished",
+  "licenseUrl": "https://www.qf.org.qa/",
+  "status": "fetched",
+  "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+  "region": "Qatar",
+  "priority": 5,
+  "opened": true,
+  "claimFound": true,
+  "verifiedAt": "2026-12-04",
+  "verificationClaim": "This opened page identifies Qatar Foundation.",
+  "httpStatus": 200
+}

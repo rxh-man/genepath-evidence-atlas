@@ -1,0 +1,18 @@
+{
+  "id": "hamad",
+  "name": "Hamad Medical Corporation",
+  "url": "https://www.hamad.qa/EN/Pages/default.aspx",
+  "fetchedAt": "2026-12-04",
+  "version": "Institution homepage snapshot",
+  "license": "Not yet verified; homepage text not republished",
+  "licenseUrl": "https://www.hamad.qa/EN/Pages/default.aspx",
+  "status": "fetched",
+  "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+  "region": "Qatar",
+  "priority": 1,
+  "opened": true,
+  "claimFound": true,
+  "verifiedAt": "2026-12-04",
+  "verificationClaim": "This opened page identifies Hamad Medical Corporation.",
+  "httpStatus": 200
+}

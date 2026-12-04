@@ -1,0 +1,853 @@
+{
+  "schemaVersion": "1.0",
+  "runId": "GP-DEMO-001",
+  "recordedAt": "2026-12-04T12:02:26.333442+00:00",
+  "completedAt": "2026-12-04T12:02:26.558303+00:00",
+  "durationMs": 224.858,
+  "usesLanguageModel": false,
+  "mode": "Fixed rules and file handoffs, no agent chat",
+  "agents": [
+    {
+      "id": "orchestrator",
+      "name": "Orchestrator",
+      "role": "Dispatch the fixed pipeline and track shared files.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "File-based dispatcher",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "demo.vcf"
+      ],
+      "produced": [
+        "plan.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.333457+00:00",
+      "durationMs": 0.261,
+      "status": "Recorded",
+      "decisions": [
+        "Dispatch the fixed fictional CFTR run."
+      ],
+      "declined": [
+        "No free-form chat or model decisions."
+      ],
+      "why": [
+        {
+          "rule": "Fixed pipeline order",
+          "decision": "Dispatch nine downstream roles",
+          "reason": "The run is reproducible from files and fixed tools."
+        }
+      ]
+    },
+    {
+      "id": "input",
+      "name": "Input",
+      "role": "Parse the fixed fictional VCF and read counts.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Synthetic VCF parser",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "plan.json",
+        "demo.vcf"
+      ],
+      "produced": [
+        "input.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.333733+00:00",
+      "durationMs": 0.339,
+      "status": "Processed",
+      "decisions": [
+        "Parsed 6 fictional rows."
+      ],
+      "declined": [
+        "No unlabelled or personal input accepted by this fixed demo."
+      ],
+      "why": [
+        {
+          "rule": "VCF parser, fixed synthetic fixture",
+          "decision": "6 rows retained",
+          "reason": "Every row belongs to the explicitly fictional input."
+        }
+      ]
+    },
+    {
+      "id": "annotation",
+      "name": "Annotation",
+      "role": "Keep public identity and annotation provenance separate from invented calls.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "variant-annotation",
+          "version": "0.1.0 \u00b7 pinned bc233d4",
+          "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+        },
+        {
+          "name": "Identity prerequisite checker",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "input.json",
+        "sources.json"
+      ],
+      "produced": [
+        "annotation.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.334084+00:00",
+      "durationMs": 0.216,
+      "status": "Not run",
+      "decisions": [
+        "Retain identity gaps on every invented allele."
+      ],
+      "declined": [
+        "No public variant annotation assigned to invented calls.",
+        "Windows support not assessed in this run."
+      ],
+      "why": [
+        {
+          "rule": "Identity prerequisite",
+          "decision": "Withhold annotation",
+          "reason": "The fixed alleles are invented; a public identity has not been established."
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "name": "Classification",
+      "role": "Apply the actual ACMG engine and read-count self-audit.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "clinical-variant-reporter",
+          "version": "0.1.0 \u00b7 pinned bc233d4",
+          "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+        }
+      ],
+      "received": [
+        "input.json",
+        "annotation.json"
+      ],
+      "produced": [
+        "classification.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.334310+00:00",
+      "durationMs": 0.545,
+      "status": "Engine executed",
+      "decisions": [
+        "Checked 6 fictional calls with the actual ClawBio engine."
+      ],
+      "declined": [
+        "No classification asserted from unverified allele identity."
+      ],
+      "why": [
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-01",
+          "decision": "Classification withheld / ALLELE_IMBALANCE",
+          "reason": "Fictional alternate reads 2 of 84; minimum alternate reads 4, heterozygous fraction floor 20%, from pinned ClawBio self-audit."
+        },
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-02",
+          "decision": "Classification withheld / NO_GENOTYPE_CALL",
+          "reason": "Fictional alternate reads 0 of 30; minimum alternate reads 4, heterozygous fraction floor 20%, from pinned ClawBio self-audit."
+        },
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-03",
+          "decision": "Classification withheld",
+          "reason": "No public identity or activated evidence criterion is available."
+        },
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-04",
+          "decision": "Classification withheld",
+          "reason": "No public identity or activated evidence criterion is available."
+        },
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-05",
+          "decision": "Classification withheld",
+          "reason": "No public identity or activated evidence criterion is available."
+        },
+        {
+          "rule": "ClawBio ACMG engine + self-audit / DEMO-CFTR-06",
+          "decision": "Classification withheld",
+          "reason": "No public identity or activated evidence criterion is available."
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "name": "Medicine",
+      "role": "Query public medicine references without inferring access or allele guidance.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "clinpgx",
+          "version": "0.1.0 \u00b7 pinned bc233d4",
+          "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+        }
+      ],
+      "received": [
+        "classification.json"
+      ],
+      "produced": [
+        "medicine.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.334867+00:00",
+      "durationMs": 140.364,
+      "status": "Executed",
+      "decisions": [
+        "Public CFTR gene and ivacaftor query attempted."
+      ],
+      "declined": [
+        "No invented allele matched to a guideline or label.",
+        "No Qatar medicine access assertion."
+      ],
+      "why": [
+        {
+          "rule": "Actual ClawBio clinpgx CLI",
+          "decision": "Retain raw response; withhold allele conclusions",
+          "reason": "Source usage terms and exact allele lists remain unverified."
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "name": "Case",
+      "role": "Match shared calls and symptoms in the fictional library.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Fictional case intersection checker",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "classification.json",
+        "medicine.json"
+      ],
+      "produced": [
+        "cases.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.475257+00:00",
+      "durationMs": 0.49,
+      "status": "Computed",
+      "decisions": [
+        "Linked 5 fictional cases with 5 shared-file edges."
+      ],
+      "declined": [
+        "Similarity does not establish a clinical cause or outcome."
+      ],
+      "why": [
+        {
+          "rule": "Intersection of invented call IDs and symptom IDs",
+          "decision": "Retain shared-term and shared-call links",
+          "reason": "Only the fictional library was read."
+        }
+      ]
+    },
+    {
+      "id": "ranking",
+      "name": "Ranking",
+      "role": "Order unresolved gaps first, then fictional symptom matches.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Gap-first ranking rule",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "classification.json",
+        "cases.json"
+      ],
+      "produced": [
+        "ranking.json",
+        "result.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.475761+00:00",
+      "durationMs": 1.007,
+      "status": "Computed",
+      "decisions": [
+        "Order gaps before fictional symptom counts."
+      ],
+      "declined": [
+        "Matched symptom terms are not probabilities or clinical conclusions."
+      ],
+      "why": [
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-01 ranked 1",
+          "reason": "Read support needs review. 3 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        },
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-02 ranked 2",
+          "reason": "No genotype was called. 2 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        },
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-03 ranked 3",
+          "reason": "Public identity and annotation have not been verified. 3 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        },
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-04 ranked 4",
+          "reason": "Public identity and annotation have not been verified. 2 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        },
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-05 ranked 5",
+          "reason": "Public identity and annotation have not been verified. 1 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        },
+        {
+          "rule": "Gap group, then matched-term count",
+          "decision": "DEMO-CFTR-06 ranked 6",
+          "reason": "Public identity and annotation have not been verified. 1 fictional symptom terms match the demo mapping. Not ranked higher because: Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps."
+        }
+      ]
+    },
+    {
+      "id": "checker",
+      "name": "Checker",
+      "role": "Check the result file independently before report output.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Independent result checker",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "result.json"
+      ],
+      "produced": [
+        "checker.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.476782+00:00",
+      "durationMs": 26.078,
+      "status": "Passed",
+      "decisions": [
+        "Checked only the structured result file."
+      ],
+      "declined": [
+        "Does not verify medical accuracy or source entailment."
+      ],
+      "why": [
+        {
+          "rule": "Independent source, phase and medicine invariants",
+          "decision": "Passed",
+          "reason": "0 source-reference flags, computed from result.json. Claim-level verification remains separate."
+        }
+      ]
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "role": "Render fixed plain-language templates from the checked result.",
+      "human": false,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Deterministic report writer",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "ranking.json",
+        "checker.json",
+        "result.json"
+      ],
+      "produced": [
+        "result.json",
+        "family.json",
+        "reports.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.502879+00:00",
+      "durationMs": 54.561,
+      "status": "Produced",
+      "decisions": [
+        "Generate three views from a shared result file."
+      ],
+      "declined": [
+        "No language model writes or decides this report.",
+        "No family release before fictional human review."
+      ],
+      "why": [
+        {
+          "rule": "Deterministic report templates",
+          "decision": "Emit checked views and short family story",
+          "reason": "The same sourced result drives each view. Reading grade is a computed approximation."
+        }
+      ]
+    },
+    {
+      "id": "sign-off",
+      "name": "Sign-off",
+      "role": "A human clinician reviews before sharing. This is not an agent.",
+      "human": true,
+      "usesLanguageModel": false,
+      "tools": [
+        {
+          "name": "Session-only fictional approval gate",
+          "version": "GENEPATH 1.0",
+          "url": null
+        }
+      ],
+      "received": [
+        "result.json",
+        "reports.json"
+      ],
+      "produced": [
+        "signoff.json"
+      ],
+      "startedAt": "2026-12-04T12:02:26.557459+00:00",
+      "durationMs": 0.245,
+      "status": "Awaiting human review",
+      "decisions": [
+        "Keep the family view locked in the recorded run."
+      ],
+      "declined": [
+        "No agent can perform the human sign-off.",
+        "No approval wait time is invented."
+      ],
+      "why": [
+        {
+          "rule": "Human-only, named, run-bound approval",
+          "decision": "Await fictional clinical review",
+          "reason": "Recorded duration measures creation of the pending state, not a completed review."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "agentId": "orchestrator",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.333457+00:00",
+      "offsetMs": 0.003,
+      "message": "Orchestrator starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "orchestrator",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.333457+00:00",
+      "offsetMs": 0.05,
+      "message": "Loading File-based dispatcher \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "File-based dispatcher",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "orchestrator",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.333723+00:00",
+      "offsetMs": 0.275,
+      "message": "Orchestrator \u00b7 Recorded",
+      "tool": null,
+      "durationMs": 0.261
+    },
+    {
+      "agentId": "input",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.333733+00:00",
+      "offsetMs": 0.279,
+      "message": "Input starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "input",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.333733+00:00",
+      "offsetMs": 0.371,
+      "message": "Loading Synthetic VCF parser \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Synthetic VCF parser",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "input",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.334075+00:00",
+      "offsetMs": 0.626,
+      "message": "Input \u00b7 Processed",
+      "tool": null,
+      "durationMs": 0.339
+    },
+    {
+      "agentId": "annotation",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.334084+00:00",
+      "offsetMs": 0.63,
+      "message": "Annotation starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "annotation",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.334084+00:00",
+      "offsetMs": 0.692,
+      "message": "Loading variant-annotation \u00b7 0.1.0 \u00b7 pinned bc233d4",
+      "tool": {
+        "name": "variant-annotation",
+        "version": "0.1.0 \u00b7 pinned bc233d4",
+        "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "annotation",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.334084+00:00",
+      "offsetMs": 0.694,
+      "message": "Loading Identity prerequisite checker \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Identity prerequisite checker",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "annotation",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.334302+00:00",
+      "offsetMs": 0.853,
+      "message": "Annotation \u00b7 Not run",
+      "tool": null,
+      "durationMs": 0.216
+    },
+    {
+      "agentId": "classification",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.334310+00:00",
+      "offsetMs": 0.856,
+      "message": "Classification starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "classification",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.334310+00:00",
+      "offsetMs": 0.931,
+      "message": "Loading clinical-variant-reporter \u00b7 0.1.0 \u00b7 pinned bc233d4",
+      "tool": {
+        "name": "clinical-variant-reporter",
+        "version": "0.1.0 \u00b7 pinned bc233d4",
+        "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "classification",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.334858+00:00",
+      "offsetMs": 1.409,
+      "message": "Classification \u00b7 Engine executed",
+      "tool": null,
+      "durationMs": 0.545
+    },
+    {
+      "agentId": "medicine",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.334867+00:00",
+      "offsetMs": 1.413,
+      "message": "Medicine starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "medicine",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.334867+00:00",
+      "offsetMs": 1.461,
+      "message": "Loading clinpgx \u00b7 0.1.0 \u00b7 pinned bc233d4",
+      "tool": {
+        "name": "clinpgx",
+        "version": "0.1.0 \u00b7 pinned bc233d4",
+        "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "medicine",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.475241+00:00",
+      "offsetMs": 141.796,
+      "message": "Medicine \u00b7 Executed",
+      "tool": null,
+      "durationMs": 140.364
+    },
+    {
+      "agentId": "case",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.475257+00:00",
+      "offsetMs": 141.804,
+      "message": "Case starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "case",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.475257+00:00",
+      "offsetMs": 141.903,
+      "message": "Loading Fictional case intersection checker \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Fictional case intersection checker",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "case",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.475751+00:00",
+      "offsetMs": 142.303,
+      "message": "Case \u00b7 Computed",
+      "tool": null,
+      "durationMs": 0.49
+    },
+    {
+      "agentId": "ranking",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.475761+00:00",
+      "offsetMs": 142.307,
+      "message": "Ranking starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "ranking",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.475761+00:00",
+      "offsetMs": 142.393,
+      "message": "Loading Gap-first ranking rule \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Gap-first ranking rule",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "ranking",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.476772+00:00",
+      "offsetMs": 143.324,
+      "message": "Ranking \u00b7 Computed",
+      "tool": null,
+      "durationMs": 1.007
+    },
+    {
+      "agentId": "checker",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.476782+00:00",
+      "offsetMs": 143.328,
+      "message": "Checker starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "checker",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.476782+00:00",
+      "offsetMs": 143.396,
+      "message": "Loading Independent result checker \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Independent result checker",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "checker",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.502867+00:00",
+      "offsetMs": 169.421,
+      "message": "Checker \u00b7 Passed",
+      "tool": null,
+      "durationMs": 26.078
+    },
+    {
+      "agentId": "writer",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.502879+00:00",
+      "offsetMs": 169.426,
+      "message": "Writer starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "writer",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.502879+00:00",
+      "offsetMs": 169.583,
+      "message": "Loading Deterministic report writer \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Deterministic report writer",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "writer",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.557447+00:00",
+      "offsetMs": 224.001,
+      "message": "Writer \u00b7 Produced",
+      "tool": null,
+      "durationMs": 54.561
+    },
+    {
+      "agentId": "sign-off",
+      "event": "start",
+      "at": "2026-12-04T12:02:26.557459+00:00",
+      "offsetMs": 224.005,
+      "message": "Sign-off starts",
+      "tool": null,
+      "durationMs": null
+    },
+    {
+      "agentId": "sign-off",
+      "event": "tool",
+      "at": "2026-12-04T12:02:26.557459+00:00",
+      "offsetMs": 224.121,
+      "message": "Loading Session-only fictional approval gate \u00b7 GENEPATH 1.0",
+      "tool": {
+        "name": "Session-only fictional approval gate",
+        "version": "GENEPATH 1.0",
+        "url": null
+      },
+      "durationMs": null
+    },
+    {
+      "agentId": "sign-off",
+      "event": "done",
+      "at": "2026-12-04T12:02:26.557706+00:00",
+      "offsetMs": 224.257,
+      "message": "Sign-off \u00b7 Awaiting human review",
+      "tool": null,
+      "durationMs": 0.245
+    }
+  ],
+  "handoffs": [
+    {
+      "from": "orchestrator",
+      "to": "input",
+      "file": "plan.json",
+      "sha256": "16af5c2fee7bcef156fc6cd162a917b373642d69f6c3a8a71d60c9ee0f138250",
+      "at": "2026-12-04T12:02:26.333733+00:00"
+    },
+    {
+      "from": "input",
+      "to": "annotation",
+      "file": "input.json",
+      "sha256": "2c9f039ac7d5c14490037fc55b5f817a063c8951ac3eae77212170711e226f9b",
+      "at": "2026-12-04T12:02:26.334084+00:00"
+    },
+    {
+      "from": "input",
+      "to": "classification",
+      "file": "input.json",
+      "sha256": "2c9f039ac7d5c14490037fc55b5f817a063c8951ac3eae77212170711e226f9b",
+      "at": "2026-12-04T12:02:26.334310+00:00"
+    },
+    {
+      "from": "annotation",
+      "to": "classification",
+      "file": "annotation.json",
+      "sha256": "dd3a3f64e236caa12d3eb6ab871e30a4a50ec24aebf07980febc2a060455102a",
+      "at": "2026-12-04T12:02:26.334310+00:00"
+    },
+    {
+      "from": "classification",
+      "to": "medicine",
+      "file": "classification.json",
+      "sha256": "dafb6ae2587c868f89cc9239f2bf6332ed3ec49cfa00c0313b436f97575190a1",
+      "at": "2026-12-04T12:02:26.334867+00:00"
+    },
+    {
+      "from": "classification",
+      "to": "case",
+      "file": "classification.json",
+      "sha256": "dafb6ae2587c868f89cc9239f2bf6332ed3ec49cfa00c0313b436f97575190a1",
+      "at": "2026-12-04T12:02:26.475257+00:00"
+    },
+    {
+      "from": "medicine",
+      "to": "case",
+      "file": "medicine.json",
+      "sha256": "98c7cf29684a50a0def8e0841cdf1a9de6abef4ffcbd7d6f55198234bae1fcd5",
+      "at": "2026-12-04T12:02:26.475257+00:00"
+    },
+    {
+      "from": "case",
+      "to": "ranking",
+      "file": "cases.json",
+      "sha256": "7e154cb56e73dc8f53f4bbf1e0d0342230e11337038a6794f67ff77ceecfee52",
+      "at": "2026-12-04T12:02:26.475761+00:00"
+    },
+    {
+      "from": "ranking",
+      "to": "checker",
+      "file": "result.json",
+      "sha256": "de83be68cc1d624381b77e6b2ec4a10ba2d3ee3596e7ce44aa0c09f4565e56d3",
+      "at": "2026-12-04T12:02:26.476782+00:00"
+    },
+    {
+      "from": "checker",
+      "to": "writer",
+      "file": "checker.json",
+      "sha256": "74584696da5cd20c50040d9c157bc2ec2ef35bd34b1a989b9ff44e9a20fa710e",
+      "at": "2026-12-04T12:02:26.502879+00:00"
+    },
+    {
+      "from": "ranking",
+      "to": "writer",
+      "file": "ranking.json",
+      "sha256": "2f8484117998b1d705915bdebcf20f7b2a1def1cfd933b1a2629ad609fc3fbd4",
+      "at": "2026-12-04T12:02:26.502879+00:00"
+    },
+    {
+      "from": "writer",
+      "to": "sign-off",
+      "file": "reports.json",
+      "sha256": "63c2389e064576e9caead87dd91c5c90849cbedd3f81225b808216f15d7ec6a1",
+      "at": "2026-12-04T12:02:26.557459+00:00"
+    }
+  ],
+  "timingNote": "Measured wall-clock durations. Medicine may use the ClawBio public-reference cache. Pending sign-off duration is gate preparation, not review time."
+}

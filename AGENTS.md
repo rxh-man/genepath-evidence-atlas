@@ -38,3 +38,7 @@ use the editor.
 - Pin vendored ClawBio code and retain its MIT licence; distinguish classification-engine execution from the deferred annotation CLI so execution claims stay accurate.
 - Store raw fetched snapshots under data/raw and serve only processed public summaries; unverified usage terms withhold biomedical assertions.
 - Define visual styling and motion in src/styles.css with semantic tokens; reusable report controls use the existing design-system buttons.
+
+- Generate agent roles, Why panels, event timing and handoff metadata from measured Python execution logs; never fabricate outcomes or mark replay as live.
+- Keep an exact-claim verification registry separate from source access; only an opened source, matched claim and dated record can produce a Verified badge.
+- Use a shared evidence drawer for report facts and a stable Qatar-first source ordering; institution identity does not verify biomedical or event claims.

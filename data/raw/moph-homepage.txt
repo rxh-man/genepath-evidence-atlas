@@ -1,0 +1,2623 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html dir="ltr" class="ms-isBot" lang="en-US">
+    
+    <head><meta http-equiv="X-UA-Compatible" content="IE=11" /><meta name="google-site-verification" content="JLfv7BJ5RlrX-f_pxyFu3qDxECsJvtYaAksfn0mdCd8" /><meta name="GENERATOR" content="Microsoft SharePoint" /><meta http-equiv="Content-type" content="text/html; charset=utf-8" /><meta http-equiv="Expires" content="0" /><meta name="format-detection" content="telephone=no" /><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" /><meta name="description" content="Ministry of Public Health.وزارة الصحة العامة" /><meta name="keywords" content="Ministry of Public Health, Qatar, MOPH, health services, healthcare Qatar, وزارة الصحة العامة, قطر" />
+            <style type="text/css">
+                #sideNav { display:none } 
+                 body #mainContainer{     flex: 0 0 100%;
+    max-width: 100%;} 
+            </style>
+        <meta name="msapplication-TileImage" content="/_layouts/15/images/SharePointMetroAppTile.png" /><meta name="msapplication-TileColor" content="#0072C6" /><title>
+	Ministry of Public Health -
+            
+            
+            Homepage
+            
+        
+</title><link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/_layouts/15/1033/styles/Themable/corev15.css?rev=VY%2BwyEmZ4VeBNMq6%2BgwRaA%3D%3DTAG0"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/en-US/css/bootstrap.min.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/css/jquery-responsiveGallery.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/css/moph_style.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/en-US/css/moph_styleDir.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/css/animations.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/css/lightslider.min.css"/>
+<link rel="stylesheet" type="text/css" href="https://mophqcinternetcdn.azureedge.net/Style%20Library/MOPH/css/bootstrap-datepicker3.css"/>
+<script type="text/javascript" src="https://mophqcinternetcdn.azureedge.net/_layouts/15/1033/initstrings.js?rev=2WxjgxyM2qXGgY9r2nHW8A%3D%3DTAG0"></script>
+<script type="text/javascript" src="https://mophqcinternetcdn.azureedge.net/_layouts/15/init.js?rev=YPuH2sG56FuG1bnyGzRzFQ%3D%3DTAG0"></script>
+<script type="text/javascript" src="/ScriptResource.axd?d=ud0u8iRMMeUPxthVCoZkB0c7OsIK-mwvj87ZVma-DdVg-EGoO-oA1e30SqLpkbXs9TY5a2jm1jGORZd8GUvjdhTNRyQllRs_ruaEGoClrr5CViRQdlOwmCk8bXwuSm-6wAQHzmB1qLoomTRG73lEClQTQWgmeimzpJ4BsvT6XHTjVKUSS-bEp0j1cxbpcFaW0&amp;t=fffffffff7f39b88"></script>
+<script type="text/javascript" src="https://mophqcinternetcdn.azureedge.net/_layouts/15/blank.js?rev=xLMlyjalEDldDyf8i1bPEg%3D%3DTAG0"></script>
+<script type="text/javascript">RegisterSod("require.js", "\u002f_layouts\u002f15\u002frequire.js?rev=4UhLIF\u00252FezOvmGnh\u00252Fs0LLpA\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("strings.js", "\u002f_layouts\u002f15\u002f1033\u002fstrings.js?rev=k\u00252FSaOdWtcHDDvsb\u00252FUFykOA\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.res.resx", "\u002f_layouts\u002f15\u002f1033\u002fsp.res.js?rev=wAoMiKx7gNtLcYzRgm0ujg\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.runtime.js", "\u002f_layouts\u002f15\u002fsp.runtime.js?rev=tWdA2V2hBgic\u00252FT6i\u00252B\u00252FJ2Ew\u00253D\u00253DTAG0");RegisterSodDep("sp.runtime.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("sp.js", "\u002f_layouts\u002f15\u002fsp.js?rev=CqEPe0htc\u00252FnIVFfms\u00252FIxTw\u00253D\u00253DTAG0");RegisterSodDep("sp.js", "sp.runtime.js");RegisterSodDep("sp.js", "sp.ui.dialog.js");RegisterSodDep("sp.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("sp.init.js", "\u002f_layouts\u002f15\u002fsp.init.js?rev=clAHmeKFMzku\u00252BqTFs0HHUw\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.ui.dialog.js", "\u002f_layouts\u002f15\u002fsp.ui.dialog.js?rev=HnfeuKjAJSpaMwixLLIEDA\u00253D\u00253DTAG0");RegisterSodDep("sp.ui.dialog.js", "sp.init.js");RegisterSodDep("sp.ui.dialog.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("core.js", "\u002f_layouts\u002f15\u002fcore.js?rev=oYLuS7oM9VicA6Bp4aBmew\u00253D\u00253DTAG0");RegisterSodDep("core.js", "strings.js");</script>
+<script type="text/javascript">RegisterSod("menu.js", "\u002f_layouts\u002f15\u002fmenu.js?rev=f7Wm9Hx7NnwHn\u00252FjP\u00252FTQp7Q\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("mQuery.js", "\u002f_layouts\u002f15\u002fmquery.js?rev=TfhBhHoCfy1DPEh40\u00252Fp23g\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("callout.js", "\u002f_layouts\u002f15\u002fcallout.js?rev=MljUBny1CFG6spbWcM3lWw\u00253D\u00253DTAG0");RegisterSodDep("callout.js", "strings.js");RegisterSodDep("callout.js", "mQuery.js");RegisterSodDep("callout.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("sp.core.js", "\u002f_layouts\u002f15\u002fsp.core.js?rev=Z44rHB8PffrQPbo6HZC6HQ\u00253D\u00253DTAG0");RegisterSodDep("sp.core.js", "strings.js");RegisterSodDep("sp.core.js", "sp.init.js");RegisterSodDep("sp.core.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("clienttemplates.js", "\u002f_layouts\u002f15\u002fclienttemplates.js?rev=XGrin\u00252BBgSMZ73oisG97QgQ\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sharing.js", "\u002f_layouts\u002f15\u002fsharing.js?rev=1z7Hb\u00252FJLJPX3Nt\u00252FzWYpfSw\u00253D\u00253DTAG0");RegisterSodDep("sharing.js", "strings.js");RegisterSodDep("sharing.js", "mQuery.js");RegisterSodDep("sharing.js", "clienttemplates.js");RegisterSodDep("sharing.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("suitelinks.js", "\u002f_layouts\u002f15\u002fsuitelinks.js?rev=WaKCIoN7lbKxpgwcaXKJsQ\u00253D\u00253DTAG0");RegisterSodDep("suitelinks.js", "strings.js");RegisterSodDep("suitelinks.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("userprofile", "\u002f_layouts\u002f15\u002fsp.userprofiles.js?rev=cx6U8sP\u00252ByP0OFLjk6ekyIg\u00253D\u00253DTAG0");RegisterSodDep("userprofile", "sp.runtime.js");</script>
+<script type="text/javascript">RegisterSod("followingcommon.js", "\u002f_layouts\u002f15\u002ffollowingcommon.js?rev=KM4oS914egSz2TslqiIzcQ\u00253D\u00253DTAG0");RegisterSodDep("followingcommon.js", "strings.js");RegisterSodDep("followingcommon.js", "sp.js");RegisterSodDep("followingcommon.js", "userprofile");RegisterSodDep("followingcommon.js", "core.js");RegisterSodDep("followingcommon.js", "mQuery.js");</script>
+<script type="text/javascript">RegisterSod("profilebrowserscriptres.resx", "\u002f_layouts\u002f15\u002f1033\u002fprofilebrowserscriptres.js?rev=qwf69WaVc1mYlJLXqmZmVA\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.ui.mysitecommon.js", "\u002f_layouts\u002f15\u002fsp.ui.mysitecommon.js?rev=FrquuGzUNTjciGnstEuZ6w\u00253D\u00253DTAG0");RegisterSodDep("sp.ui.mysitecommon.js", "sp.init.js");RegisterSodDep("sp.ui.mysitecommon.js", "sp.runtime.js");RegisterSodDep("sp.ui.mysitecommon.js", "userprofile");RegisterSodDep("sp.ui.mysitecommon.js", "profilebrowserscriptres.resx");</script>
+<script type="text/javascript">RegisterSod("browserScript", "\u002f_layouts\u002f15\u002fnon_ie.js?rev=v3ymou3aP9sKV8xFuQ\u00252Bu5Q\u00253D\u00253DTAG0");RegisterSodDep("browserScript", "strings.js");</script>
+<script type="text/javascript">RegisterSod("inplview", "\u002f_layouts\u002f15\u002finplview.js?rev=NftH85thZrEjVQ9PCKWDew\u00253D\u00253DTAG0");RegisterSodDep("inplview", "strings.js");RegisterSodDep("inplview", "core.js");RegisterSodDep("inplview", "clienttemplates.js");RegisterSodDep("inplview", "sp.js");</script>
+<script type="text/javascript">RegisterSod("dragdrop.js", "\u002f_layouts\u002f15\u002fdragdrop.js?rev=7UtX9SS41pXuBR0aqTooYQ\u00253D\u00253DTAG0");RegisterSodDep("dragdrop.js", "strings.js");</script>
+<script type="text/javascript">RegisterSod("quicklaunch.js", "\u002f_layouts\u002f15\u002fquicklaunch.js?rev=8CfJoRiFAu0kylA2vvA9xQ\u00253D\u00253DTAG0");RegisterSodDep("quicklaunch.js", "strings.js");RegisterSodDep("quicklaunch.js", "dragdrop.js");</script>
+<link type="text/xml" rel="alternate" href="/english/_vti_bin/spsdisco.aspx" />
+        
+            
+            
+            
+            
+            
+        
+        <link rel="canonical" href="https://www.moph.gov.qa:443/english/Pages/default.aspx" />
+        <link rel="icon" href="/Style Library/MOPH/images/favicon.ico" type="image/x-icon" /><link rel="shortcut icon" href="/Style Library/MOPH/images/favicon.ico" type="image/x-icon" /><link id="ctl00_favicon" rel="shortcut icon" href="/Style Library/MOPH/images/favicon.ico" type="image/vnd.microsoft.icon" /><link rel="apple-touch-icon" sizes="57x57" href="/Style Library/MOPH/images/ico/apple-icon-57x57.png" /><link rel="apple-touch-icon" sizes="60x60" href="/Style Library/MOPH/images/ico/apple-icon-60x60.png" /><link rel="apple-touch-icon" sizes="72x72" href="/Style Library/MOPH/images/ico/apple-icon-72x72.png" /><link rel="apple-touch-icon" sizes="76x76" href="/Style Library/MOPH/images/ico/apple-icon-76x76.png" /><link rel="apple-touch-icon" sizes="114x114" href="/Style Library/MOPH/images/ico/apple-icon-114x114.png" /><link rel="apple-touch-icon" sizes="120x120" href="/Style Library/MOPH/images/ico/apple-icon-120x120.png" /><link rel="apple-touch-icon" sizes="144x144" href="/Style Library/MOPH/images/ico/apple-icon-144x144.png" /><link rel="apple-touch-icon" sizes="152x152" href="/Style Library/MOPH/images/ico/apple-icon-152x152.png" /><link rel="apple-touch-icon" sizes="180x180" href="/Style Library/MOPH/images/ico/apple-icon-180x180.png" /><link rel="icon" type="image/png" sizes="192x192" href="/Style Library/MOPH/images/ico/android-icon-192x192.png" /><link rel="icon" type="image/png" sizes="32x32" href="/Style Library/MOPH/images/ico/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="96x96" href="/Style Library/MOPH/images/ico/favicon-96x96.png" /><link rel="icon" type="image/png" sizes="16x16" href="/Style Library/MOPH/images/ico/favicon-16x16.png" /><meta name="msapplication-TileColor" content="#ffffff" /><meta name="msapplication-TileImage" content="/Style Library/MOPH/images/ico/ms-icon-144x144.png" /><meta name="theme-color" content="#ffffff" /><meta property="og:type" content="object" /><link href="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/fontawesome5Local/css/moph_all.min.css" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" /><link rel="shortcut icon" href="/Style Library/MOPH/images/favicon.ico" type="image/vnd.microsoft.icon" id="favicon" /><link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <!-- 
+To collect user behavior analytics tools about your application, 
+insert the following script into each page you want to track.
+Place this code immediately before the closing 
+<meta property="og:title" Content="Ministry of Public Health" />
+<meta property="og:description" Content="The Ministry of Public Health serves to improve the health of the population of Qatar with its many advanced protection, promotion, prevention, diagnosis, treatment, and rehabilitation services." />
+<meta property="og:url" Content="https://www.moph.gov.qa/english" />
+<meta property="fb:app_id" Content="625327528301988" />
+<meta property="og:image" Content="https://www.moph.gov.qa:443/Style%20Library/MOPH/images/MOPH-ogImagFacebook.jpg" />
+<meta property="og:image:width" Content="1200" />
+<meta property="og:image:height" Content="630" />
+<meta property="twitter:card" Content="summary_large_image" />
+<meta property="twitter:title" Content="Ministry of Public Health" />
+<meta property="twitter:site" Content="@MOPHQatar" />
+<meta property="twitter:image" Content="https://www.moph.gov.qa:443/Style%20Library/MOPH/images/MOPH-ogImagFacebook.jpg" />
+<meta property="twitter:domain" Content="https://www.moph.gov.qa/english" />
+</head> tag,
+and before any other scripts. Your first data will appear 
+automatically in just a few seconds.
+-->
+        <script type="text/javascript">//<![CDATA[
+!function(T,l,y){var S=T.location,k="script",D="connectionString",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"id"]=a[b](),n[E+"type"]=a,n["ai.operation.name"]=S&&S.pathname||"_unknown_",n["ai.internal.sdkVersion"]="javascript:snippet_"+(m.sv||m.version),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}if(!e[C]){var r=e.endpointsuffix,o=r?e.location:null;e[C]="https://"+(o?o+".":"")+"dc."+(r||"services.visualstudio.com")}return e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(r=v(c,"Exception")).data).baseType="ExceptionData",o.baseData.exceptions=[{typeName:"SDKLoadFailed",message:n.replace(/\./g,"-"),hasFullStack:!1,stack:n+"\nSnippet failed to load ["+a+"] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: "+(S&&S.pathname||"_unknown_")+"\nEndpoint: "+i,parsedStack:[]}],r)),l.push(function(e,t,n,a){var i=v(c,"Message"),r=i.data;r.baseType="MessageData";var o=r.baseData;return o.message='AI (Internal): 99 message:"'+("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) ("+n+")").replace(/\"/g,"")+'"',o.properties={endpoint:a},i}(0,0,t,p)),function(e,t){if(JSON){var n=T.fetch;if(n&&!y.useXhr)n(t,{method:N,body:JSON.stringify(e),mode:"cors"});else if(XMLHttpRequest){var a=new XMLHttpRequest;a.open(N,t),a.setRequestHeader("Content-type","application/json"),a.send(JSON.stringify(e))}}}(l,p))}function i(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var e=function(){var n=l.createElement(k);n.src=h;var e=y[w];return!e&&""!==e||"undefined"==n[w]||(n[w]=e),n.onload=i,n.onerror=a,n.onreadystatechange=function(e,t){"loaded"!==n.readyState&&"complete"!==n.readyState||i(0,t)},n}();y.ld<0?l.getElementsByTagName("head")[0].appendChild(e):setTimeout(function(){l.getElementsByTagName(k)[0].parentNode.appendChild(e)},y.ld||0)}try{m.cookie=l.cookie}catch(p){}function t(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var n="track",r="TrackPage",o="TrackEvent";t([n+"Event",n+"PageView",n+"Exception",n+"Trace",n+"DependencyData",n+"Metric",n+"PageViewPerformance","start"+r,"stop"+r,"start"+o,"stop"+o,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var s=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};if(!0!==d[I]&&!0!==s[I]){var c="onerror";t(["_"+c]);var u=T[c];T[c]=function(e,t,n,a,i){var r=u&&u(e,t,n,a,i);return!0!==r&&m["_"+c]({message:e,url:t,lineNumber:n,columnNumber:a,error:i}),r},d.autoExceptionInstrumented=!0}return m}(y.cfg);function a(){y.onInit&&y.onInit(n)}(T[t]=n).queue&&0===n.queue.length?(n.queue.push(a),n.trackPageView({})):a()}(window,document,{
+src: "https://js.monitor.azure.com/scripts/b/ai.2.min.js", // The SDK URL Source
+// name: "appInsights", // Global SDK Instance name defaults to "appInsights" when not supplied
+// ld: 0, // Defines the load delay (in ms) before attempting to load the sdk. -1 = block page load and add to head. (default) = 0ms load after timeout,
+// useXhr: 1, // Use XHR instead of fetch to report failures (if available),
+crossOrigin: "anonymous", // When supplied this will add the provided value as the cross origin attribute on the script tag
+// onInit: null, // Once the application insights instance has loaded and initialized this callback function will be called with 1 argument -- the sdk instance (DO NOT ADD anything to the sdk.queue -- As they won't get called)
+cfg: { // Application Insights Configuration
+    connectionString: "InstrumentationKey=917d1f2b-68ab-438a-88a9-99bec2f3f3cb;IngestionEndpoint=https://qatarcentral-0.in.applicationinsights.azure.com/;LiveEndpoint=https://qatarcentral.livediagnostics.monitor.azure.com/;ApplicationId=83c631f8-466c-4852-b8b2-31d2790f9bc7"
+    /* ...Other Configuration Options... */
+}});
+
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/jquery-3.3.1.min.js" type="text/javascript">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/tether.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/popper.min.js" type="text/javascript">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/bootstrap.min.js" type="text/javascript">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/jquery.touchSwipe.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/bootstrap-datepicker.min.js" type="text/javascript">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/bootstrap-datepicker.ar.min.js" type="text/javascript">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/1033/advancya.components/js/date.js?rev=dcRa3warKYrWpSCUmMYxaw%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/lightslider.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/jquery.pagination_v1.3.js?rev=3QlasVkJniYpnVi8ljkBFA%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/handlebars_v3.0.3.min.js?rev=lkutx1v7%2B2LLi3T52nV83g%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/handlebars_group_by_v1.0.0.js?rev=ZbtgX%2F0j6zriTKLbIx38dQ%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/advancya.components.utilities_v1.0.0.js?rev=lmmal4wCs0%2FO0CGqgiV3AA%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/advancya.components.content.query_v1.0.0.js?rev=q5fyh0t56p0ooKgdzOToXQ%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/advancya.components.content.query.formatters_v1.0.0.js?rev=yLGcJO4kY2rrT8sPg24D7g%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/advancya.components/js/advancya.components.content.query.manager_v1.0.0.js?rev=8cCOIaUgL%2BNL%2BJozreAAXw%3D%3DTAG0">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/handlebars/Controllers/commonHelper.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/jquery.simplePagination.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/moment-with-locales.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script async="async" type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5c4ad69e751c1aec">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+<![CDATA[ [if IE 9] ]]>        <style type="text/css">//<![CDATA[
+    .ms-core-animation-transparent
+    {
+        opacity:0;
+    }
+    .ms-isBot .ms-core-animation-transparent
+    {
+        opacity:1;
+    }
+    
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></style>
+<![CDATA[ [endif] ]]>        <!--[if lte IE 8]>
+    <style type="text/css">//<![CDATA[
+    .ms-core-animation-transparent,
+    .ms-core-animation-transparent img
+    {
+       -ms-filter:"alpha(opacity=0)";
+    }
+    .ms-isBot .ms-core-animation-transparent,
+    .ms-isBot .ms-core-animation-transparent img
+    {
+       -ms-filter:"";
+    }
+    //]]></style>
+    <![endif]-->
+        </head>
+    <body onhashchange="if (typeof(_spBodyOnHashChange) != 'undefined') _spBodyOnHashChange();"><form method="post" action="./default.aspx" id="aspnetForm">
+<input type="hidden" name="_wpcmWpid" id="_wpcmWpid" value="" />
+<input type="hidden" name="wpcmVal" id="wpcmVal" value="" />
+<input type="hidden" name="MSOWebPartPage_PostbackSource" id="MSOWebPartPage_PostbackSource" value="" />
+<input type="hidden" name="MSOTlPn_SelectedWpId" id="MSOTlPn_SelectedWpId" value="" />
+<input type="hidden" name="MSOTlPn_View" id="MSOTlPn_View" value="0" />
+<input type="hidden" name="MSOTlPn_ShowSettings" id="MSOTlPn_ShowSettings" value="False" />
+<input type="hidden" name="MSOGallery_SelectedLibrary" id="MSOGallery_SelectedLibrary" value="" />
+<input type="hidden" name="MSOGallery_FilterString" id="MSOGallery_FilterString" value="" />
+<input type="hidden" name="MSOTlPn_Button" id="MSOTlPn_Button" value="none" />
+<input type="hidden" name="__REQUESTDIGEST" id="__REQUESTDIGEST" value="noDigest" />
+<input type="hidden" name="MSOSPWebPartManager_DisplayModeName" id="MSOSPWebPartManager_DisplayModeName" value="Browse" />
+<input type="hidden" name="MSOSPWebPartManager_ExitingDesignMode" id="MSOSPWebPartManager_ExitingDesignMode" value="false" />
+<input type="hidden" name="MSOWebPartPage_Shared" id="MSOWebPartPage_Shared" value="" />
+<input type="hidden" name="MSOLayout_LayoutChanges" id="MSOLayout_LayoutChanges" value="" />
+<input type="hidden" name="MSOLayout_InDesignMode" id="MSOLayout_InDesignMode" value="" />
+<input type="hidden" name="_wpSelected" id="_wpSelected" value="" />
+<input type="hidden" name="_wzSelected" id="_wzSelected" value="" />
+<input type="hidden" name="MSOSPWebPartManager_OldDisplayModeName" id="MSOSPWebPartManager_OldDisplayModeName" value="Browse" />
+<input type="hidden" name="MSOSPWebPartManager_StartWebPartEditingName" id="MSOSPWebPartManager_StartWebPartEditingName" value="false" />
+<input type="hidden" name="MSOSPWebPartManager_EndWebPartEditing" id="MSOSPWebPartManager_EndWebPartEditing" value="false" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUBMA9kFgJmD2QWAgIBD2QWBAIBD2QWBAIMD2QWAgIBD2QWAgIBDxYCHhNQcmV2aW91c0NvbnRyb2xNb2RlCymIAU1pY3Jvc29mdC5TaGFyZVBvaW50LldlYkNvbnRyb2xzLlNQQ29udHJvbE1vZGUsIE1pY3Jvc29mdC5TaGFyZVBvaW50LCBWZXJzaW9uPTE2LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTcxZTliY2UxMTFlOTQyOWMBZAIXD2QWAgIDD2QWAmYPZBYCZg88KwAGAGQCAw9kFg4CCQ9kFgIFJmdfZDFmYmI1N2VfZGFmNl80M2U1XzlhNmVfNDg1N2ZkZjQ0ODIyD2QWAmYPZBYCAgEPFgIeBFRleHQF9AgNCg0KDQoNCg0KICAgICAgICAgIDxzdmcgdmVyc2lvbj0nMS4xJyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHhtbG5zOnhsaW5rPSdodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rJyB2aWV3Qm94PScwIDAgNzExIDkxOCc+DQogICAgICAgIDxpbWFnZSB3aWR0aD0nNzExJyBoZWlnaHQ9JzkxOCcgeGxpbms6aHJlZj0naHR0cHM6Ly93d3cubW9waC5nb3YucWEvZW5nbGlzaC9PdXJTZXJ2aWNlcy9lc2VydmljZXMvUHVibGlzaGluZ0ltYWdlcy9IZWFkaW5nLTAxLTAxLTIwX25lLnBuZyc+PC9pbWFnZT4NCiAgICAgICAgPGEgeGxpbms6aHJlZj0nIGh0dHBzOi8vd3d3Lm1vcGguZ292LnFhL2VuZ2xpc2gvT3VyU2VydmljZXMvUGFnZXMvSGVhbHRoLUxpY2Vuc2luZy5hc3B4Jz4NCiAgICAgICAgICAgIDxyZWN0IHg9JzAnIHk9JzAnIGZpbGw9JyNmZmYnIG9wYWNpdHk9JzAnIHdpZHRoPSc3MTEnIGhlaWdodD0nOTE4Jz48L3JlY3Q+DQogICAgICAgIDwvYT48YSB4bGluazpocmVmPScgaHR0cHM6Ly93d3cubW9waC5nb3YucWEvZW5nbGlzaC9kZXBhcnRtZW50cy9wb2xpY3lhZmZhaXJzL0RIUC9SZWduTGljL1BhZ2VzL2RlZmF1bHQuYXNweCc+DQogICAgICAgICAgICA8cmVjdCB4PSczNCcgeT0nMjQ4JyBmaWxsPScjZmZmJyBvcGFjaXR5PScwJyB3aWR0aD0nMjA3JyBoZWlnaHQ9JzQyMic+PC9yZWN0Pg0KICAgICAgICA8L2E+PGEgeGxpbms6aHJlZj0nIGh0dHBzOi8vd3d3Lm1vcGguZ292LnFhL2VuZ2xpc2gvZGVwYXJ0bWVudHMvcG9saWN5YWZmYWlycy9oZWFsdGhmYWNpbGl0aWVzL1BhZ2VzL2RlZmF1bHQuYXNweCc+DQogICAgICAgICAgICA8cmVjdCB4PScyNDcnIHk9JzI0OCcgZmlsbD0nI2ZmZicgb3BhY2l0eT0nMCcgd2lkdGg9JzIxMicgaGVpZ2h0PSc0MjInPjwvcmVjdD4NCiAgICAgICAgPC9hPjxhIHhsaW5rOmhyZWY9JyBodHRwczovL3d3dy5tb3BoLmdvdi5xYS9lbmdsaXNoL2RlcGFydG1lbnRzL3BvbGljeWFmZmFpcnMvcGRjL1BhZ2VzL2RlZmF1bHQuYXNweCc+DQogICAgICAgICAgICA8cmVjdCB4PSc0NjUnIHk9JzI0OCcgZmlsbD0nI2ZmZicgb3BhY2l0eT0nMCcgd2lkdGg9JzIyNScgaGVpZ2h0PSc0MjInPjwvcmVjdD4NCiAgICAgICAgPC9hPg0KPC9zdmc+DQpkAh0PZBYCAgEPZBYCAgIPZBYCAgEPZBYCAgMPFgIeB1Zpc2libGVoFgJmD2QWBAIDD2QWBgIBDxYCHwJoZAIDDxYCHwJoZAIFDxYCHwJoZAIEDw8WAh4JQWNjZXNzS2V5BQEvZGQCIw9kFgJmD2QWAmYPFgIeC18hSXRlbUNvdW50AgQWCAIBD2QWAmYPFQMiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL01PUEhRYXRhcghmYWNlYm9vaxFmYWIgZmEtZmFjZWJvb2stZmQCAg9kFgJmDxUDHWh0dHBzOi8vdHdpdHRlci5jb20vTU9QSFFhdGFyAVgOZmFiIGZhLXR3aXR0ZXJkAgMPZBYCZg8VAyFodHRwczovL3d3dy55b3V0dWJlLmNvbS9NT1BIUWF0YXIHeW91dHViZQ5mYWIgZmEteW91dHViZWQCBA9kFgJmDxUDI2h0dHBzOi8vd3d3Lmluc3RhZ3JhbS5jb20vbW9waHFhdGFyCWluc3RhZ3JhbRBmYWIgZmEtaW5zdGFncmFtZAIxD2QWAmYPZBYCZg8WAh8BBaMEPGRpdiBjbGFzcz0nRm9vdGVySXRlbXMnPjx1bD48bGk+PGEgaHJlZj0vZW5nbGlzaD5Ib21lPC9hPjwvbGk+PGxpPjxhIGhyZWY9L2VuZ2xpc2gvYWJvdXR1cy9QYWdlcy9PdXItTG9jYXRpb25zLmFzcHg+T3VyIExvY2F0aW9uczwvYT48L2xpPjxsaT48YSBocmVmPS9lbmdsaXNoL2Fib3V0dXMvUGFnZXMvT3JnYW5pemF0aW9uLUNoYXJ0LmFzcHg+RGVwYXJ0bWVudHM8L2E+PC9saT48bGk+PGEgaHJlZj0vZW5nbGlzaC9PdXJTZXJ2aWNlcy9lc2VydmljZXMvUGFnZXMvR292ZXJubWVudGFsLUhlYWx0aC1Db21tdW5pY2F0aW9uLUNlbnRlci5hc3B4PkNvbnRhY3QgVXM8L2E+PC9saT48bGk+PGEgaHJlZj0vZW5nbGlzaC9QYWdlcy9Qcml2YWN5LVBvbGljeS5hc3B4PlByaXZhY3kgUG9saWN5PC9hPjwvbGk+PGxpPjxhIGhyZWY9L2VuZ2xpc2gvUGFnZXMvVGVybXMtQ29uZGl0aW9ucy5hc3B4PlRlcm1zICYgQ29uZGl0aW9ucyA8L2E+PC9saT48bGk+PGEgaHJlZj0vZW5nbGlzaC9QYWdlcy9TaXRlTWFwLmFzcHg+U2l0ZSBNYXA8L2E+PC9saT48L3VsPjwvZGl2PmQCMw9kFgJmD2QWCAIBDw8WAh8BBQxQLk8uYm94IDogNDIWBB4KYXJpYS1sYWJlbAULUE8uYm94IDogNDIeCHRhYmluZGV4BQEwZAIDDw8WAh8BBRBQaG9uZSA6IDQ0MDcwMDAwFgQfBQUXUGhvbmUgTnVtYmVyIDogNDQwNzAwMDAfBgUBMGQCBQ8PFgIfAQUYRW1haWwgOiBHSENDQE1PUEguR09WLlFBFgQfBQVURW1haWwgSWQgOiA8YSBhcmlhLWhpZGRlbj0ndHJ1ZScgaHJlZj0nbWFpbHRvOkdIQ0NATU9QSC5HT1YuUUEnPkdIQ0NATU9QSC5HT1YuUUE8L2E+HwYFATBkAgcPDxYCHwEFRE9mZmljaWFsIFdvcmtpbmcgSG91cnMgOiA8YnIgLz4gU3VuZGF5IC0gVGh1cnNkYXkgIDc6MDAgQU0gLSAyOjAwIFBNFgQfBQU+b2ZmaWNpYWwgd29ya2luZyBob3VycyAgOiBTdW5kYXkgLSBUaHVyc2RheSAgNzowMCBBTSAtIDI6MDAgUE0fBgUBMGQCNQ9kFgJmD2QWAmYPFgIfBAIEFggCAQ9kFgJmDxUDImh0dHBzOi8vd3d3LmZhY2Vib29rLmNvbS9NT1BIUWF0YXIIZmFjZWJvb2sRZmFiIGZhLWZhY2Vib29rLWZkAgIPZBYCZg8VAx1odHRwczovL3R3aXR0ZXIuY29tL01PUEhRYXRhcgFYDmZhYiBmYS10d2l0dGVyZAIDD2QWAmYPFQMhaHR0cHM6Ly93d3cueW91dHViZS5jb20vTU9QSFFhdGFyB3lvdXR1YmUOZmFiIGZhLXlvdXR1YmVkAgQPZBYCZg8VAyNodHRwczovL3d3dy5pbnN0YWdyYW0uY29tL21vcGhxYXRhcglpbnN0YWdyYW0QZmFiIGZhLWluc3RhZ3JhbWQCNw9kFgJmD2QWBGYPFgIfAQU5V2Ugd291bGQgYmUgaGFwcHkgdG8gc2hhcmUgd2l0aCB5b3Ugb3VyIGxhdGVzdCBuZXdzbGV0dGVyZAIBD2QWAmYPZBYCAgMPDxYCHwEFCVN1YnNjcmliZWRkGAEFLGN0bDAwJFBsYWNlSG9sZGVyVG9wTmF2QmFyJFRvcE5hdmlnYXRpb25NZW51Dw9kBQhIb21lcGFnZWSmtzw9jd9H9VrPX7yKiexsVGKsezQg8KgfiLfa9CkJag==" />
+
+
+<script type="text/javascript">
+//<![CDATA[
+var MSOWebPartPageFormName = 'aspnetForm';
+var g_presenceEnabled = true;
+var g_wsaEnabled = false;
+
+var g_correlationId = '683155a2-2b72-b022-4c39-12352b6362e6';
+var g_wsaQoSEnabled = false;
+var g_wsaQoSDataPoints = [];
+var g_wsaRUMEnabled = false;
+var g_wsaLCID = 1033;
+var g_wsaListTemplateId = 850;
+var g_wsaSiteTemplateId = 'CMSPUBLISHING#0';
+var _fV4UI=true;var _spPageContextInfo = {webServerRelativeUrl: "\u002fenglish", webAbsoluteUrl: "https:\u002f\u002fwww.moph.gov.qa\u002fenglish", siteAbsoluteUrl: "https:\u002f\u002fwww.moph.gov.qa", serverRequestPath: "\u002fenglish\u002fPages\u002fdefault.aspx", layoutsUrl: "_layouts\u002f15", webTitle: "Homepage", webTemplate: "39", tenantAppVersion: "0", isAppWeb: false, Has2019Era: true, webLogoUrl: "\u002fStyle Library\u002fMOPH\u002fimages\u002ffavicon.ico", webLanguage: 1033, currentLanguage: 1033, currentUICultureName: "en-US", currentCultureName: "en-US", clientServerTimeDelta: new Date("2026-12-04T11:56:26.3368290Z") - new Date(), updateFormDigestPageLoaded: new Date("2026-12-04T11:56:26.3368290Z"), siteClientTag: "6220$$16.0.5565.1001", crossDomainPhotosEnabled:false, webUIVersion:15, webPermMasks:{High:16,Low:196673},pageListId:"{46bdb528-b570-43c4-8f05-aeb3967aeafe}",pageItemId:1, pagePersonalizationScope:1, alertsEnabled:true, customMarkupInCalculatedFieldDisabled: true, siteServerRelativeUrl: "\u002f", allowSilverlightPrompt:'True', isSiteAdmin: false};document.onreadystatechange=fnRemoveAllStatus; function fnRemoveAllStatus(){removeAllStatus(true)};Flighting.ExpFeatures = [480215056,1880287568,1561350208,302071836,3212816,69472768,4194310,-2113396707,268502022,-872284160,1049232,-2147421952,65536,65536,2097472,917504,-2147474174,1372324107,67108882,0,0,-2147483648,2097152,0,0,32768,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32768]; (function()
+{
+    if(typeof(window.SP) == "undefined") window.SP = {};
+    if(typeof(window.SP.YammerSwitch) == "undefined") window.SP.YammerSwitch = {};
+
+    var ysObj = window.SP.YammerSwitch;
+    ysObj.IsEnabled = false;
+    ysObj.TargetYammerHostName = "www.yammer.com";
+} )(); var _spWebPartComponents = new Object();//]]>
+</script>
+
+<script src="https://mophqcinternetcdn.azureedge.net/_layouts/15/blank.js?rev=xLMlyjalEDldDyf8i1bPEg%3D%3DTAG0" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+(function(){
+
+        if (typeof(_spBodyOnLoadFunctions) === 'undefined' || _spBodyOnLoadFunctions === null) {
+            return;
+        }
+        _spBodyOnLoadFunctions.push(function() {
+            SP.SOD.executeFunc('core.js', 'FollowingDocument', function() { FollowingDocument(); });
+        });
+    })();(function(){
+
+        if (typeof(_spBodyOnLoadFunctions) === 'undefined' || _spBodyOnLoadFunctions === null) {
+            return;
+        }
+        _spBodyOnLoadFunctions.push(function() {
+            SP.SOD.executeFunc('core.js', 'FollowingCallout', function() { FollowingCallout(); });
+        });
+    })();if (typeof(DeferWebFormInitCallback) == 'function') DeferWebFormInitCallback();//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="BAB98CB3" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAN91N63ndgVHd7ob0a4gmph1O8iUVwQmOCU4wK6ax1BA0bNrezqsaDZH6ZBBpgFmH4gPj/uUHqvXpsndfkXzXomCCAZDc0rJEHuMhpzHmKJeQ==" />
+        
+        
+        <div id="ctl00_g_8e87f54b_bbb3_4898_94cd_93288cf4a76c" __MarkupType="vsattributemarkup" __WebPartId="{8e87f54b-bbb3-4898-94cd-93288cf4a76c}" WebPart="true" IsClosed="false">
+
+</div>
+        
+        <div id="imgPrefetch" style="display:none">
+<img src="/Style Library/MOPH/images/favicon.ico?rev=40" />
+<img src="/_layouts/15/images/spcommon.png?rev=40" />
+</div>
+
+        <noscript><div class='noindex'>You may be trying to access this site from a secured browser on the server. Please enable scripts and reload this page.</div></noscript>
+        
+        <script type="text/javascript">//<![CDATA[ var submitHook = function () { return false; }; theForm._spOldSubmit = theForm.submit; theForm.submit = function () { if (!submitHook()) { this._spOldSubmit(); } }; 
+                
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        
+        
+        <span id="DeltaDelegateControls">
+        
+        
+        </span>
+        <div id="TurnOnAccessibility" style="display:none" class="s4-notdlg noindex">
+            <a id="linkTurnOnAcc" href="#" class="ms-TurnOnAcc" onclick="SetIsAccessibilityFeatureEnabled(true);UpdateAccessibilityUI();document.getElementById('linkTurnOffAcc').focus();return false;">
+                Turn on more accessible mode
+            </a>
+        </div>
+        <div id="TurnOffAccessibility" style="display:none" class="s4-notdlg noindex">
+            <a id="linkTurnOffAcc" href="#" class="ms-TurnOffAcc" onclick="SetIsAccessibilityFeatureEnabled(false);UpdateAccessibilityUI();document.getElementById('linkTurnOnAcc').focus();return false;">
+                Turn off more accessible mode
+            </a>
+        </div>
+        <div class="s4-notdlg s4-skipribbonshortcut noindex">
+            <a href="javascript:;" onclick="document.getElementById(&#39;startNavigation&#39;).focus();" class="ms-SkiptoNavigation" accesskey="Y">
+                Skip Ribbon Commands
+            </a>
+        </div>
+        <div class="s4-notdlg noindex">
+            <a href="javascript:;" onclick="document.getElementById(&#39;mainContent&#39;).focus();" class="ms-SkiptoMainContent" accesskey="X">
+                Skip to main content
+            </a>
+        </div>
+        <div id="TurnOffAnimation" style="display:none;" class="s4-notdlg noindex">
+            <a id="linkTurnOffAnimation" href="#" class="ms-accessible ms-acc-button" onclick="ToggleAnimationStatus();return false;">
+                Turn off Animations
+            </a>
+        </div>
+        <div id="TurnOnAnimation" style="display:none;" class="s4-notdlg noindex">
+            <a id="linkTurnOnAnimation" href="#" class="ms-accessible ms-acc-button" onclick="ToggleAnimationStatus();return false;">
+                Turn on Animations
+            </a>
+        </div>
+        <a id="HiddenAnchor" href="javascript:;" style="display:none;font-size:0">.
+                
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        </a>
+        <div id="ms-designer-ribbon">
+            
+            <div>
+	
+                <div id="s4-ribbonrow" style="visibility:hidden;display:none">
+                </div>
+            
+</div>
+            
+            
+            
+        </div>
+        <span>
+            
+<a id="ctl00_ctl91_ExplicitLogin" class="ms-signInLink" href="https://www.moph.gov.qa/english/_layouts/15/Authenticate.aspx?Source=%2Fenglish%2FPages%2Fdefault%2Easpx" style="display:inline-block;">Sign In</a>
+
+        </span>
+        <div id="s4-workspace" class="ms-core-overlay">
+            <div id="s4-bodyContainer">
+                <div class="skipNav">
+                    <a href="#mainContent" class="skipLink en" tabindex="0" aria-label="Skip navigation links">Skip Navigation Links
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    </a>
+                    <a href="#mainContent" class="skipLink ar" tabindex="0" aria-label="تجاوز إلى المحتوى الرئيسي">تجاوز إلى المحتوى الرئيسي
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    </a>
+                </div>
+                <!-- Top header -->
+                <header class="s4-notdlg">
+                    <div class="container topNav">
+                        <nav class="navbar navbar-expand-lg navbar-light p-0">
+                            <h1 class="" aria-label="Ministry of public health">
+                                <a class="mophLogo" alt="Ministry of Public Health" title="Ministry of Public Health" href="https://www.moph.gov.qa/english">
+                                    <img usemap="#image-map" src="https://www.moph.gov.qa/Style%20Library/MOPH/images/moph_logo_25.png" class="logoImg" alt="Ministry of Public Health" />
+                                </a>
+                                </h1>
+                            <!-- added by tawbi 3/28/2020 3:40Pm to handle chatbot  
+                            
+                            <div id="bbody">
+                                <div class="chatControl1" tabindex="0" id="chatControl">
+                                    <div class="chatIcon">
+                                        <span class="chatbotTaxtSpan1" id="chatbotTaxtSpan">
+                                        </span>
+                                        <i class="fas fa-comment-dots">
+                                        </i>
+                                    </div>
+                                </div>
+                                <div class="chatArea1" id="chatArea">
+                                    <div class="TopHead">
+                                        <div class="TopHead-flex">
+                                            <img src="/SiteAssets/logo-wt.png" alt="Ministry of Public Health, logo"/>
+                                            <span class="medicalSupportAgent1" id="medicalSupportAgent">
+                                            </span>
+                                            <span class="sr-only openedDialog">Dialog is open
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                        </div>
+                                        <div class="TopHead-flex">
+                                            <span class="refresh-icon">
+                                                <a href="#" class="refreshChat1" id="refreshChat">
+                                                    <span class="sr-only sr-only-focusable">Refresh the assessment panel
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    </span>
+                                                    <span class="fas fa-sync-alt">
+                                                    </span>
+                                                </a>
+                                            </span>
+                                            <span class="close-icon">
+                                                <i class="fas fa-times closeChat1" tabindex="0" id="closeChat" aria-label="Close dialog">
+                                                </i>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="bodyChatArea">
+                                        <iframe name="myIframe" title="COVID-19 Remote Services Assistant" class="myIframe1" id="myIframe" src="/siteassets/iframe.html">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            
+                            
+                            
+                            
+                           
+                            -->
+                            <span class="sr-only closedDialog" aria-hidden="true">Dialog closed
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            </span>
+                            <div class="mx-auto my-3 my-sm-0 socialLinks">
+                                <!--Header Social Media Links-->
+                                
+                                
+                                <div id="ctl00_g_e5ead29c_cfdb_4b02_915e_b3e6f6704092" __MarkupType="vsattributemarkup" __WebPartId="{e5ead29c-cfdb-4b02-915e-b3e6f6704092}" WebPart="true" IsClosed="false">
+	
+        <ul class='navbar - nav'>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.facebook.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">facebook</span>
+                    <i class='fab fa-facebook-f'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://twitter.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">X</span>
+                    <i class='fab fa-twitter'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.youtube.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">youtube</span>
+                    <i class='fab fa-youtube'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.instagram.com/mophqatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">instagram</span>
+                    <i class='fab fa-instagram'></i>
+                </a>
+            </div>
+        </li>
+    
+        </ul>
+    
+
+</div>
+                                
+                                <!--End Header Social Media Links-->
+                            </div>
+                            <ul class="navbar-nav ml-auto mt-2 mt-lg-0 headerIcons align-content-center align-items-center">
+                                <li class="nav-item">
+                                    <a class="nav-link bright  mt-lg-2" href="#">
+                                    </a>
+                                </li>
+                                <!--<li class="nav-item language-switcher mx-1">
+                                    <a class="nav-link glob mx-0" href="#"  role="button">
+                                  	</a>
+                                  	<a href="#" id="MasterPageSwitchLangButton" onclick="generalMethods.DefaultLanguage()"></a>
+                                    
+                                </li>-->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link text dropdown-toggle" href="#" id="textDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    </a>
+                                    <div class="dropdown-menu" aria-labelledby="textDropdown">
+                                        <a class="dropdown-item" aria-label="increase font size" id="tPlus" href="#">+ AA
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        </a>
+                                        <a class="dropdown-item" aria-label="decrease font size" id="tMinus" href="#">- AA
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        </a>
+                                        <a class="dropdown-item" aria-label="reset font size" id="tReset" href="#"> AA
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        </a>
+                                    </div>
+                                </li>
+                                <li class="nav-item mx-1">
+                                    <a class="nav-link contact" href="https://mail.moph.gov.qa/">Staff Login
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    </a>
+                                </li>
+                                <li class="nav-item  d-flex mx-1">
+                                    <a href="#" class="language-switcher" id="MasterPageSwitchLangButton" onclick="generalMethods.DefaultLanguage()">
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="form-inline my-2 my-lg-0">
+                                <label class="sr-only" id="searchHeaderLabel">Search
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                </label>
+                                <div>
+                                    <input type="text" id="searchInput" name="query" placeholder="بحث..." style="&#xA;    border-radius: 25px;&#xA;    border: solid 1px #888 !important;&#xA;    height: 40px;&#xA;    width: 100%;&#xA;    padding-left: 15px; /* Adds some padding inside the input */&#xA;" />
+                                    <input type="button" name="query1" id="searchInput1" class="hsearchnbtn" src="https://www.moph.gov.qa/english/SiteAssets/searchsbtn.png" onclick="handleSearch(event)" />
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                </header>
+                <!-- END Top header -->
+                <!-- main navigation -->
+                <nav class="s4-notdlg" id="TopNav">
+                    <div class="mainNav">
+                        <div id="menu_area" class="menu-area">
+                            <div class="container">
+                                <div class="row">
+                                    <nav class="navbar navbar-light navbar-expand-lg mainmenu">
+                                        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" name="Toggle navigation">
+                                            <span class="sr-only sr-only-focusable">Toggle navigation
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                            <div class="invertable-icon">
+                                                <span class="icon-bar">
+                                                </span>
+                                                <span class="icon-bar">
+                                                </span>
+                                                <span class="icon-bar">
+                                                </span>
+                                            </div>
+                                        </button>
+                                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                            
+                                            
+                                            <div id="DeltaTopNavigation" class="ms-displayInline ms-core-navigation ms-dialogHidden">
+	
+                                                
+                                                
+                                                <a name="startNavigation">
+                                                </a>
+                                                
+                                                    <div id="zz1_TopNavigationMenu" class=" noindex ms-core-listMenu-horizontalBox">
+		<ul id="zz2_RootAspMenu" class="root ms-core-listMenu-root static">
+			<li class="static selected"><a class="static selected menu-item ms-core-listMenu-item ms-displayInline ms-core-listMenu-selected ms-navedit-linkNode" href="/english/Pages/default.aspx" accesskey="1"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Homepage</span><span class="ms-hidden">Currently selected</span></span></a><ul class="static">
+				<li class="static dynamic-children"><a class="static dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/aboutus/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">About Us</span></span></a><ul class="dynamic">
+					<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/aboutus/Pages/Biography.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">About The Minister</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/aboutus/Pages/Organization-Chart.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Organisation Chart</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/aboutus/Pages/Our-Locations.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Our Locations</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline new-window ms-navedit-linkNode" href="https://recruitment.moph.gov.qa/PEN/Pages/Vacancy.aspx" target="_blank"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Careers</span></span></a></li>
+				</ul></li><li class="static dynamic-children"><a class="static dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/advancedsearch/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Health Services</span></span></a><ul class="dynamic">
+					<li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">E-Services</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline new-window ms-navedit-linkNode" href="https://mrta.moph.gov.qa/Patient?lang=en&amp;ReturnUrl=%2F" target="_blank"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">MRTA Portal</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="https://eservices.moph.gov.qa/bcmoi/faces/informantWizard.xhtml?lang=en"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Birth Certificate Registration</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Clinical-Guidelines.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Clinical Guidelines</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Health-Centers-Abroad.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Abroad Medical Offices</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Governmental-Health-Communication-Center.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Governmental Health Communication Center</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/pharmacy-locator.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Pharmacy Locator</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Health-Facilities.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Facilities</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Baby-Immunization​​.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Immunization​​</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/eservices/Pages/Medical-Commission.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Medical Commission (MC)</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline new-window ms-navedit-linkNode" href="https://mcfifa.moph.gov.qa/?lang=en" target="_blank"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">MC Online Registration </span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="https://eservices.moph.gov.qa/dps/"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Pharmacy &amp; Drug Control E-System</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline new-window ms-navedit-linkNode" href="https://qnf.moph.gov.qa/" target="_blank"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Qatar National Formulary (QNF)</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline new-window ms-navedit-linkNode" href="https://emsfsa.moph.gov.qa/en/Pages/default.aspx" target="_blank"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Watheq</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="https://epayment.moph.gov.qa/public/registration?gid=EHLC&amp;lang=en"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">ePay for food certificates</span></span></a></li>
+					</ul></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/Individuals/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Individuals Services</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/healthcareprofessionals/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Care Professionals Services</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/Companies/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Business Services</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/OurServices/advancedsearch/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Advanced Search</span></span></a></li>
+				</ul></li><li class="static dynamic-children"><a class="static dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/strategies/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Strategies</span></span></a><ul class="dynamic">
+					<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/NHS/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">National Health Strategy 2024-2030</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/strategies/National-Health-Strategy-2018-2022/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">National Health Strategy 2018-2022</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/strategies/Supporting-Strategies-and-Frameworks/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Supporting Strategies and Frameworks</span></span></a></li>
+				</ul></li><li class="static dynamic-children"><a class="static dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Departments</span></span></a><ul class="dynamic">
+					<li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Minister Office</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Technical Office</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/internalaudit/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Internal Audit</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/spp/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Strategic Planning, Performance and Innovation Department</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/legalaffairs/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Legal Affairs</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/prncommunication/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Public Relations &amp; Communication</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/ministeroffice/hfid/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Financing and Insurance Department</span></span></a></li>
+					</ul></li><li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/undersecretaryoffice/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Undersecretary Office</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/undersecretaryoffice/internationalcooperation/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">International Health Relations</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/undersecretaryoffice/departmentofmedicalrelationsandtreatmentabroad/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Medical Relations and Treatment Abroad</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/undersecretaryoffice/ehealthdepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">eHealth</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/undersecretaryoffice/healthinformationcenter/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Information Center</span></span></a></li>
+					</ul></li><li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Health Affairs</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/hpcdc/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Protection and Communicable Disease Control</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/healthpromotion/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Promotion</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/NCDPP/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Non-Communicable Diseases Prevention Programs</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/medicalcommissiondepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Medical Commission</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/foodsafety/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Food Safety</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/healthaffairs/healthemergencydepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Emergency</span></span></a></li>
+					</ul></li><li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Healthcare Regulations</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/DHP/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Professions (DHP)</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/healthfacilities/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Facilities</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/healthcarequalitydepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Healthcare Quality</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/pdc/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Pharmacy &amp; Drug Control</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/policyaffairs/healthresearchregulatory/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Research Regulations</span></span></a></li>
+					</ul></li><li class="dynamic dynamic-children"><a class="dynamic dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Shared Services Affairs</span></span></a><ul class="dynamic">
+						<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/hr/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Human Resources</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/financialaffairs/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Finance Affairs</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/contractsandprocurementdepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Procurement and Tenders</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/generalservicesdepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Facilities and General Services</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/departments/commonservicesaffairs/informationsystemsdepartment/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Information Technology</span></span></a></li>
+					</ul></li>
+				</ul></li><li class="static dynamic-children"><a class="static dynamic-children menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/Announcements/Pages/default.aspx"><span aria-haspopup="true" class="additional-background ms-navedit-flyoutArrow dynamic-children"><span class="menu-item-text">Media Center</span></span></a><ul class="dynamic">
+					<li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/Announcements/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Announcements</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/News/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">News</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/Events/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Events</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/Publications/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Publications</span></span></a></li><li class="dynamic"><a class="dynamic menu-item ms-core-listMenu-item ms-displayInline ms-navedit-linkNode" href="/english/mediacenter/HealthTips/Pages/default.aspx"><span class="additional-background ms-navedit-flyoutArrow"><span class="menu-item-text">Health Tips</span></span></a></li>
+				</ul></li>
+			</ul></li>
+		</ul>
+	</div>
+                                                
+                                                
+                                            
+</div>
+                                            
+                                            <div class=" py-1 px-3 justify-content-end bottom-close-wrapper w-100 d-none mb-2">
+                                                <a class="closeMenu " href="javascript:void(0)" role="button" tabindex="0">
+                                                    <span class="sr-only sr-only-focusable">End of Menu. Close Menu
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    
+                                                    </span>
+                                                    <i class="fas fa-times" aria-hidden="true">
+                                                    </i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+                <!-- END main navigation -->
+                <div id="mainContent">
+                    
+            <!-- Slider area -->
+            <!--Slider Webpart Zone-->
+            <div data-name="WebPartZone">
+                
+                
+                <div>
+                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ1" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="1efb20ca-8946-464d-882f-7ecbdadde213" HasPers="false" id="WebPartWPQ1" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_1efb20ca_8946_464d_882f_7ecbdadde213">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_1efb20ca_8946_464d_882f_7ecbdadde213'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                </div>
+                
+            </div>
+            <!-- end .sliderBG -->
+            <!-- END Slider area -->
+            <div class="container pt-5 pb-5">
+                <div class="row">
+                    <div class="order-0 order-lg-0 col-lg-4 col-container">
+                        <div class="card getInTouchCard">
+                            <!--Get in touch webpart Zone-->
+                            <div data-name="WebPartZone">
+                                
+                                
+                                <div>
+                                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartctl00_ctl75_g_d1fbb57e_daf6_43e5_9a6e_4857fdf44822" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="d1fbb57e-daf6-43e5-9a6e-4857fdf44822" HasPers="false" id="WebPartctl00_ctl75_g_d1fbb57e_daf6_43e5_9a6e_4857fdf44822" width="100%" class="ms-WPBody " allowDelete="false" allowExport="false" style="" ><div id="ctl00_ctl75_g_d1fbb57e_daf6_43e5_9a6e_4857fdf44822">
+				
+
+
+<style>
+    .card 
+    {
+    display: block !important;
+    }
+    #HP_icon_div img
+    {
+        width:20%;
+    }
+    .HL_image img
+    {
+    width: 130px !important;
+    }
+    .text-left 
+    {
+    text-align: start !important;
+    }
+    .float-right 
+    {
+    float: inline-end !important;
+    }
+    .getInTouchCard {
+    background: #ffffff !important;
+    text-align:center;
+}
+    @media (max-width: 992px) {
+        .card.getInTouchCard svg{
+            max-height: 50vh;
+        }
+    }
+
+   /* .card.getInTouchCard > div, .card.getInTouchCard > div > div, .card.getInTouchCard > div > div > div , .card.getInTouchCard > div > div > div > div , .card.getInTouchCard > div > div > div > div > div , .card.getInTouchCard > div > div > div > div > div > div , .card.getInTouchCard > div > div > div > div > div > div > div  {
+        height:100%;
+    }*/
+
+
+    /* Apply styles only when not in edit mode */ body:not(.ms-isInEditMode) .card.getInTouchCard > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div > div > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div > div > div > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div > div > div > div > div, body:not(.ms-isInEditMode) .card.getInTouchCard > div > div > div > div > div > div > div { height: 100%; }
+
+
+
+
+     @media  (min-width: 992px) {
+        .health-license-title {
+            position:absolute; width:100%; z-index:20;
+        }
+     }
+    
+</style>
+
+
+
+
+
+
+
+
+          <svg version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 711 918'>
+        <image width='711' height='918' xlink:href='https://www.moph.gov.qa/english/OurServices/eservices/PublishingImages/Heading-01-01-20_ne.png'></image>
+        <a xlink:href=' https://www.moph.gov.qa/english/OurServices/Pages/Health-Licensing.aspx'>
+            <rect x='0' y='0' fill='#fff' opacity='0' width='711' height='918'></rect>
+        </a><a xlink:href=' https://www.moph.gov.qa/english/departments/policyaffairs/DHP/RegnLic/Pages/default.aspx'>
+            <rect x='34' y='248' fill='#fff' opacity='0' width='207' height='422'></rect>
+        </a><a xlink:href=' https://www.moph.gov.qa/english/departments/policyaffairs/healthfacilities/Pages/default.aspx'>
+            <rect x='247' y='248' fill='#fff' opacity='0' width='212' height='422'></rect>
+        </a><a xlink:href=' https://www.moph.gov.qa/english/departments/policyaffairs/pdc/Pages/default.aspx'>
+            <rect x='465' y='248' fill='#fff' opacity='0' width='225' height='422'></rect>
+        </a>
+</svg>
+
+
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-2 order-lg-1 col-lg-4 col-container">
+                        <div class="card healthTipsCard">
+                            <!--helth tips webpartzone-->
+                            <div data-name="WebPartZone">
+                                
+                                
+                                <div>
+                                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ4" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="d5595d99-c02f-4192-bf53-3d2dab88bcff" HasPers="false" id="WebPartWPQ4" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_d5595d99_c02f_4192_bf53_3d2dab88bcff">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_d5595d99_c02f_4192_bf53_3d2dab88bcff'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 order-lg-2 col-lg-4 col-container">
+                        <div class="card lastCardTop">
+                            <!--Services webpart zone-->
+                            <div data-name="WebPartZone">
+                                
+                                
+                                <div>
+                                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ8" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="38c885bf-1fe5-41d1-8c6d-1a4b4e0541d3" HasPers="false" id="WebPartWPQ8" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_38c885bf_1fe5_41d1_8c6d_1a4b4e0541d3">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_38c885bf_1fe5_41d1_8c6d_1a4b4e0541d3'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid qLinks">
+                <div class="container">
+                    <!--Quick links webpart zone-->
+                    <div data-name="WebPartZone">
+                        
+                        
+                        <div>
+                            <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ2" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="e1520340-007e-4d45-a727-521676562b16" HasPers="false" id="WebPartWPQ2" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_e1520340_007e_4d45_a727_521676562b16">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_e1520340_007e_4d45_a727_521676562b16'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <!--latest News Webpart zone-->
+                        <div data-name="WebPartZone">
+                            
+                            
+                            <div>
+                                <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ6" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="afe17dda-62cc-4fae-917b-d6624c0bd17b" HasPers="false" id="WebPartWPQ6" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_afe17dda_62cc_4fae_917b_d6624c0bd17b">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_afe17dda_62cc_4fae_917b_d6624c0bd17b'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <!--Announcemnets webpart Zone-->
+                        <div data-name="WebPartZone">
+                            
+                            
+                            <div>
+                                <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ9" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="6a138d66-ed82-4bcb-abf0-3eb9f16e1659" HasPers="false" id="WebPartWPQ9" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_6a138d66_ed82_4bcb_abf0_3eb9f16e1659">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_6a138d66_ed82_4bcb_abf0_3eb9f16e1659'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid uep">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <!--updated Events webpart zone-->
+                            <div data-name="WebPartZone">
+                                
+                                
+                                <div>
+                                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ7" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="83669d86-86a6-4c2f-841e-5b017aa93fdf" HasPers="false" id="WebPartWPQ7" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_83669d86_86a6_4c2f_841e_5b017aa93fdf">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_83669d86_86a6_4c2f_841e_5b017aa93fdf'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <!--Publications webpart zone-->
+                            <div data-name="WebPartZone">
+                                
+                                
+                                <div>
+                                    <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ5" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="b147915f-178a-4902-a565-4a0d516afd97" HasPers="false" id="WebPartWPQ5" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_b147915f_178a_4902_a565_4a0d516afd97">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_b147915f_178a_4902_a565_4a0d516afd97'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid QuickLinksSection">
+                <div class="container">
+                    <!--Important Links webpart zone-->
+                    <div data-name="WebPartZone">
+                        
+                        
+                        <div>
+                            <div class="ms-webpart-zone ms-fullWidth">
+	<div id="MSOZoneCell_WebPartWPQ3" class="s4-wpcell-plain ms-webpartzone-cell ms-webpart-cell-vertical ms-fullWidth ">
+		<div class="ms-webpart-chrome ms-webpart-chrome-vertical ms-webpart-chrome-fullWidth ">
+			<div WebPartID="21e2ffc4-4c7a-4517-8760-cc2ad301f319" HasPers="false" id="WebPartWPQ3" width="100%" class="ms-WPBody " allowDelete="false" style="" ><div id="ctl00_ctl75_g_21e2ffc4_4c7a_4517_8760_cc2ad301f319">
+				<div class='js-cq-wrapper NCQ  ' id='js_cq_wrapper_g_21e2ffc4_4c7a_4517_8760_cc2ad301f319'><div class='js-cq-progress NCQ-Progress' style='display: none;text-align:center;'></div><div class='js-cq-error NCQ-Error' style='display:none;'></div><div class='js-cq-content NCQ-Content' style='display:none;'></div></div>
+			</div><div class="ms-clear"></div></div>
+		</div>
+	</div>
+</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        
+                    
+        
+                    <div class="container">
+                        <div class="d-flex">
+                            <div id="sideNav" class="s4-notdlg">
+                                
+                                
+                                
+                                <div id="sideNavBox" class="ms-dialogHidden ms-forceWrap ms-noList">
+                                    <div id="DeltaPlaceHolderLeftNavBar" class="ms-core-navigation">
+	
+                                        
+        
+                                    
+</div>
+                                </div>
+                                
+                            </div>
+                            <div id="mainContainer">
+                                <main>
+                                    <div id="DeltaPlaceHolderMain">
+	
+                                    
+        <div style='display:none' id='hidZone'><menu class="ms-hide">
+		<ie:menuitem id="MSOMenu_Help" iconsrc="/_layouts/15/images/HelpIcon.gif" onmenuclick="MSOWebPartPage_SetNewWindowLocation(MenuWebPart.getAttribute('helpLink'), MenuWebPart.getAttribute('helpMode'))" text="Help" type="option" style="display:none">
+
+		</ie:menuitem>
+	</menu></div>
+                                    
+</div>
+                                </main>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="DeltaFormDigest">
+	
+                
+                <script type="text/javascript">//<![CDATA[
+        var formDigestElement = document.getElementsByName('__REQUESTDIGEST')[0];
+        if (!((formDigestElement == null) || (formDigestElement.tagName.toLowerCase() != 'input') || (formDigestElement.type.toLowerCase() != 'hidden') ||
+            (formDigestElement.value == null) || (formDigestElement.value.length <= 0)))
+        {
+            formDigestElement.value = '0x4549DA48C1D2E269C38126787F99B2E02BB1E5D64118CC1F5C3845AB75C6ADD566F0C613E33E79C564744017EBF707DE4E1DC2BD4A85EB79EDDD6EEF61B9D42D,04 Dec 2026 11:56:26 -0000';_spPageContextInfo.updateFormDigestPageLoaded = new Date();
+        }
+        //]]>
+        </script>
+                
+                
+</div>
+                <!-- Footer -->
+                <footer class="s4-notdlg">
+                    <div class="container-fluid footerSection ">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-6">
+                                    <!--footer Sitemap-->
+                                    
+                                    
+                                    <div id="ctl00_g_11da61f5_a116_4d84_b986_31c90edc92fe" __MarkupType="vsattributemarkup" __WebPartId="{11da61f5-a116-4d84-b986-31c90edc92fe}" WebPart="true" IsClosed="false">
+	<div class='FooterItems'><ul><li><a href=/english>Home</a></li><li><a href=/english/aboutus/Pages/Our-Locations.aspx>Our Locations</a></li><li><a href=/english/aboutus/Pages/Organization-Chart.aspx>Departments</a></li><li><a href=/english/OurServices/eservices/Pages/Governmental-Health-Communication-Center.aspx>Contact Us</a></li><li><a href=/english/Pages/Privacy-Policy.aspx>Privacy Policy</a></li><li><a href=/english/Pages/Terms-Conditions.aspx>Terms & Conditions </a></li><li><a href=/english/Pages/SiteMap.aspx>Site Map</a></li></ul></div>
+
+</div>
+                                    
+                                    <!--End footer Sitemap-->
+                                </div>
+                                <div class="col-lg-5 col-md-6">
+                                    <!--footer Contact info-->
+                                    
+                                    
+                                    <div id="ctl00_g_e97dca12_95f8_4f29_bdaa_156d53a80304" __MarkupType="vsattributemarkup" __WebPartId="{e97dca12-95f8-4f29-bdaa-156d53a80304}" WebPart="true" IsClosed="false">
+	
+
+
+<div class="FooterItems">
+    <div class="con_details">
+        <span class="material-icons" aria-hidden="true">pin_drop</span>
+        <span id="litPOBoxTitle" aria-label="PO.box : 42" tabindex="0">P.O.box : 42</span>
+    </div>
+    <div class="con_details">
+        <span class="material-icons" aria-hidden="true">phone</span>
+        <span id="litPhoneTitle" aria-label="Phone Number : 44070000" tabindex="0">Phone : 44070000</span>
+    </div>
+    <div class="con_details">
+        <span class="material-icons" aria-hidden="true">email</span>
+        <span id="litEmailTitle" aria-label="Email Id : &lt;a aria-hidden=&#39;true&#39; href=&#39;mailto:GHCC@MOPH.GOV.QA&#39;>GHCC@MOPH.GOV.QA&lt;/a>" tabindex="0">Email : GHCC@MOPH.GOV.QA</span>
+    </div>
+    <div class="con_details">
+        <span class="material-icons" aria-hidden="true">access_time</span>
+        <span id="litWorkingHoursTitle" aria-label="official working hours  : Sunday - Thursday  7:00 AM - 2:00 PM" tabindex="0">Official Working Hours : <br /> Sunday - Thursday  7:00 AM - 2:00 PM</span>
+    </div>
+</div>
+
+</div>
+                                    
+                                    <!--end footer Contact info-->
+                                    <div class="topNav row no-gutters">
+                                        <div class="my-3 my-sm-0 socialLinks col-6">
+                                            
+                                            
+                                            <div id="ctl00_g_75b32de6_9444_43eb_9cc3_5f536ee434b3" __MarkupType="vsattributemarkup" __WebPartId="{75b32de6-9444-43eb-9cc3-5f536ee434b3}" WebPart="true" IsClosed="false">
+	
+        <ul class='navbar - nav'>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.facebook.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">facebook</span>
+                    <i class='fab fa-facebook-f'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://twitter.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">X</span>
+                    <i class='fab fa-twitter'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.youtube.com/MOPHQatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">youtube</span>
+                    <i class='fab fa-youtube'></i>
+                </a>
+            </div>
+        </li>
+    
+        <li class='nav-item'>
+            <div class='btn btn-outline-dark'>
+                <a href='https://www.instagram.com/mophqatar' target='_blank'>
+                    <span class="sr-only sr-only-focusable">instagram</span>
+                    <i class='fab fa-instagram'></i>
+                </a>
+            </div>
+        </li>
+    
+        </ul>
+    
+
+</div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-12">
+                                    <!--footer subscription-->
+                                    
+                                    
+                                    <div id="ctl00_g_15fca6c7_485f_496c_aee7_762175225a18" __MarkupType="vsattributemarkup" __WebPartId="{15fca6c7-485f-496c-aee7-762175225a18}" WebPart="true" IsClosed="false">
+	
+<style>
+    .invalid-feedback-Subscribe {
+        width: 100%;
+        margin-top: .25rem;
+        color: #901826;
+    }
+</style>
+<script type="text/javascript">
+    $(document).ready(function () {
+        var txtDefefaultValue = "Please enter your email";
+        if (window.location.href.indexOf("/arabic") > -1) {
+            txtDefefaultValue = "رجاءً أدخل بريدك الإلكتروني";
+        }
+        else {
+            txtDefefaultValue = "Please enter your email";
+        }
+        $('#txtEmailFooter').val(txtDefefaultValue);
+        $('#txtEmailFooter').focus(function () {
+
+            if ($(this).val() == txtDefefaultValue) {
+                $(this).val('');
+            }
+        });
+        $('#txtEmailFooter').blur(function () {
+
+            if ($(this).val() == '') {
+                $(this).val(txtDefefaultValue);
+            }
+        });
+    });
+    function validate() {
+
+        if (window.location.href.indexOf("/arabic") > -1) {
+            if (document.getElementById("txtEmailFooter").value == "" || document.getElementById("txtEmailFooter").value == "رجاءً أدخل بريدك الإلكتروني") {
+                document.getElementById("litMsgStatus").style.display = "block";
+                document.getElementById("litMsgStatus").innerHTML = "رجاءً أدخل بريدك الإلكتروني";
+                $("[id$=txtEmailFooter]").attr("aria-describedby", $('[id$=litMsgStatus]')[0].id);
+                $("[id$=txtEmailFooter]").attr("aria-invalid", "true");
+                document.getElementById("txtEmailFooter").focus();
+
+                return false;
+            }
+        }
+        else if (document.getElementById("txtEmailFooter").value == "" || document.getElementById("txtEmailFooter").value == "Please enter your email") {
+            document.getElementById("litMsgStatus").style.display = "block";
+            document.getElementById("litMsgStatus").innerHTML = "Please enter your email";
+            $("[id$=txtEmailFooter]").attr("aria-describedby", $('[id$=litMsgStatus]')[0].id);
+            $("[id$=txtEmailFooter]").attr("aria-invalid", "true");
+            document.getElementById("txtEmailFooter").focus();
+            return false;
+        }
+    var emailPat = /\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*/;
+    var emailid = document.getElementById("txtEmailFooter").value;
+    var matchArray = emailid.match(emailPat);
+    if (matchArray == null) {
+        document.getElementById("litMsgStatus").style.display = "block";
+        if (window.location.href.indexOf("/arabic") > -1) {
+            document.getElementById("litMsgStatus").innerHTML = "بريد إلكترونى غير صحيح";
+        }
+        else {
+            document.getElementById("litMsgStatus").innerHTML = "Invalid email address";
+        }
+        $("[id$=txtEmailFooter]").attr("aria-describedby", $('[id$=litMsgStatus]')[0].id);
+        $("[id$=txtEmailFooter]").attr("aria-invalid", "true");
+        document.getElementById("txtEmailFooter").focus();
+         return false;
+     }
+ }
+</script>
+
+<p>
+    We would be happy to share with you our latest newsletter
+</p>
+<div id="ctl00_g_15fca6c7_485f_496c_aee7_762175225a18_ctl00_upServices">
+		
+        <div class="input-group mb-3">
+            <input name="ctl00$g_15fca6c7_485f_496c_aee7_762175225a18$ctl00$txtEmailFooter" type="text" value="Please enter your email" id="txtEmailFooter" class="form-control" />
+
+            <div class="input-group-append">
+                <a onclick="return validate();" id="ctl00_g_15fca6c7_485f_496c_aee7_762175225a18_ctl00_btnSubscribe" class="btn btn-primary" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$g_15fca6c7_485f_496c_aee7_762175225a18$ctl00$btnSubscribe&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Subscribe</a>
+            </div>
+            <span id="litMsgStatus" class="invalid-feedback-Subscribe"></span>
+        </div>
+    
+	</div>
+<div id="ctl00_g_15fca6c7_485f_496c_aee7_762175225a18_ctl00_updateProgress" style="display:none;">
+		
+        <div style="position: fixed; text-align: center; height: 100%; width: 100%; top: 0; right: 0; left: 0; z-index: 9999999999; background-color: rgba(255,255,255,0.7)">
+            <div class="loading" style="padding: 10px; position: fixed; top: 45%; left: 50%;">
+                
+                <div class="card-body">
+                <svg width="51.74" height="51.77" id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.74 51.77">
+                  <defs>
+                    <style>
+                      .cls-1 {
+                        fill: #8a1538;
+                      }
+
+                      @keyframes path-r {
+                        0% {
+                          transform: translateX(0);
+                          opacity: 0.2;
+                        }
+
+                        50% {
+                          transform: translateX(-15px);
+                          opacity: 1;
+                        }
+
+                        100% {
+                          transform: translateX(0);
+                          opacity: 0.2;
+                        }
+                      }
+
+                      #Subtraction_1 {
+                        fill: #8a1538;
+                        animation: path-r 1.2s ease-out infinite;
+                        transition: opacity 0.5s ease;
+                      }
+
+                      @keyframes path-b {
+                        0% {
+                          transform: translateY(0);
+                          opacity: 0.2;
+                        }
+
+                        50% {
+                          transform: translateY(-15px);
+                          opacity: 1;
+                        }
+
+                        100% {
+                          transform: translateY(0);
+                          opacity: 0.2;
+                        }
+                      }
+
+                      #Subtraction_2 {
+                        fill: #8a1538;
+                        animation: path-b 1.2s ease-out infinite;
+                        transition: opacity 0.5s ease;
+                      }
+
+                      @keyframes path-l {
+                        0% {
+                          transform: translateX(0);
+                          opacity: 0.2;
+                        }
+
+                        50% {
+                          transform: translateX(15px);
+                          opacity: 1;
+                        }
+
+                        100% {
+                          transform: translateX(0);
+                          opacity: 0.2;
+                        }
+                      }
+
+                      #Subtraction_3 {
+                        fill: #8a1538;
+                        animation: path-l 1.2s ease-out infinite;
+                        transition: opacity 0.5s ease;
+                      }
+
+                      @keyframes path-t {
+                        0% {
+                          transform: translateY(0);
+                          opacity: 0.2;
+                        }
+
+                        50% {
+                          transform: translateY(15px);
+                          opacity: 1;
+                        }
+
+                        100% {
+                          transform: translateY(0);
+                          opacity: 0.2;
+                        }
+                      }
+
+                      #Subtraction_4 {
+                        fill: #8a1538;
+                        animation: path-t 1.2s ease-out infinite;
+                        transition: opacity 0.5s ease;
+                      }
+
+                      @keyframes center-rotate {
+                        0% {
+                          transform-origin: center;
+                          transform: rotate(0deg);
+                        }
+
+                        100% {
+                          transform-origin: center;
+                          transform: rotate(90deg);
+                        }
+                      }
+
+                      #Exclusion_2 {
+                        fill: #8a1538;
+                        animation: center-rotate 1.2s ease-in-out infinite;
+                        animation-delay: 0.5s;
+                      }
+
+                      @keyframes center-rotate {
+                        0% {
+                          transform-origin: center;
+                          transform: rotate(0deg);
+                        }
+
+                        100% {
+                          transform-origin: center;
+                          transform: rotate(90deg);
+                        }
+                      }
+
+                      #Group_1283 {
+                        fill: #8a1538;
+                        animation: center-rotate 1.2s ease-in-out infinite;
+                        animation-delay: 0.5s;
+                      }
+                    </style>
+                  </defs>
+                  <g id="Group_1283" data-name="Group 1283">
+                    <path id="Subtraction_1" data-name="Subtraction 1" class="cls-1" d="m45.19,32.43h0l-3.19-3.19,3.35-3.35-3.35-3.35,3.19-3.19,6.54,6.54-6.54,6.54h0Z"></path>
+                    <path id="Subtraction_2" data-name="Subtraction 2" class="cls-1" d="m19.33,45.23h0l3.19-3.19,3.35,3.35,3.35-3.35,3.19,3.19-6.54,6.54-6.54-6.54h0Z"></path>
+                    <path id="Subtraction_3" data-name="Subtraction 3" class="cls-1" d="m6.54,19.34h0l3.19,3.19-3.35,3.35,3.35,3.35-3.19,3.19L0,25.88l6.54-6.54h0Z"></path>
+                    <path id="Subtraction_4" data-name="Subtraction 4" class="cls-1" d="m32.41,6.54h0l-3.19,3.19-3.35-3.35-3.35,3.35-3.19-3.19L25.87,0l6.54,6.54h0Z"></path>
+                    <path id="Exclusion_2" data-name="Exclusion 2" class="cls-1" d="m25.87,19.34l6.54,6.54-6.54,6.54-6.54-6.54,6.54-6.54Z"></path>
+                  </g>
+                </svg>
+              </div>
+            </div>
+        </div>
+    
+	</div>
+<a href="https://goo.gl/maps/ApZoV9Dp2ot" target="_blank" class="mapArea"><span class="sr-only sr-only-focusable">Ministry of Public Health Headquarter location on Google Map</span></a>
+
+</div>
+                                    
+                                    <!--End footer subscription-->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="copyRightSection">
+                        <div class="container">
+                            <a target="_blank" href="https://monitor.mada.org.qa/website/en/THxaZ3Ll3ZZgkq9coSvBpe3bcBcKjpP2tZefTKmD3MOAxTFBqMMUBZa1qUzJ">
+                                <img src="/Style Library/MOPH/images/madaAr.png" alt="مدى للنفاذ الرقمي" class="pl-2 hideAr" />
+                            </a>
+                            <a target="_blank" href="https://monitor.mada.org.qa/website/en/THxaZ3Ll3ZZgkq9coSvBpe3bcBcKjpP2tZefTKmD3MOAxTFBqMMUBZa1qUzJ">
+                                <img src="/Style Library/MOPH/images/madaEn.png" alt="Mada Digital Accreditation Certified" class="pr-2 hideEn" />
+                            </a>
+                            <span class="copyright">
+                            </span>
+                        </div>
+                    </div>
+                </footer>
+                <script>//<![CDATA[
+                
+                $(document).ready(function () {
+				 var url = "/" + window.location.pathname.split("/")[1];
+				        $('.mophLogo').attr("href",url );
+					
+				var lan = window.location.pathname.split("/")[1].toLowerCase();	
+				
+				if(lan == 'arabic' || lan == 'ARABIC'){
+					$('.mophLogo').attr("href","https://www.moph.gov.qa/arabic");
+					$('.mophLogo').attr("title","وزارة الصحة العامة");
+        		  	$('.msdfLogo').attr("href", "https://www.msdf.gov.qa/ar");
+				    $('.msdfLogo').attr("title", "وزارة التنمية الاجتماعية والأسرة");
+				    $(this).contents().find('.hsearchnbtn').css({left: '12px !important;' });
+					$('.hsearchnbtn').css('left', '12px');
+					$('#searchInput').attr('placeholder', 'بحث...');
+				    
+				     // Create a link element for the Arabic CSS
+            		var arabicStyle = document.createElement("link");
+            		arabicStyle.rel = "stylesheet";
+            		arabicStyle.type = "text/css";
+            		arabicStyle.href = "https://www.moph.gov.qa/Style Library/MOPH/css/moph_style_ar.css"; // Path to your Arabic CSS
+            		document.getElementsByTagName("head")[0].appendChild(arabicStyle);
+
+
+				}
+				else{
+				$('.expoLogo').attr("href","https://www.dohaexpo2023.gov.qa/en");
+				$('.hsearchnbtn').css('right', '12px');
+				$('#searchInput').attr('placeholder', 'Search...');
+				}
+				
+				
+				
+					}); 
+function openChatArea1() {
+	$("#myIframe").each(function (index) {
+		$(this).contents().find('#BotChatElement').css({ background: '#f00' });
+	});
+}
+
+
+function changeChatBotText(){
+	if(_spPageContextInfo.currentLanguage == 1033){
+	
+	$('.chatbotTaxtSpan1').text('COVID-19 Services Assistant');
+	$('.chatbotTaxtSpan2').text('COVID-19 Services Assistant');
+
+	$('.medicalSupportAgent1').text('COVID-19 Services Assistant');
+
+	}
+	
+	else{
+	
+	$('.chatbotTaxtSpan1').text('خدمة المساعدة الخاصة بكوفيد-19');
+	$('.chatbotTaxtSpan2').text('خدمة المساعدة الخاصة بكوفيد-19');
+	$('.medicalSupportAgent1').text('خدمة المساعدة الخاصة بكوفيد-19');
+
+	}
+
+	
+}
+$( window ).on("load", function() {
+        $(".ms-InlineSearch-SearchProgress img").attr("alt","progress img");
+        $("#inplaceSearchDiv_WPQ2_lsparent").append("<label class='sr-only' for='inplaceSearchDiv_WPQ2_lsinput'>find an item</label>");
+        $(".alert").removeAttr("role");
+
+});
+$(document).ready(function () {
+$("#SearchBox input").attr("aria-labelledby","searchHeaderLabel");
+$("#searchHeaderLabel").attr("for","ctl00_ctl87_csr_sbox");
+$(".footerSection .col-lg-4.col-md-12 p").wrapInner("<label></label>");
+$(".footerSection .col-lg-4.col-md-12 p label").attr("for","txtEmailFooter");
+$(".alert").removeAttr("role");
+
+
+changeChatBotText();
+	$('.chatControl1').click(function () {
+		$('.chatArea1').show();
+		$('.chatArea1').css('display','block');
+		$('.chatArea1').css('visibility','visible');	
+		$('.chatArea1 .openedDialog').attr("tabindex","-1");
+
+		setTimeout(function(){$('.chatArea1 .openedDialog').focus();
+ }, 500);
+
+
+			
+		$('.chatControl1').hide();
+	});
+	
+	$('.chatControl2').click(function () {
+		$('.chatArea1').show();
+		$('.chatArea1').css('display','block');
+		$('.chatArea1').css('visibility','visible');
+				
+		$('.chatControl1').hide();
+	});
+
+
+	$('.closeChat1').click(function () {
+		$('.chatArea1').hide();
+		$('.chatArea1').css('display','none');
+		$('.chatArea1').css('visibility','hidden');	
+		
+		
+		$('.chatControl1').show();
+		$('.closedDialog').attr("tabindex","-1");
+		
+		setTimeout(function(){$('.closedDialog').attr("aria-hidden","false");$('.closedDialog').focus();
+ }, 500);
+		
+	});
+
+	
+	$('.refreshChat1').click(function () {
+		document.getElementById('myIframe').src = document.getElementById('myIframe').src				
+	});
+	
+	$('.chatControl1').keypress(function (e) {
+    if (e.which == '13') {
+        $('.chatArea1').show();
+		$('.chatArea1').css('display','block');
+		$('.chatArea1').css('visibility','visible');
+		$('.chatArea1').attr("aria-label","dialog is open");
+		$('.chatArea1 .openedDialog').attr("tabindex","-1");
+
+		setTimeout(function(){$('.chatArea1 .openedDialog').focus();
+ }, 500);
+				
+		$('.chatControl1').hide();
+    }
+	});
+	$('.chatControl2').keypress(function (e) {
+    if (e.which == '13') {
+        $('.chatArea1').show();
+		$('.chatArea1').css('display','block');
+		$('.chatArea1').css('visibility','visible');				
+		$('.chatControl1').hide();
+    }
+	});
+	$('.closeChat1').keypress(function (e) {
+	    if (e.which == '13') {
+	       $('.chatArea1').hide();
+		$('.chatArea1').css('display','none');
+		$('.chatArea1').css('visibility','hidden');				
+		$('.chatControl1').show();
+		$('.closedDialog').attr("tabindex","-1");
+
+		setTimeout(function(){$('.closedDialog').focus();
+ }, 500);
+
+	    }
+		});
+	$('.refreshChat1').keypress(function (e) {
+	    if (e.which == '13') {
+		document.getElementById('myIframe').src = document.getElementById('myIframe').src				
+	    }
+		});
+
+
+	openChatArea1();
+	$(".ms-InlineSearch-SearchProgress img").attr("alt","loading");
+		
+})
+
+
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                //]]></script>
+                <!-- added by tawbi 3/28/2020 3:40Pm to handle chatbot  -->
+            </div>
+        </div>
+        <script async="async" src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/css3-animate-it.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/jquery.responsiveGallery.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/modernizr.custom.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/LocalizedString.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/Custom.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        
+            <link rel="stylesheet" href="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/css/jquery.flipster.css" />
+            <script src="https://mophqcinternetcdn.azureedge.net/Style Library/MOPH/js/jquery.flipster.min.js">//<![CDATA[
+            
+            //]]></script>
+        
+        <script>//<![CDATA[
+  // Wrap the code in a namespace to avoid conflicts
+  var ArabicToEnglishConverter = {
+    arabicDigits: ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'],
+    englishDigits: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'],
+
+    convertArabicToEnglish: function (number) {
+      for (var i = 0; i < this.arabicDigits.length; i++) {
+        var arabicDigit = new RegExp(this.arabicDigits[i], 'g');
+        number = number.replace(arabicDigit, this.englishDigits[i]);
+      }
+
+      // Special case: Handle Arabic digit 7 (٧)
+      //number = number.replace(/٧/g, '7');
+      number = number.replace('۷', '7');
+
+      return number;
+    },
+
+    replaceNumbersInTextNode: function (node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        node.textContent = this.convertArabicToEnglish(node.textContent);
+      } else if (node.hasChildNodes()) {
+        node.childNodes.forEach((childNode) => this.replaceNumbersInTextNode(childNode));
+      }
+    },
+
+    replaceNumbersInEntirePage: function () {
+      this.replaceNumbersInTextNode(document.body);
+    }
+  };
+
+  // Double check if SharePoint libraries are already loaded and execute the function immediately
+  if (typeof SP !== 'undefined' && SP.SOD) {
+    SP.SOD.executeOrDelayUntilScriptLoaded(function () {
+      ArabicToEnglishConverter.replaceNumbersInEntirePage();
+    }, "sp.js");
+  } else {
+    // If SharePoint libraries are not detected, wait for the DOM to be fully loaded
+    document.addEventListener("DOMContentLoaded", function () {
+      ArabicToEnglishConverter.replaceNumbersInEntirePage();
+    });
+  }
+
+   // Add an additional check after 0.01 second to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 10); // 0.01 second (in milliseconds)
+
+   // Add an additional check after 0.1 second to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 100); // 0.1 second (in milliseconds)
+
+   // Add an additional check after 0.2 second to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 200); // 0.2 second (in milliseconds)
+
+  // Add an additional check after 0.5 second to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 500); // 0.5 second (in milliseconds)
+
+  // Add an additional check after 1 second to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 1000); // 1 second (in milliseconds)
+  
+   // Add an additional check after 2 seconds to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 2000); // 2 seconds (in milliseconds)
+
+   // Add an additional check after 3 seconds to ensure execution
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 3000); // 3 seconds (in milliseconds)
+
+
+  // Add another additional check after 4 seconds for extra assurance
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 4000); // 4 seconds (in milliseconds)
+  
+   // Add another additional check after 5 seconds for extra assurance
+  setTimeout(function () {
+    ArabicToEnglishConverter.replaceNumbersInEntirePage();
+  }, 5000); // 5 seconds (in milliseconds)
+
+
+        // Handle the button click and Enter key press
+function handleSearch(event) {
+   
+    const searchInput = document.getElementById("searchInput");
+    if (searchInput.value.trim() !== "") {
+        const encodedValue = encodeURIComponent(searchInput.value.trim());
+        const encodedValue1 = encodeURIComponent(encodedValue);
+       if(_spPageContextInfo.currentLanguage == 1033){
+        window.location.href = `/english/search/Pages/results.aspx?k=${encodedValue1}`;
+        }
+        else{
+        window.location.href = `/arabic/search/Pages/results.aspx?k=${encodedValue1}`;        
+        }
+    }
+    else {
+    	event.preventDefault();  // Prevent default form submission
+       
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function(){
+
+
+document.getElementById("searchInput1").addEventListener("click", function(event) {
+                  //handleSearch(event);  // Trigger the search function    
+});
+
+// Add an event listener for the Enter key in the input field
+document.getElementById("searchInput").addEventListener("keypress", function(event) {
+    if (event.key === "Enter") {        
+        handleSearch(event);  // Trigger the search function
+    }
+});
+});
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+var _spFormDigestRefreshInterval = 1440000;$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_1efb20ca_8946_464d_882f_7ecbdadde213',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Banner","IncludeAttachments": "False","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "5","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicBrief","ArabicLink","Author","Created","EnglishBrief","EnglishLink","ID","Image","IsCurrent","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/Banner.html","HtmlEmptyTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/BannerEmptyTemplate.htm","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',TopNewsSliderCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_e1520340_007e_4d45_a727_521676562b16',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Quick Links","IncludeAttachments": "False","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "0","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicBrief","ArabicLink","Author","Created","EnglishBrief","EnglishLink","ID","Image","IsCurrent","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/QuickLinks.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',QuickLinksCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_21e2ffc4_4c7a_4517_8760_cc2ad301f319',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Important Links","IncludeAttachments": "False","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "0","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicLink","Author","Created","EnglishLink","ID","Image","IsCurrent","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/ImportantLinks.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',ImportantLinksCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_d5595d99_c02f_4192_bf53_3d2dab88bcff',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/HealthTips","IncludeAttachments": "True","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "0","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='ArticleStartDate1' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicBrief","ArabicDescription","ArticleStartDate1","Attachments","Author","Created","EnglishBrief","EnglishDescription","ID","Image","Image2","Image3","IsCurrent","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/HealthTips.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',HealthTipsCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_b147915f_178a_4902_a565_4a0d516afd97',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Events","IncludeAttachments": "True","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "2","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='EventEndDate' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicBrief","ArabicDescription","Attachments","Author","Avenue","Created","EnglishBrief","EnglishDescription","EventEndDate","EventStartDate","ID","Image","Image2","Image3","IsCurrent","Related_x0020_Departments","Related_x0020_Departments_x003a_","RelatedEvents","RelatedEvents_x003a_Arabic_x0020","RelatedNews","RelatedNews_x003a_Arabic_x0020_T","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/UpdatedEvents.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',EventsHomeCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_afe17dda_62cc_4fae_917b_d6624c0bd17b',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/News","IncludeAttachments": "True","JoinFields": [],"Query": {"ViewAttributes": "Scope=''","RowLimit": "4","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='ArticleStartDate1' Ascending='False' /><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ArabicBrief","ArticleStartDate1","Attachments","Author","Created","EnglishBrief","ID","Image","Image2","Image3","IsCurrent","Related_x0020_Departments","Related_x0020_Departments_x003a_","RelatedEvents","RelatedEvents_x003a_Arabic_x0020","RelatedNews","RelatedNews_x003a_Arabic_x0020_T","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/LatestNews.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',NewsHomeCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_83669d86_86a6_4c2f_841e_5b017aa93fdf',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/PublicationsHome","IncludeAttachments": "True","JoinFields": [{"JoinFieldInternalName": "AttachmentEnglish","JoinListFieldsInternalNames": ['Attachments']},],"Query": {"ViewAttributes": "Scope=''","RowLimit": "0","QueryText": "<Where><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["AttachmentEnglish","Attachments","Author","Created","ID","Image","IsCurrent","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/Publications.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',PublicationsHomeCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_38c885bf_1fe5_41d1_8c6d_1a4b4e0541d3',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Services","IncludeAttachments": "False","JoinFields": [{"JoinFieldInternalName": "TargetAudienceMainCategory","JoinListFieldsInternalNames": ['ID']},],"Query": {"ViewAttributes": "Scope=''","RowLimit": "0","QueryText": "<Where><Eq><FieldRef Name='ShowInHomePage'/><Value Type='Integer'>1</Value></Eq></Where><OrderBy><FieldRef Name='OrderId' Ascending='False' /></OrderBy>","FieldsInternalNames": ["ID","Image","ShowInHomePage","TargetAudienceMainCategory","Title"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/ServicesSection.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',ServicesListingCallBack); } catch(e) { globalLogger.error(e.toString()); } });$(function () { try{ globalContentQueryManager.add('#js_cq_wrapper_g_6a138d66_ed82_4bcb_abf0_3eb9f16e1659',{ "options": {"WebUrl": "http://mophazpwebapp01/Admin","ListRelativeUrl": "/Admin/Lists/Announcements","IncludeAttachments": "True","JoinFields": [{"JoinFieldInternalName": "AnnouncementsCategories","JoinListFieldsInternalNames": ['Image','Title','TitleArabic']},],"Query": {"ViewAttributes": "Scope=''","RowLimit": "4","QueryText": "<Where><And><Eq><FieldRef Name='IsCurrent'/><Value Type='Integer'>1</Value></Eq><Geq><FieldRef Name='EndDate' /><Value Type='DateTime'><Today /></Value></Geq></And></Where><OrderBy><FieldRef Name='ArticleStartDate1' Ascending='False' /><FieldRef Name='Created' Ascending='False' /></OrderBy>","FieldsInternalNames": ["AnnouncementPriorityArabic","AnnouncementPriorityEnglish","AnnouncementsCategories","ArabicBrief","ArabicDescription","ArticleStartDate1","Attachments","Author","Created","EndDate","EnglishBrief","EnglishDescription","ID","Image","Image2","Image3","IsCurrent","Related_x0020_Announcements","Related_x0020_Announcements_x003","Related_x0020_Attachments","Related_x0020_Attachments_x003a_","Related_x0020_Departments","Related_x0020_Departments_x003a_","Title","TitleArabic"]} } },{ "HtmlContentTemplateUrl": "/Style%20Library/MOPH/handlebars/en/Homepage/Announcements.html","HtmlEmptyTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultEmpty.Template.html","HtmlProgressIndicatorTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultProgress.Template.html","HtmlErrorMessageTemplateUrl": "/_layouts/15/Advancya.Components/Templates/DefaultError.Template.html"},'true','false','getitems',AnnouncementHomeCallBack ); } catch(e) { globalLogger.error(e.toString()); } }); IsSPSocialSwitchEnabled = function() { return true; };var _fV4UI = true;
+function _RegisterWebPartPageCUI()
+{
+    var initInfo = {editable: false,isEditMode: false,allowWebPartAdder: false,listId: "{46bdb528-b570-43c4-8f05-aeb3967aeafe}",itemId: 1,recycleBinEnabled: true,enableMinorVersioning: true,enableModeration: false,forceCheckout: true,rootFolderUrl: "\u002fenglish\u002fPages",itemPermissions:{High:16,Low:196673}};
+    SP.Ribbon.WebPartComponent.registerWithPageManager(initInfo);
+    var wpcomp = SP.Ribbon.WebPartComponent.get_instance();
+    var hid;
+    hid = document.getElementById("_wpSelected");
+    if (hid != null)
+    {
+        var wpid = hid.value;
+        if (wpid.length > 0)
+        {
+            var zc = document.getElementById(wpid);
+            if (zc != null)
+                wpcomp.selectWebPart(zc, false);
+        }
+    }
+    hid = document.getElementById("_wzSelected");
+    if (hid != null)
+    {
+        var wzid = hid.value;
+        if (wzid.length > 0)
+        {
+            wpcomp.selectWebPartZone(null, wzid);
+        }
+    }
+};
+function __RegisterWebPartPageCUI() {
+ExecuteOrDelayUntilScriptLoaded(_RegisterWebPartPageCUI, "sp.ribbon.js");}
+_spBodyOnLoadFunctionNames.push("__RegisterWebPartPageCUI");var __wpmExportWarning='This Web Part Page has been personalized. As a result, one or more Web Part properties may contain confidential information. Make sure the properties contain information that is safe for others to read. After exporting this Web Part, view properties in the Web Part description file (.WebPart) by using a text editor such as Microsoft Notepad.';var __wpmCloseProviderWarning='You are about to close this Web Part.  It is currently providing data to other Web Parts, and these connections will be deleted if this Web Part is closed.  To close this Web Part, click OK.  To keep this Web Part, click Cancel.';var __wpmDeleteWarning='You are about to permanently delete this Web Part.  Are you sure you want to do this?  To delete this Web Part, click OK.  To keep this Web Part, click Cancel.';var g_clientIdDeltaPlaceHolderMain = "DeltaPlaceHolderMain";
+var g_clientIdDeltaPlaceHolderUtilityContent = "DeltaPlaceHolderUtilityContent";
+g_QuickLaunchControlIds.push("zz1_TopNavigationMenu");_spBodyOnLoadFunctionNames.push('QuickLaunchInitDroppable'); var g_zz1_TopNavigationMenu = null; function init_zz1_TopNavigationMenu() { if (g_zz1_TopNavigationMenu == null) g_zz1_TopNavigationMenu = $create(SP.UI.AspMenu, null, null, null, $get('zz1_TopNavigationMenu')); } if(g_spPreFetchKeys) {{ g_spPreFetchKeys.push('SP.Core.js');}}EnsureScriptFunc('SP.Core.js', 'SP.UI.AspMenu', init_zz1_TopNavigationMenu);
+//]]>
+</script>
+</form><span id="DeltaPlaceHolderUtilityContent"></span></body>
+</html>

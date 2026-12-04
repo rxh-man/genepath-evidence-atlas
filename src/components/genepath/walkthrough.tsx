@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ConsoleReplay } from "./agents";
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, FileCheck2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -103,6 +104,7 @@ export function WalkthroughPage() {
         <Pill>Fictional run · {result.createdAt}</Pill>
       </PageHeading>
       <div className="container page-content">
+        <ConsoleReplay />
         <div className="flow-layout">
           <div>
             <div className="flow-list" role="tablist" aria-label="Pipeline steps">

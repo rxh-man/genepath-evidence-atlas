@@ -1846,3 +1846,433 @@
   color: var(--muted-foreground);
   font-size: 10px;
 }
+
+/* Recorded agent workflow and exact-claim evidence */
+.fact-button {
+  display: inline-flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  white-space: normal;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  border-radius: 2px;
+  text-decoration: none;
+}
+.fact-button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+[data-evidence-fact] {
+  cursor: pointer;
+}
+[data-evidence-fact]:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--helix-faint);
+  text-underline-offset: 4px;
+}
+.hero-inner [data-evidence-fact] {
+  pointer-events: auto;
+}
+.evidence-drawer {
+  width: min(100%, 470px);
+  max-width: 470px;
+  overflow-y: auto;
+  padding: 38px 28px;
+}
+.verification-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--warning-soft);
+  color: var(--warning);
+  padding: 7px 9px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.6;
+}
+.verification-badge.is-verified {
+  background: var(--teal-soft);
+  color: var(--primary);
+}
+.evidence-drawer > .verification-badge {
+  margin-top: 25px;
+}
+.drawer-claim {
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 24px 0;
+  overflow-wrap: anywhere;
+}
+.drawer-section {
+  border-top: 1px solid var(--border);
+  padding: 23px 0;
+}
+.drawer-section h3 {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 13px;
+}
+.drawer-section > p {
+  font-size: 12px;
+  color: var(--muted-foreground);
+  line-height: 1.9;
+}
+.drawer-source {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.drawer-source p {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  line-height: 1.9;
+  margin: 7px 0;
+}
+.source-row h3 .fact-button {
+  font-size: 15px;
+}
+.source-row > .fact-button {
+  align-self: start;
+  justify-self: end;
+}
+.insight > strong .fact-button {
+  font: inherit;
+}
+.agents-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 35px;
+  margin: 40px 0 30px;
+}
+.agents-intro h2 {
+  font-size: 30px;
+  font-weight: 550;
+  margin: 16px 0;
+}
+.agents-intro p {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 680px;
+}
+.agent-run-meta {
+  min-width: 240px;
+}
+.agent-run-meta > .fact-button {
+  gap: 9px;
+  color: var(--primary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.agent-run-meta p {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  margin-top: 10px;
+}
+.handoff-details {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 30px;
+  padding: 20px 0;
+}
+.handoff-details summary {
+  font-size: 13px;
+  font-weight: 550;
+  cursor: pointer;
+  color: var(--primary);
+}
+.handoff-wrap {
+  max-width: 900px;
+  margin: 20px auto;
+}
+.handoff-graph {
+  width: 100%;
+  height: auto;
+}
+.handoff-line {
+  stroke: var(--helix-faint);
+  stroke-width: 1.5;
+  fill: none;
+}
+.handoff-label {
+  fill: var(--muted-foreground);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  paint-order: stroke;
+  stroke: var(--background);
+  stroke-width: 5px;
+}
+.handoff-dot {
+  fill: var(--primary);
+}
+.handoff-node {
+  fill: var(--card);
+  stroke: var(--primary);
+  stroke-width: 1.4;
+}
+.handoff-node.human-node {
+  fill: var(--muted);
+  stroke: var(--muted-foreground);
+}
+.handoff-node-label {
+  fill: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 13px;
+}
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.agent-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--primary);
+  border-radius: 6px;
+  padding: 25px;
+}
+.agent-card.human-agent {
+  border-top-color: var(--muted-foreground);
+}
+.agent-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.agent-card h2 {
+  font-size: 25px;
+  font-weight: 550;
+  margin: 21px 0 12px;
+}
+.agent-card > .fact-button {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.human-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted-foreground);
+  margin-top: 8px;
+}
+.agent-tools {
+  padding: 16px 0;
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.agent-tools a,
+.agent-tools p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.8;
+  color: var(--primary);
+  margin-bottom: 7px;
+}
+.agent-tools span {
+  font-size: 9px;
+  color: var(--muted-foreground);
+}
+.agent-file-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  background: var(--muted);
+  padding: 16px;
+  margin: 4px 0 22px;
+}
+.agent-card h3 {
+  font-size: 10px;
+  font-weight: 550;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+.agent-file-grid .fact-button {
+  display: block;
+  color: var(--primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.agent-decisions > .fact-button {
+  display: block;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.9;
+  margin-bottom: 8px;
+}
+.agent-decisions h3:not(:first-child) {
+  margin-top: 18px;
+}
+.agent-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+  margin-top: 21px;
+}
+.agent-card-bottom > .fact-button {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--muted-foreground);
+}
+.why-panel {
+  border-left: 2px solid var(--primary);
+  padding: 2px 0 2px 15px;
+  margin-top: 15px;
+}
+.why-panel > div {
+  margin-bottom: 20px;
+}
+.why-panel h4 {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--primary);
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+.why-panel .fact-button {
+  display: block;
+  font-size: 11px;
+  color: var(--muted-foreground);
+  line-height: 1.9;
+  margin-top: 5px;
+}
+.console-replay {
+  background: var(--ink);
+  color: var(--ink-foreground);
+  border-radius: 6px;
+  margin-bottom: 37px;
+  overflow: hidden;
+}
+.console-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid color-mix(in oklab, var(--ink-foreground) 18%, transparent);
+  padding: 12px 20px;
+}
+.console-header > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.console-header h2 {
+  font-size: 12px;
+  font-weight: 500;
+}
+.console-header button {
+  color: var(--ink-foreground);
+}
+.console-header button:hover {
+  color: var(--accent-foreground);
+}
+.console-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.8;
+  padding: 16px 20px 0;
+  color: var(--helix-faint);
+}
+.console-lines {
+  height: 240px;
+  overflow: auto;
+  padding: 15px 20px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 2.1;
+}
+.console-lines p {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 15px;
+}
+.console-lines p > span:first-child {
+  opacity: 0.55;
+}
+.console-event-tool {
+  color: var(--helix-faint);
+}
+.console-event-done {
+  color: var(--primary-foreground);
+}
+.console-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid color-mix(in oklab, var(--ink-foreground) 18%, transparent);
+  padding: 12px 20px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  line-height: 1.8;
+  color: var(--helix-faint);
+}
+@media (max-width: 800px) {
+  .header-nav {
+    gap: 15px;
+  }
+  .agents-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+  .agent-run-meta {
+    min-width: 0;
+  }
+  .evidence-drawer {
+    padding: 34px 24px;
+  }
+  .source-row > .fact-button {
+    justify-self: start;
+  }
+}
+@media (max-width: 480px) {
+  .agent-card {
+    padding: 21px;
+  }
+  .agents-intro h2 {
+    font-size: 26px;
+  }
+  .agent-tools a,
+  .agent-tools p {
+    overflow-wrap: anywhere;
+  }
+  .console-lines p {
+    grid-template-columns: 85px 1fr;
+    gap: 8px;
+  }
+  .console-label,
+  .console-lines {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .console-footer {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .handoff-dot {
+    display: none;
+  }
+}

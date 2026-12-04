@@ -52,7 +52,7 @@ function EvidenceCard({ variant: v }: { variant: Variant }) {
         <h3>Medicine facts / {v.medicine.name}</h3>
         <div className="medicine-facts">
           {v.medicine.facts.map((f) => (
-            <div className="medicine-fact" key={f.label}>
+            <div className="medicine-fact" key={f.label} data-source-id={f.sourceId}>
               <span>{f.label}</span>
               <strong>{f.value}</strong>
             </div>

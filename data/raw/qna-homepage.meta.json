@@ -1,0 +1,18 @@
+{
+  "id": "qna",
+  "name": "Qatar News Agency",
+  "url": "https://www.qna.org.qa/en",
+  "fetchedAt": "2026-12-04",
+  "version": "Institution homepage snapshot",
+  "license": "Not yet verified; homepage text not republished",
+  "licenseUrl": "https://www.qna.org.qa/en",
+  "status": "fetched",
+  "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+  "region": "Qatar",
+  "priority": 3,
+  "opened": true,
+  "claimFound": true,
+  "verifiedAt": "2026-12-04",
+  "verificationClaim": "This opened page identifies Qatar News Agency.",
+  "httpStatus": 200
+}

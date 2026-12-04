@@ -1,0 +1,17 @@
+{
+  "runId": "GP-DEMO-001",
+  "input": "demo.vcf",
+  "sequence": [
+    "input",
+    "annotation",
+    "classification",
+    "medicine",
+    "case",
+    "ranking",
+    "checker",
+    "writer",
+    "sign-off"
+  ],
+  "languageModel": false,
+  "mode": "fixed rules, file handoffs"
+}

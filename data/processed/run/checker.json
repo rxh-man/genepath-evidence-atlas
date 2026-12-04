@@ -1,0 +1,7 @@
+{
+  "checker": "GENEPATH independent source checker",
+  "input": "result.json only",
+  "passed": true,
+  "flags": [],
+  "scope": "Checks source references, separate medicine facts and phase assertions. It does not validate biomedical accuracy or database identity."
+}

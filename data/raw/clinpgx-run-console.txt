@@ -1,0 +1,17 @@
+ClinPGx: querying 2 item(s) from https://api.clinpgx.org/v1
+
+  Querying gene: CFTR
+  Fetching clinical annotations...
+  Fetching guidelines...
+  Fetching drug labels...
+
+  Querying drug: ivacaftor
+  Fetching clinical annotations...
+  Fetching drug labels...
+
+Report written to /dev-server/data/raw/clinpgx-run/report.md
+  Wrote 136 clinical annotations
+  Wrote 2 guidelines
+  Wrote 18 drug labels
+
+Full output in /dev-server/data/raw/clinpgx-run/

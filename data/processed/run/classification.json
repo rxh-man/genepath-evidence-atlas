@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "id": "DEMO-CFTR-01",
+      "status": "undecided",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [
+        "ALLELE_IMBALANCE"
+      ],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    },
+    {
+      "id": "DEMO-CFTR-02",
+      "status": "undecided",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [
+        "NO_GENOTYPE_CALL"
+      ],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    },
+    {
+      "id": "DEMO-CFTR-03",
+      "status": "not assessed",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    },
+    {
+      "id": "DEMO-CFTR-04",
+      "status": "not assessed",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    },
+    {
+      "id": "DEMO-CFTR-05",
+      "status": "not assessed",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    },
+    {
+      "id": "DEMO-CFTR-06",
+      "status": "not assessed",
+      "classification": null,
+      "engineResult": "Uncertain Significance",
+      "auditCodes": [],
+      "activatedCriteria": [
+        "PM2"
+      ]
+    }
+  ],
+  "source": "ClawBio bc233d4",
+  "inputFictional": true
+}

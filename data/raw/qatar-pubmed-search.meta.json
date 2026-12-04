@@ -1,0 +1,17 @@
+{
+  "id": "qatar-papers",
+  "name": "Qatar-authored CFTR papers / PubMed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+Qatar%5BAffiliation%5D&retmode=json&retmax=10",
+  "fetchedAt": "2026-12-04",
+  "version": "E-utilities response snapshot",
+  "license": "NCBI public metadata policy; article text not reused",
+  "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+  "status": "fetched",
+  "note": "Query: CFTR AND Qatar[Affiliation]. Author affiliations need record-level review; no paper authorship claim yet verified.",
+  "region": "Qatar",
+  "priority": 6,
+  "opened": true,
+  "claimFound": false,
+  "verifiedAt": null,
+  "verificationClaim": "These paper records have verified Qatar author affiliations."
+}

@@ -1,0 +1,12 @@
+{
+  "executed": true,
+  "summary": {
+    "genes_queried": 1,
+    "drugs_queried": 1,
+    "annotations_found": 136,
+    "guidelines_found": 2,
+    "labels_found": 18
+  },
+  "alleleFacts": "Not yet verified",
+  "qatar": "NOT VERIFIED"
+}

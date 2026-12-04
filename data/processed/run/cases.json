@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "id": "F-01",
+      "name": "Case A",
+      "variantIds": [
+        "DEMO-CFTR-01",
+        "DEMO-CFTR-03"
+      ],
+      "termIds": [
+        "HP:0012735",
+        "HP:0002110"
+      ],
+      "note": "Shared cough and lung symptom terms."
+    },
+    {
+      "id": "F-02",
+      "name": "Case B",
+      "variantIds": [
+        "DEMO-CFTR-03"
+      ],
+      "termIds": [
+        "HP:0001508"
+      ],
+      "note": "Shared slow-growth term."
+    },
+    {
+      "id": "F-03",
+      "name": "Case C",
+      "variantIds": [
+        "DEMO-CFTR-04"
+      ],
+      "termIds": [
+        "HP:0012735"
+      ],
+      "note": "Shared cough term."
+    },
+    {
+      "id": "F-04",
+      "name": "Case D",
+      "variantIds": [
+        "DEMO-CFTR-01"
+      ],
+      "termIds": [
+        "HP:0100582"
+      ],
+      "note": "Shared invented gene change."
+    },
+    {
+      "id": "F-05",
+      "name": "Case E",
+      "variantIds": [
+        "DEMO-CFTR-06"
+      ],
+      "termIds": [
+        "HP:0002110",
+        "HP:0001508"
+      ],
+      "note": "Shared lung and growth terms."
+    }
+  ],
+  "edges": [
+    {
+      "from": "F-01",
+      "to": "F-02",
+      "sharedVariants": [
+        "DEMO-CFTR-03"
+      ],
+      "sharedTerms": []
+    },
+    {
+      "from": "F-01",
+      "to": "F-03",
+      "sharedVariants": [],
+      "sharedTerms": [
+        "HP:0012735"
+      ]
+    },
+    {
+      "from": "F-01",
+      "to": "F-04",
+      "sharedVariants": [
+        "DEMO-CFTR-01"
+      ],
+      "sharedTerms": []
+    },
+    {
+      "from": "F-01",
+      "to": "F-05",
+      "sharedVariants": [],
+      "sharedTerms": [
+        "HP:0002110"
+      ]
+    },
+    {
+      "from": "F-02",
+      "to": "F-05",
+      "sharedVariants": [],
+      "sharedTerms": [
+        "HP:0001508"
+      ]
+    }
+  ],
+  "fictional": true
+}

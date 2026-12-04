@@ -1,0 +1,11 @@
+{
+  "looked": "We looked at a made-up gene test. A gene is a set of instructions in the body. This test has changes in a gene called CFTR. CFTR helps move salt and water in cells. This is a fictional story, not a result for a real child.",
+  "found": "The file has six made-up changes. Some read counts need a closer look. A read is one small piece of the test. We have not reached a clinical conclusion.",
+  "unknown": "We do not know what these changes mean. We do not know if they are on the same copy of the gene. More checks are needed.",
+  "questions": [
+    "What evidence is still missing?",
+    "Can the test be checked again?",
+    "Are the changes on the same copy of the gene?",
+    "When will the clinical team review the next result?"
+  ]
+}

@@ -35,8 +35,8 @@ export function HomePage() {
           </p>
           <div className="hero-buttons">
             <Button asChild className="hero-button">
-              <Link to="/run">
-                Explore the demo <ArrowRight />
+              <Link to="/agents">
+                Meet the agents <ArrowRight />
               </Link>
             </Button>
             <Button asChild variant="outline" className="hero-button">
@@ -72,16 +72,22 @@ export function HomePage() {
             <br />
             Every source, traceable.
           </p>
-          <span className="source-brand claw">
-            ClawBio <span className="font-normal">↗</span>
-          </span>
-          <span className="source-brand">
-            NCBI <span className="font-normal">ClinVar</span>
-          </span>
-          <span className="source-brand">Ensembl</span>
-          <span className="source-brand">HPO</span>
-          <span className="source-brand">ClinPGx</span>
-          <Link to="/evidence-data" className="text-link">
+          <Link to="/sources" className="source-brand">
+            Sidra Medicine
+          </Link>
+          <Link to="/sources" className="source-brand">
+            Hamad Medical
+          </Link>
+          <Link to="/sources" className="source-brand">
+            Qatar MOPH
+          </Link>
+          <Link to="/sources" className="source-brand">
+            Qatar Foundation
+          </Link>
+          <Link to="/skills" className="source-brand claw">
+            ClawBio ↗
+          </Link>
+          <Link to="/sources" className="text-link">
             Source register <ArrowUpRight className="size-3" />
           </Link>
         </div>

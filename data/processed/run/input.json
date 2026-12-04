@@ -1,0 +1,85 @@
+{
+  "sample": "SYNTHETIC_DEMO",
+  "fictional": true,
+  "rows": [
+    {
+      "chrom": "7",
+      "position": 117480101,
+      "id": "DEMO-CFTR-01",
+      "ref": "A",
+      "alt": "G",
+      "genotype": "0/1",
+      "reads": [
+        82,
+        2
+      ],
+      "fictional": true
+    },
+    {
+      "chrom": "7",
+      "position": 117482201,
+      "id": "DEMO-CFTR-02",
+      "ref": "C",
+      "alt": "T",
+      "genotype": "./.",
+      "reads": [
+        30,
+        0
+      ],
+      "fictional": true
+    },
+    {
+      "chrom": "7",
+      "position": 117485301,
+      "id": "DEMO-CFTR-03",
+      "ref": "G",
+      "alt": "A",
+      "genotype": "0/1",
+      "reads": [
+        31,
+        29
+      ],
+      "fictional": true
+    },
+    {
+      "chrom": "7",
+      "position": 117489401,
+      "id": "DEMO-CFTR-04",
+      "ref": "T",
+      "alt": "C",
+      "genotype": "0/1",
+      "reads": [
+        38,
+        34
+      ],
+      "fictional": true
+    },
+    {
+      "chrom": "7",
+      "position": 117493501,
+      "id": "DEMO-CFTR-05",
+      "ref": "A",
+      "alt": "C",
+      "genotype": "0/1",
+      "reads": [
+        26,
+        24
+      ],
+      "fictional": true
+    },
+    {
+      "chrom": "7",
+      "position": 117497601,
+      "id": "DEMO-CFTR-06",
+      "ref": "C",
+      "alt": "G",
+      "genotype": "0/1",
+      "reads": [
+        42,
+        39
+      ],
+      "fictional": true
+    }
+  ],
+  "sha256": "eea2c5c2c2dbfb47b454ef56ed5862e800aa0fa0ed1aa34d6b6eaf7b69f5d113"
+}

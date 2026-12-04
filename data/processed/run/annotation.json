@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "id": "DEMO-CFTR-01",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    },
+    {
+      "id": "DEMO-CFTR-02",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    },
+    {
+      "id": "DEMO-CFTR-03",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    },
+    {
+      "id": "DEMO-CFTR-04",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    },
+    {
+      "id": "DEMO-CFTR-05",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    },
+    {
+      "id": "DEMO-CFTR-06",
+      "identity": "Not yet verified",
+      "publicAnnotation": null
+    }
+  ],
+  "skillExecuted": false,
+  "snapshot": "sources.json"
+}

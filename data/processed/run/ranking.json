@@ -1,0 +1,460 @@
+{
+  "ids": [
+    "DEMO-CFTR-01",
+    "DEMO-CFTR-02",
+    "DEMO-CFTR-03",
+    "DEMO-CFTR-04",
+    "DEMO-CFTR-05",
+    "DEMO-CFTR-06"
+  ],
+  "rows": [
+    {
+      "id": "DEMO-CFTR-01",
+      "name": "Change 1",
+      "gene": "CFTR",
+      "coordinate": "7:117480101 A>G",
+      "position": 117480101,
+      "genotype": "0/1",
+      "reads": [
+        82,
+        2
+      ],
+      "status": "undecided",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": false,
+      "auditCodes": [
+        "ALLELE_IMBALANCE"
+      ],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        },
+        {
+          "id": "HP:0002110",
+          "name": "Bronchiectasis"
+        },
+        {
+          "id": "HP:0001508",
+          "name": "Slow growth"
+        }
+      ],
+      "matchCount": 3,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "Read support needs review.",
+      "rankedBecause": "Read support needs review. 3 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "Read support needs review.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    },
+    {
+      "id": "DEMO-CFTR-02",
+      "name": "Change 2",
+      "gene": "CFTR",
+      "coordinate": "7:117482201 C>T",
+      "position": 117482201,
+      "genotype": "./.",
+      "reads": [
+        30,
+        0
+      ],
+      "status": "undecided",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": false,
+      "auditCodes": [
+        "NO_GENOTYPE_CALL"
+      ],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        },
+        {
+          "id": "HP:0002110",
+          "name": "Bronchiectasis"
+        }
+      ],
+      "matchCount": 2,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "No genotype was called.",
+      "rankedBecause": "No genotype was called. 2 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "No genotype was called.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    },
+    {
+      "id": "DEMO-CFTR-03",
+      "name": "Change 3",
+      "gene": "CFTR",
+      "coordinate": "7:117485301 G>A",
+      "position": 117485301,
+      "genotype": "0/1",
+      "reads": [
+        31,
+        29
+      ],
+      "status": "not assessed",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": true,
+      "auditCodes": [],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        },
+        {
+          "id": "HP:0002110",
+          "name": "Bronchiectasis"
+        },
+        {
+          "id": "HP:0001508",
+          "name": "Slow growth"
+        }
+      ],
+      "matchCount": 3,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "Public identity and annotation have not been verified.",
+      "rankedBecause": "Public identity and annotation have not been verified. 3 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "Public identity and annotation have not been verified.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    },
+    {
+      "id": "DEMO-CFTR-04",
+      "name": "Change 4",
+      "gene": "CFTR",
+      "coordinate": "7:117489401 T>C",
+      "position": 117489401,
+      "genotype": "0/1",
+      "reads": [
+        38,
+        34
+      ],
+      "status": "not assessed",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": true,
+      "auditCodes": [],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        },
+        {
+          "id": "HP:0002110",
+          "name": "Bronchiectasis"
+        }
+      ],
+      "matchCount": 2,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "Public identity and annotation have not been verified.",
+      "rankedBecause": "Public identity and annotation have not been verified. 2 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "Public identity and annotation have not been verified.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    },
+    {
+      "id": "DEMO-CFTR-05",
+      "name": "Change 5",
+      "gene": "CFTR",
+      "coordinate": "7:117493501 A>C",
+      "position": 117493501,
+      "genotype": "0/1",
+      "reads": [
+        26,
+        24
+      ],
+      "status": "not assessed",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": true,
+      "auditCodes": [],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        }
+      ],
+      "matchCount": 1,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "Public identity and annotation have not been verified.",
+      "rankedBecause": "Public identity and annotation have not been verified. 1 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "Public identity and annotation have not been verified.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    },
+    {
+      "id": "DEMO-CFTR-06",
+      "name": "Change 6",
+      "gene": "CFTR",
+      "coordinate": "7:117497601 C>G",
+      "position": 117497601,
+      "genotype": "0/1",
+      "reads": [
+        42,
+        39
+      ],
+      "status": "not assessed",
+      "classification": null,
+      "engineOutput": "Uncertain Significance",
+      "classificationNote": "Engine returned uncertainty with no activated evidence. GENEPATH withholds a classification because these alleles are invented and their identity is unverified.",
+      "triggeredCriteria": [
+        "PM2"
+      ],
+      "auditPassed": true,
+      "auditCodes": [],
+      "phase": "unknown",
+      "phaseNote": "The file cannot show whether these changes sit on the same copy of the gene.",
+      "matchedTerms": [
+        {
+          "id": "HP:0012735",
+          "name": "Cough"
+        }
+      ],
+      "matchCount": 1,
+      "matchBasis": "Fictional gene-to-symptom mapping, 2026. These are counts, not probabilities.",
+      "reason": "Public identity and annotation have not been verified.",
+      "rankedBecause": "Public identity and annotation have not been verified. 1 fictional symptom terms match the demo mapping.",
+      "notHigherBecause": "Identity, phase and public evidence remain incomplete. Symptom counts cannot resolve these gaps.",
+      "wouldChange": "Verified reference alleles, a repeat read review and sourced evidence from a clinical team.",
+      "claims": [
+        {
+          "text": "Public identity and annotation have not been verified.",
+          "kind": "fictional",
+          "sourceIds": []
+        },
+        {
+          "text": "The ClawBio ACMG/AMP engine ran with no public annotation evidence.",
+          "kind": "public",
+          "sourceIds": [
+            "clawbio"
+          ]
+        }
+      ],
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC gene and medicine pair",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Guideline names this allele",
+            "value": "NOT VERIFIED",
+            "sourceId": "cpic"
+          },
+          {
+            "label": "Drug label lists this variant",
+            "value": "NOT VERIFIED",
+            "sourceId": "clinpgx"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      }
+    }
+  ]
+}

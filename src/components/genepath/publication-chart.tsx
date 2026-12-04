@@ -3,6 +3,7 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContaine
 import { Button } from "@/components/ui/button";
 import trends from "@/lib/genepath/trends.json";
 import { SourceLink } from "./shared";
+import { FactButton } from "./evidence-drawer";
 export function PublicationChart() {
   const [allele, setAllele] = useState("F508del");
   const trend = trends.find((t) => t.allele === allele);
@@ -74,7 +75,14 @@ export function PublicationChart() {
               {trend.series.map((s) => (
                 <tr key={s.year}>
                   <td>{s.year}</td>
-                  <td>{s.count ?? "Not verified"}</td>
+                  <td>
+                    <FactButton
+                      text={`${s.count} PubMed query matches for ${trend.allele} in ${s.year}.`}
+                      sourceIds={["pubmed"]}
+                    >
+                      {s.count ?? "Not yet verified"}
+                    </FactButton>
+                  </td>
                   <td>
                     <a href={s.url} target="_blank" rel="noreferrer">
                       {s.query}

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Info } from "lucide-react";
 import result from "@/lib/genepath/result.json";
+import { FactButton } from "./evidence-drawer";
 export { result };
 export type Variant = (typeof result.variants)[number];
 export function pageHead(title: string, description: string) {
@@ -82,9 +83,9 @@ export function SourceLink({ id }: { id: string }) {
   if (!s) return <span>Source not verified.</span>;
   return (
     <span>
-      <a href={s.url} target="_blank" rel="noreferrer">
+      <FactButton text={s.verificationClaim} sourceIds={[s.id]} kind="source identity">
         {s.name}
-      </a>{" "}
+      </FactButton>{" "}
       · {s.fetchedAt} · {s.license}
     </span>
   );

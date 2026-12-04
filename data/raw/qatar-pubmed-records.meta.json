@@ -1,0 +1,7 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42884638%2C42724044%2C40733537%2C40102290%2C38089672%2C36983631%2C35944004%2C34377682%2C32674984%2C32300549&retmode=xml",
+  "fetchedAt": "2026-12-04",
+  "version": "PubMed XML response",
+  "license": "NCBI public metadata policy",
+  "httpStatus": 200
+}

@@ -1,0 +1,13 @@
+{
+  "runId": "GP-DEMO-001",
+  "views": [
+    "clinician",
+    "family",
+    "evidence"
+  ],
+  "readingGrade": {
+    "value": 2.6,
+    "method": "Computed from fictional family text, 2026-12-04. Approximate Flesch-Kincaid with heuristic syllable counts; not formally validated."
+  },
+  "familyLocked": true
+}

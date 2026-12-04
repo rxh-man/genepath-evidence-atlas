@@ -1,0 +1,350 @@
+[
+  {
+    "text": "This opened page identifies Sidra Medicine.",
+    "sourceIds": [
+      "sidra"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/sidra-homepage.txt",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "This opened page identifies Hamad Medical Corporation.",
+    "sourceIds": [
+      "hamad"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/hamad-homepage.txt",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "This opened page identifies Ministry of Public Health.",
+    "sourceIds": [
+      "moph"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/moph-homepage.txt",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "This opened page identifies Qatar News Agency.",
+    "sourceIds": [
+      "qna"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qna-homepage.txt",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "This opened page identifies Qatar Foundation.",
+    "sourceIds": [
+      "qf"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qf-homepage.txt",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 32300549 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-32300549"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 32674984 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-32674984"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 34377682 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-34377682"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 35944004 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-35944004"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 36983631 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-36983631"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 38089672 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-38089672"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 40102290 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-40102290"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 40733537 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-40733537"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 42724044 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-42724044"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "PubMed record 42884638 contains a Qatar author affiliation.",
+    "sourceIds": [
+      "qatar-paper-42884638"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "source identity",
+    "record": "data/raw/qatar-pubmed-records.xml",
+    "reason": "The exact identity or author affiliation claim was found in the opened source record. This does not verify medical or event claims."
+  },
+  {
+    "text": "6600 query matches for CFTR[gene].",
+    "sourceIds": [
+      "clinvar"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/clinvar.txt",
+    "reason": "Exact count field found in the opened raw E-utilities response. A query count is not a clinical conclusion."
+  },
+  {
+    "text": "15849 query matches for CFTR.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed.txt",
+    "reason": "Exact count field found in the opened raw E-utilities response. A query count is not a clinical conclusion."
+  },
+  {
+    "text": "133 PubMed query matches for F508del in 2021.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2021.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "134 PubMed query matches for F508del in 2022.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2022.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "111 PubMed query matches for F508del in 2023.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2023.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "111 PubMed query matches for F508del in 2024.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2024.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "124 PubMed query matches for F508del in 2025.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2025.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "107 PubMed query matches for F508del in 2026.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-F508del-2026.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "16 PubMed query matches for G551D in 2021.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2021.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "10 PubMed query matches for G551D in 2022.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2022.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "9 PubMed query matches for G551D in 2023.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2023.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "11 PubMed query matches for G551D in 2024.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2024.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "10 PubMed query matches for G551D in 2025.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2025.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  },
+  {
+    "text": "10 PubMed query matches for G551D in 2026.",
+    "sourceIds": [
+      "pubmed"
+    ],
+    "opened": true,
+    "claimFound": true,
+    "verifiedAt": "2026-12-04",
+    "kind": "computed count",
+    "record": "data/raw/pubmed-G551D-2026.txt",
+    "reason": "Count field found in the opened API response. Current-year counts are partial; not a medical conclusion."
+  }
+]

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AgentsRouteImport } from './routes/agents'
 import { Route as CasesRouteImport } from './routes/cases'
 import { Route as ClinicianRouteImport } from './routes/clinician'
 import { Route as DownloadsRouteImport } from './routes/downloads'
@@ -20,6 +21,7 @@ import { Route as FamilyRouteImport } from './routes/family'
 import { Route as PitchRouteImport } from './routes/pitch'
 import { Route as RunRouteImport } from './routes/run'
 import { Route as SkillsRouteImport } from './routes/skills'
+import { Route as SourcesRouteImport } from './routes/sources'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -29,6 +31,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentsRoute = AgentsRouteImport.update({
+  id: '/agents',
+  path: '/agents',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRoute = CasesRouteImport.update({
@@ -76,10 +83,16 @@ const SkillsRoute = SkillsRouteImport.update({
   path: '/skills',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SourcesRoute = SourcesRouteImport.update({
+  id: '/sources',
+  path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
@@ -89,10 +102,12 @@ export interface FileRoutesByFullPath {
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
   '/skills': typeof SkillsRoute
+  '/sources': typeof SourcesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
@@ -102,11 +117,13 @@ export interface FileRoutesByTo {
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
   '/skills': typeof SkillsRoute
+  '/sources': typeof SourcesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
@@ -116,12 +133,14 @@ export interface FileRoutesById {
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
   '/skills': typeof SkillsRoute
+  '/sources': typeof SourcesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/about'
+    | '/agents'
     | '/cases'
     | '/clinician'
     | '/downloads'
@@ -131,10 +150,12 @@ export interface FileRouteTypes {
     | '/pitch'
     | '/run'
     | '/skills'
+    | '/sources'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/agents'
     | '/cases'
     | '/clinician'
     | '/downloads'
@@ -144,10 +165,12 @@ export interface FileRouteTypes {
     | '/pitch'
     | '/run'
     | '/skills'
+    | '/sources'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/agents'
     | '/cases'
     | '/clinician'
     | '/downloads'
@@ -157,11 +180,13 @@ export interface FileRouteTypes {
     | '/pitch'
     | '/run'
     | '/skills'
+    | '/sources'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AgentsRoute: typeof AgentsRoute
   CasesRoute: typeof CasesRoute
   ClinicianRoute: typeof ClinicianRoute
   DownloadsRoute: typeof DownloadsRoute
@@ -171,6 +196,7 @@ export interface RootRouteChildren {
   PitchRoute: typeof PitchRoute
   RunRoute: typeof RunRoute
   SkillsRoute: typeof SkillsRoute
+  SourcesRoute: typeof SourcesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -187,6 +213,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agents': {
+      id: '/agents'
+      path: '/agents'
+      fullPath: '/agents'
+      preLoaderRoute: typeof AgentsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases': {
@@ -252,12 +285,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SkillsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sources': {
+      id: '/sources'
+      path: '/sources'
+      fullPath: '/sources'
+      preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AgentsRoute: AgentsRoute,
   CasesRoute: CasesRoute,
   ClinicianRoute: ClinicianRoute,
   DownloadsRoute: DownloadsRoute,
@@ -267,6 +308,7 @@ const rootRouteChildren: RootRouteChildren = {
   PitchRoute: PitchRoute,
   RunRoute: RunRoute,
   SkillsRoute: SkillsRoute,
+  SourcesRoute: SourcesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

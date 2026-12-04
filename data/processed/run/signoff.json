@@ -1,0 +1,8 @@
+{
+  "status": "Pending",
+  "human": true,
+  "clinician": "Dr Noor, fictional clinician",
+  "approved": false,
+  "familyLocked": true,
+  "scope": "Session-only demo. No real clinical approval."
+}

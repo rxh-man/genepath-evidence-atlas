@@ -1,0 +1,17 @@
+{
+  "id": "biobank",
+  "name": "Qatar Biobank",
+  "url": "https://www.qatarbiobank.org.qa/",
+  "fetchedAt": "2026-12-04",
+  "version": "Institution homepage snapshot",
+  "license": "Not yet verified; homepage text not republished",
+  "licenseUrl": "https://www.qatarbiobank.org.qa/",
+  "status": "unavailable",
+  "note": "Source could not be reached: HTTPSConnectionPool(host='www.qatarbiobank.org.qa', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='",
+  "region": "Qatar",
+  "priority": 4,
+  "opened": false,
+  "claimFound": false,
+  "verifiedAt": null,
+  "verificationClaim": "This opened page identifies Qatar Biobank."
+}

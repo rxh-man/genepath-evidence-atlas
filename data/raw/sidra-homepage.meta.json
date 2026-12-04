@@ -1,0 +1,18 @@
+{
+  "id": "sidra",
+  "name": "Sidra Medical and Research Center",
+  "url": "https://www.sidra.org/",
+  "fetchedAt": "2026-12-04",
+  "version": "Institution homepage snapshot",
+  "license": "Not yet verified; homepage text not republished",
+  "licenseUrl": "https://www.sidra.org/",
+  "status": "fetched",
+  "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+  "region": "Qatar",
+  "priority": 0,
+  "opened": true,
+  "claimFound": true,
+  "verifiedAt": "2026-12-04",
+  "verificationClaim": "This opened page identifies Sidra Medical and Research Center.",
+  "httpStatus": 200
+}
