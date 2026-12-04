@@ -23,6 +23,8 @@ import { Route as RunRouteImport } from './routes/run'
 import { Route as SamplesRouteImport } from './routes/samples'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as StoryRouteImport } from './routes/story'
+import { Route as UploadRouteImport } from './routes/upload'
 import { Route as SamplesAccessionRouteImport } from './routes/samples_.$accession'
 
 const IndexRoute = IndexRouteImport.update({
@@ -95,6 +97,16 @@ const SourcesRoute = SourcesRouteImport.update({
   path: '/sources',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StoryRoute = StoryRouteImport.update({
+  id: '/story',
+  path: '/story',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UploadRoute = UploadRouteImport.update({
+  id: '/upload',
+  path: '/upload',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SamplesAccessionRoute = SamplesAccessionRouteImport.update({
   id: '/samples_/$accession',
   path: '/samples/$accession',
@@ -116,6 +128,8 @@ export interface FileRoutesByFullPath {
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/story': typeof StoryRoute
+  '/upload': typeof UploadRoute
   '/samples/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRoutesByTo {
@@ -133,6 +147,8 @@ export interface FileRoutesByTo {
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/story': typeof StoryRoute
+  '/upload': typeof UploadRoute
   '/samples/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRoutesById {
@@ -151,6 +167,8 @@ export interface FileRoutesById {
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/story': typeof StoryRoute
+  '/upload': typeof UploadRoute
   '/samples_/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRouteTypes {
@@ -170,6 +188,8 @@ export interface FileRouteTypes {
     | '/samples'
     | '/skills'
     | '/sources'
+    | '/story'
+    | '/upload'
     | '/samples/$accession'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -187,6 +207,8 @@ export interface FileRouteTypes {
     | '/samples'
     | '/skills'
     | '/sources'
+    | '/story'
+    | '/upload'
     | '/samples/$accession'
   id:
     | '__root__'
@@ -204,6 +226,8 @@ export interface FileRouteTypes {
     | '/samples'
     | '/skills'
     | '/sources'
+    | '/story'
+    | '/upload'
     | '/samples_/$accession'
   fileRoutesById: FileRoutesById
 }
@@ -222,6 +246,8 @@ export interface RootRouteChildren {
   SamplesRoute: typeof SamplesRoute
   SkillsRoute: typeof SkillsRoute
   SourcesRoute: typeof SourcesRoute
+  StoryRoute: typeof StoryRoute
+  UploadRoute: typeof UploadRoute
   SamplesAccessionRoute: typeof SamplesAccessionRoute
 }
 
@@ -325,6 +351,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/story': {
+      id: '/story'
+      path: '/story'
+      fullPath: '/story'
+      preLoaderRoute: typeof StoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/upload': {
+      id: '/upload'
+      path: '/upload'
+      fullPath: '/upload'
+      preLoaderRoute: typeof UploadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/samples_/$accession': {
       id: '/samples_/$accession'
       path: '/samples/$accession'
@@ -350,6 +390,8 @@ const rootRouteChildren: RootRouteChildren = {
   SamplesRoute: SamplesRoute,
   SkillsRoute: SkillsRoute,
   SourcesRoute: SourcesRoute,
+  StoryRoute: StoryRoute,
+  UploadRoute: UploadRoute,
   SamplesAccessionRoute: SamplesAccessionRoute,
 }
 export const routeTree = rootRouteImport

@@ -677,6 +677,45 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
+    },
+    {
+      "id": "pubmed-43127902",
+      "name": "PubMed PMID 43127902",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127902/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:29.543044+00:00",
+      "version": "2026-12-02",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for DMD: The mineralocorticoid receptor antagonism of vamorolone: A case report highlighting the clinical implications of adrenal insufficiency management in individuals with Duchenne muscular dystrophy. (PMID 43127902).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-43132021",
+      "name": "PubMed PMID 43132021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132021/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:29.543044+00:00",
+      "version": "2026-Dec",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for DMD: Immunotherapy flexes its muscles against Duchenne muscular dystrophy. (PMID 43132021).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-43134323",
+      "name": "PubMed PMID 43134323",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134323/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:29.543044+00:00",
+      "version": "2026-11-27",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for DMD: Transient telomerase mRNA delivery extends the proliferative capacity of patient-derived Duchenne muscular dystrophy myogenic progenitors. (PMID 43134323).",
+      "opened": true,
+      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -763,6 +802,42 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/DMD-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "PubMed query result for DMD: The mineralocorticoid receptor antagonism of vamorolone: A case report highlighting the clinical implications of adrenal insufficiency management in individuals with Duchenne muscular dystrophy. (PMID 43127902).",
+      "sourceIds": [
+        "pubmed-43127902"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:29.543044+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/DMD/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for DMD: Immunotherapy flexes its muscles against Duchenne muscular dystrophy. (PMID 43132021).",
+      "sourceIds": [
+        "pubmed-43132021"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:29.543044+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/DMD/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for DMD: Transient telomerase mRNA delivery extends the proliferative capacity of patient-derived Duchenne muscular dystrophy myogenic progenitors. (PMID 43134323).",
+      "sourceIds": [
+        "pubmed-43134323"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:29.543044+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/DMD/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
@@ -779,7 +854,7 @@
         "tools": [
           {
             "name": "GENEPATH orchestrator",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -814,7 +889,7 @@
         "tools": [
           {
             "name": "GENEPATH input",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -848,9 +923,9 @@
         "role": "Read positions and alleles from the public record.",
         "tools": [
           {
-            "name": "variant-annotation",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+            "name": "GENEPATH source-field parser",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -885,7 +960,9 @@
           {
             "name": "clinical-variant-reporter",
             "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+            "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+            "command": "acmg",
+            "licence": "MIT"
           }
         ],
         "received": [
@@ -918,9 +995,9 @@
         "role": "Query public gene-medicine references.",
         "tools": [
           {
-            "name": "clinpgx",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+            "name": "GENEPATH recorded ClinPGx cache reader",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -954,7 +1031,7 @@
         "tools": [
           {
             "name": "GENEPATH case",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -989,7 +1066,7 @@
         "tools": [
           {
             "name": "GENEPATH ranking",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1024,7 +1101,7 @@
         "tools": [
           {
             "name": "GENEPATH checker",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1059,7 +1136,7 @@
         "tools": [
           {
             "name": "GENEPATH writer",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1094,7 +1171,7 @@
         "tools": [
           {
             "name": "GENEPATH sign-off",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1135,7 +1212,7 @@
         "agentId": "orchestrator",
         "event": "done",
         "offsetMs": 0.157,
-        "message": "Orchestrator \u00b7 Recorded",
+        "message": "Orchestrator · Recorded",
         "durationMs": 0.148
       },
       {
@@ -1149,7 +1226,7 @@
         "agentId": "input",
         "event": "done",
         "offsetMs": 0.268,
-        "message": "Input \u00b7 Recorded",
+        "message": "Input · Recorded",
         "durationMs": 0.106
       },
       {
@@ -1163,7 +1240,7 @@
         "agentId": "annotation",
         "event": "done",
         "offsetMs": 0.464,
-        "message": "Annotation \u00b7 Source fields parsed",
+        "message": "Annotation · Source fields parsed",
         "durationMs": 0.121
       },
       {
@@ -1177,7 +1254,7 @@
         "agentId": "classification",
         "event": "done",
         "offsetMs": 0.678,
-        "message": "Classification \u00b7 Engine executed",
+        "message": "Classification · Engine executed",
         "durationMs": 0.184
       },
       {
@@ -1191,7 +1268,7 @@
         "agentId": "medicine",
         "event": "done",
         "offsetMs": 0.895,
-        "message": "Medicine \u00b7 Recorded cache read",
+        "message": "Medicine · Recorded cache read",
         "durationMs": 0.178
       },
       {
@@ -1205,7 +1282,7 @@
         "agentId": "case",
         "event": "done",
         "offsetMs": 1.082,
-        "message": "Case \u00b7 Recorded",
+        "message": "Case · Recorded",
         "durationMs": 0.118
       },
       {
@@ -1219,7 +1296,7 @@
         "agentId": "ranking",
         "event": "done",
         "offsetMs": 1.217,
-        "message": "Ranking \u00b7 Recorded",
+        "message": "Ranking · Recorded",
         "durationMs": 0.096
       },
       {
@@ -1233,7 +1310,7 @@
         "agentId": "checker",
         "event": "done",
         "offsetMs": 1.38,
-        "message": "Checker \u00b7 Flagged",
+        "message": "Checker · Flagged",
         "durationMs": 0.135
       },
       {
@@ -1247,7 +1324,7 @@
         "agentId": "writer",
         "event": "done",
         "offsetMs": 1.523,
-        "message": "Writer \u00b7 Recorded",
+        "message": "Writer · Recorded",
         "durationMs": 0.094
       },
       {
@@ -1261,7 +1338,7 @@
         "agentId": "sign-off",
         "event": "done",
         "offsetMs": 1.69,
-        "message": "Sign-off \u00b7 Awaiting human review",
+        "message": "Sign-off · Awaiting human review",
         "durationMs": 0.119
       }
     ],

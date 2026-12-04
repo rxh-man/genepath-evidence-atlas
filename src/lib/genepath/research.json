@@ -1,0 +1,130 @@
+{
+  "runs": [
+    {
+      "gene": "CFTR",
+      "skill": "pubmed-summariser",
+      "version": "0.2.0",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+      "query": "CFTR[Title]",
+      "recordedAt": "2026-12-04T20:33:26.915117+00:00",
+      "durationMs": 959.661,
+      "summaryMethod": "first-sentence, no AI model",
+      "scope": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "record": "data/raw/research/CFTR/result.json",
+      "papers": [
+        {
+          "pmid": "43126673",
+          "title": "Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA.",
+          "date": "2026-12-02",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43126673/"
+        },
+        {
+          "pmid": "43123440",
+          "title": "Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models.",
+          "date": "2026-12-02",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123440/"
+        },
+        {
+          "pmid": "43135089",
+          "title": "Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells.",
+          "date": "2026-11-19",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43135089/"
+        }
+      ]
+    },
+    {
+      "gene": "PAH",
+      "skill": "pubmed-summariser",
+      "version": "0.2.0",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+      "query": "PAH[Title] AND phenylketonuria",
+      "recordedAt": "2026-12-04T20:33:27.734269+00:00",
+      "durationMs": 827.412,
+      "summaryMethod": "first-sentence, no AI model",
+      "scope": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "record": "data/raw/research/PAH/result.json",
+      "papers": [
+        {
+          "pmid": "42648228",
+          "title": "Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium.",
+          "date": "2026-08-12",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42648228/"
+        },
+        {
+          "pmid": "42589429",
+          "title": "Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb.",
+          "date": "2026-07-29",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42589429/"
+        },
+        {
+          "pmid": "42650054",
+          "title": "Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk.",
+          "date": "2026-07-24",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42650054/"
+        }
+      ]
+    },
+    {
+      "gene": "SMN1",
+      "skill": "pubmed-summariser",
+      "version": "0.2.0",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+      "query": "SMN1[Title]",
+      "recordedAt": "2026-12-04T20:33:28.564804+00:00",
+      "durationMs": 825.761,
+      "summaryMethod": "first-sentence, no AI model",
+      "scope": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "record": "data/raw/research/SMN1/result.json",
+      "papers": [
+        {
+          "pmid": "43028409",
+          "title": "DBS Direct Elution and Multiplex Digital PCR for SMN1 and SMN2 Copy-Number and CFTR Variant Detection: Development and Validation of a Molecular Screening Workflow.",
+          "date": "2026-10-28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43028409/"
+        },
+        {
+          "pmid": "42776681",
+          "title": "A Single-Tube Nested PCR Method for SMN1 Deletion Detection in Spinal Muscular Atrophy.",
+          "date": "2026-08-31",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42776681/"
+        }
+      ]
+    },
+    {
+      "gene": "DMD",
+      "skill": "pubmed-summariser",
+      "version": "0.2.0",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+      "query": "DMD[Title] OR Duchenne[Title]",
+      "recordedAt": "2026-12-04T20:33:29.543044+00:00",
+      "durationMs": 972.379,
+      "summaryMethod": "first-sentence, no AI model",
+      "scope": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "record": "data/raw/research/DMD/result.json",
+      "papers": [
+        {
+          "pmid": "43127902",
+          "title": "The mineralocorticoid receptor antagonism of vamorolone: A case report highlighting the clinical implications of adrenal insufficiency management in individuals with Duchenne muscular dystrophy.",
+          "date": "2026-12-02",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43127902/"
+        },
+        {
+          "pmid": "43132021",
+          "title": "Immunotherapy flexes its muscles against Duchenne muscular dystrophy.",
+          "date": "2026-Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132021/"
+        },
+        {
+          "pmid": "43134323",
+          "title": "Transient telomerase mRNA delivery extends the proliferative capacity of patient-derived Duchenne muscular dystrophy myogenic progenitors.",
+          "date": "2026-11-27",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134323/"
+        }
+      ]
+    }
+  ]
+}

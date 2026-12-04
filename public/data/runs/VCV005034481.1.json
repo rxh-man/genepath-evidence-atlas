@@ -725,6 +725,45 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
+    },
+    {
+      "id": "pubmed-43126673",
+      "name": "PubMed PMID 43126673",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126673/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
+      "version": "2026-12-02",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for CFTR: Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA. (PMID 43126673).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-43123440",
+      "name": "PubMed PMID 43123440",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123440/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
+      "version": "2026-12-02",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for CFTR: Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models. (PMID 43123440).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-43135089",
+      "name": "PubMed PMID 43135089",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135089/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
+      "version": "2026-11-19",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for CFTR: Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells. (PMID 43135089).",
+      "opened": true,
+      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -811,6 +850,42 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/CFTR-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "PubMed query result for CFTR: Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA. (PMID 43126673).",
+      "sourceIds": [
+        "pubmed-43126673"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/CFTR/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for CFTR: Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models. (PMID 43123440).",
+      "sourceIds": [
+        "pubmed-43123440"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/CFTR/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for CFTR: Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells. (PMID 43135089).",
+      "sourceIds": [
+        "pubmed-43135089"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/CFTR/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
@@ -827,7 +902,7 @@
         "tools": [
           {
             "name": "GENEPATH orchestrator",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -862,7 +937,7 @@
         "tools": [
           {
             "name": "GENEPATH input",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -896,9 +971,9 @@
         "role": "Read positions and alleles from the public record.",
         "tools": [
           {
-            "name": "variant-annotation",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+            "name": "GENEPATH source-field parser",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -933,7 +1008,9 @@
           {
             "name": "clinical-variant-reporter",
             "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+            "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+            "command": "acmg",
+            "licence": "MIT"
           }
         ],
         "received": [
@@ -966,9 +1043,9 @@
         "role": "Query public gene-medicine references.",
         "tools": [
           {
-            "name": "clinpgx",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+            "name": "GENEPATH recorded ClinPGx cache reader",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -1002,7 +1079,7 @@
         "tools": [
           {
             "name": "GENEPATH case",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1037,7 +1114,7 @@
         "tools": [
           {
             "name": "GENEPATH ranking",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1072,7 +1149,7 @@
         "tools": [
           {
             "name": "GENEPATH checker",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1107,7 +1184,7 @@
         "tools": [
           {
             "name": "GENEPATH writer",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1142,7 +1219,7 @@
         "tools": [
           {
             "name": "GENEPATH sign-off",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1183,7 +1260,7 @@
         "agentId": "orchestrator",
         "event": "done",
         "offsetMs": 0.145,
-        "message": "Orchestrator \u00b7 Recorded",
+        "message": "Orchestrator · Recorded",
         "durationMs": 0.136
       },
       {
@@ -1197,7 +1274,7 @@
         "agentId": "input",
         "event": "done",
         "offsetMs": 0.252,
-        "message": "Input \u00b7 Recorded",
+        "message": "Input · Recorded",
         "durationMs": 0.103
       },
       {
@@ -1211,7 +1288,7 @@
         "agentId": "annotation",
         "event": "done",
         "offsetMs": 0.389,
-        "message": "Annotation \u00b7 Source fields parsed",
+        "message": "Annotation · Source fields parsed",
         "durationMs": 0.095
       },
       {
@@ -1225,7 +1302,7 @@
         "agentId": "classification",
         "event": "done",
         "offsetMs": 0.612,
-        "message": "Classification \u00b7 Engine executed",
+        "message": "Classification · Engine executed",
         "durationMs": 0.184
       },
       {
@@ -1239,7 +1316,7 @@
         "agentId": "medicine",
         "event": "done",
         "offsetMs": 0.887,
-        "message": "Medicine \u00b7 Recorded cache read",
+        "message": "Medicine · Recorded cache read",
         "durationMs": 0.236
       },
       {
@@ -1253,7 +1330,7 @@
         "agentId": "case",
         "event": "done",
         "offsetMs": 1.053,
-        "message": "Case \u00b7 Recorded",
+        "message": "Case · Recorded",
         "durationMs": 0.096
       },
       {
@@ -1267,7 +1344,7 @@
         "agentId": "ranking",
         "event": "done",
         "offsetMs": 1.182,
-        "message": "Ranking \u00b7 Recorded",
+        "message": "Ranking · Recorded",
         "durationMs": 0.101
       },
       {
@@ -1281,7 +1358,7 @@
         "agentId": "checker",
         "event": "done",
         "offsetMs": 1.313,
-        "message": "Checker \u00b7 Flagged",
+        "message": "Checker · Flagged",
         "durationMs": 0.094
       },
       {
@@ -1295,7 +1372,7 @@
         "agentId": "writer",
         "event": "done",
         "offsetMs": 1.441,
-        "message": "Writer \u00b7 Recorded",
+        "message": "Writer · Recorded",
         "durationMs": 0.092
       },
       {
@@ -1309,7 +1386,7 @@
         "agentId": "sign-off",
         "event": "done",
         "offsetMs": 1.597,
-        "message": "Sign-off \u00b7 Awaiting human review",
+        "message": "Sign-off · Awaiting human review",
         "durationMs": 0.119
       }
     ],

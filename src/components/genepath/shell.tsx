@@ -18,14 +18,16 @@ import { EvidenceProvider } from "./evidence-drawer";
 import { ProfileProvider, useProfile } from "./profile-context";
 
 const mainLinks = [
+  { to: "/upload" as const, label: "Start input" },
+  { to: "/story" as const, label: "Story" },
   { to: "/samples" as const, label: "Samples" },
-  { to: "/agents" as const, label: "Agents" },
   { to: "/run" as const, label: "Walkthrough" },
   { to: "/evidence" as const, label: "Evidence" },
   { to: "/clinician" as const, label: "For clinicians" },
   { to: "/family" as const, label: "Family view" },
 ];
 const moreLinks = [
+  { to: "/agents" as const, label: "Agents", icon: Workflow },
   { to: "/sources" as const, label: "Sources, Qatar first", icon: Database },
   { to: "/pitch" as const, label: "The pitch", icon: BookOpen },
   { to: "/cases" as const, label: "Public cases", icon: Network },
@@ -94,7 +96,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             )}
           </div>
         </header>
-        <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/samples">Public sample library<ArrowUpRight className="size-3" /></Link></div></div>
+        <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/upload">Start with an input<ArrowUpRight className="size-3" /></Link></div></div>
         <main>{children}</main>
         <footer className="site-footer">
           <div className="container">
@@ -104,6 +106,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 <p>Evidence before conclusions.</p>
               </div>
               <nav className="footer-links" aria-label="Footer navigation">
+                <Link to="/upload">Start input</Link>
+                <Link to="/story">Family-first story</Link>
                 <Link to="/samples">Public samples</Link>
                 <Link to="/agents">Agents</Link>
                 <Link to="/sources">Sources</Link>

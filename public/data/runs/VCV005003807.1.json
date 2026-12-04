@@ -837,6 +837,45 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
+    },
+    {
+      "id": "pubmed-42648228",
+      "name": "PubMed PMID 42648228",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42648228/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
+      "version": "2026-08-12",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for PAH: Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium. (PMID 42648228).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-42589429",
+      "name": "PubMed PMID 42589429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42589429/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
+      "version": "2026-07-29",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for PAH: Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb. (PMID 42589429).",
+      "opened": true,
+      "claimFound": true
+    },
+    {
+      "id": "pubmed-42650054",
+      "name": "PubMed PMID 42650054",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42650054/",
+      "region": "International",
+      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
+      "version": "2026-07-24",
+      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
+      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
+      "verificationClaim": "PubMed query result for PAH: Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk. (PMID 42650054).",
+      "opened": true,
+      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -923,6 +962,42 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/PAH-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "PubMed query result for PAH: Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium. (PMID 42648228).",
+      "sourceIds": [
+        "pubmed-42648228"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/PAH/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for PAH: Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb. (PMID 42589429).",
+      "sourceIds": [
+        "pubmed-42589429"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/PAH/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
+    },
+    {
+      "text": "PubMed query result for PAH: Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk. (PMID 42650054).",
+      "sourceIds": [
+        "pubmed-42650054"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
+      "kind": "bibliographic source assertion",
+      "record": "data/raw/research/PAH/result.json",
+      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
@@ -939,7 +1014,7 @@
         "tools": [
           {
             "name": "GENEPATH orchestrator",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -974,7 +1049,7 @@
         "tools": [
           {
             "name": "GENEPATH input",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1008,9 +1083,9 @@
         "role": "Read positions and alleles from the public record.",
         "tools": [
           {
-            "name": "variant-annotation",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+            "name": "GENEPATH source-field parser",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -1045,7 +1120,9 @@
           {
             "name": "clinical-variant-reporter",
             "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+            "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+            "command": "acmg",
+            "licence": "MIT"
           }
         ],
         "received": [
@@ -1078,9 +1155,9 @@
         "role": "Query public gene-medicine references.",
         "tools": [
           {
-            "name": "clinpgx",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+            "name": "GENEPATH recorded ClinPGx cache reader",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -1114,7 +1191,7 @@
         "tools": [
           {
             "name": "GENEPATH case",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1149,7 +1226,7 @@
         "tools": [
           {
             "name": "GENEPATH ranking",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1184,7 +1261,7 @@
         "tools": [
           {
             "name": "GENEPATH checker",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1219,7 +1296,7 @@
         "tools": [
           {
             "name": "GENEPATH writer",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1254,7 +1331,7 @@
         "tools": [
           {
             "name": "GENEPATH sign-off",
-            "version": "3.0",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1295,7 +1372,7 @@
         "agentId": "orchestrator",
         "event": "done",
         "offsetMs": 0.159,
-        "message": "Orchestrator \u00b7 Recorded",
+        "message": "Orchestrator · Recorded",
         "durationMs": 0.149
       },
       {
@@ -1309,7 +1386,7 @@
         "agentId": "input",
         "event": "done",
         "offsetMs": 0.274,
-        "message": "Input \u00b7 Recorded",
+        "message": "Input · Recorded",
         "durationMs": 0.111
       },
       {
@@ -1323,7 +1400,7 @@
         "agentId": "annotation",
         "event": "done",
         "offsetMs": 0.442,
-        "message": "Annotation \u00b7 Source fields parsed",
+        "message": "Annotation · Source fields parsed",
         "durationMs": 0.104
       },
       {
@@ -1337,7 +1414,7 @@
         "agentId": "classification",
         "event": "done",
         "offsetMs": 0.639,
-        "message": "Classification \u00b7 Engine executed",
+        "message": "Classification · Engine executed",
         "durationMs": 0.161
       },
       {
@@ -1351,7 +1428,7 @@
         "agentId": "medicine",
         "event": "done",
         "offsetMs": 0.958,
-        "message": "Medicine \u00b7 Recorded cache read",
+        "message": "Medicine · Recorded cache read",
         "durationMs": 0.248
       },
       {
@@ -1365,7 +1442,7 @@
         "agentId": "case",
         "event": "done",
         "offsetMs": 1.636,
-        "message": "Case \u00b7 Recorded",
+        "message": "Case · Recorded",
         "durationMs": 0.114
       },
       {
@@ -1379,7 +1456,7 @@
         "agentId": "ranking",
         "event": "done",
         "offsetMs": 1.789,
-        "message": "Ranking \u00b7 Recorded",
+        "message": "Ranking · Recorded",
         "durationMs": 0.114
       },
       {
@@ -1393,7 +1470,7 @@
         "agentId": "checker",
         "event": "done",
         "offsetMs": 1.929,
-        "message": "Checker \u00b7 Flagged",
+        "message": "Checker · Flagged",
         "durationMs": 0.104
       },
       {
@@ -1407,7 +1484,7 @@
         "agentId": "writer",
         "event": "done",
         "offsetMs": 2.064,
-        "message": "Writer \u00b7 Recorded",
+        "message": "Writer · Recorded",
         "durationMs": 0.099
       },
       {
@@ -1421,7 +1498,7 @@
         "agentId": "sign-off",
         "event": "done",
         "offsetMs": 2.195,
-        "message": "Sign-off \u00b7 Awaiting human review",
+        "message": "Sign-off · Awaiting human review",
         "durationMs": 0.095
       }
     ],

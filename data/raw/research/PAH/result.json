@@ -1,0 +1,129 @@
+{
+  "skill": "pubmed-summariser",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T20:33:27.734269+00:00",
+  "input_checksum": "",
+  "datasets": [
+    {
+      "namespace": "https://eutils.ncbi.nlm.nih.gov",
+      "name": "pubmed",
+      "version": "2026-12-04"
+    }
+  ],
+  "summary": {
+    "paper_count": 3,
+    "fallback_count": 0
+  },
+  "data": {
+    "query": "PAH[Title] AND phenylketonuria",
+    "retrieved_at": "2026-12-04T20:33:27.732639+00:00",
+    "search": {
+      "term": "PAH[Title] AND phenylketonuria AND english[la]",
+      "sort": "date",
+      "max_results": 3
+    },
+    "summary_config": {
+      "method": "first-sentence",
+      "provider": null,
+      "model": null,
+      "base_url": null,
+      "timeout": null,
+      "max_output_tokens": null,
+      "model_params": {},
+      "prompt_version": null
+    },
+    "papers": [
+      {
+        "title": "Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium.",
+        "authors": "Arnold GL, Koike S, Harding CO, et al.",
+        "journal": "Molecular genetics and metabolism",
+        "date": "2026-08-12",
+        "abstract": "Low bone mineral density (BMD) in individuals with phenylketonuria (PKU) due to phenylalanine hydroxylase (PAH) deficiency has been variably reported in the medical literature, but the clinical significance of this observation has been uncertain. We measured BMD in a cross-sectional cohort of 117 individuals with PAH deficiency between 6.2 and 56.8\u00a0years age who participate in the PHEFREE Consortium Longitudinal Natural History Study. 49% of children under age 18\u00a0years and 26% of adults were consuming a phenylalanine (Phe)-restricted diet, supplemented with low Phe or Phe-free medical foods and treated with sapropterin dihydrochloride. 22% of adults and 32% of children were not responsive to sapropterin and were treated with dietary Phe restriction and supplementary medical foods alone. 20 adults (37%) reported receiving enzyme replacement therapy with pegvaliase. Phenotype predictions from the genotypes of the participants in these three treatment groups were predominantly classical PKU. Participants with mild PKU or mild hyperphenylalaninemia (HPA) phenotypes treatable with sapropterin alone without the need for medical foods made up 9% of adults and 14% of children in the study cohort. Mean (\u00b1 SD) blood phenylalanine (Phe) concentrations over the year prior to bone densitometry studies measured 449\u00a0\u00b1\u00a0336\u00a0\u03bcM in the entire study cohort. Mean BMD z-scores for both adults and children in all body regions were negative with the difference between study participants and the comparator non-PKU population reaching statistical significance (p\u00a0<\u00a00.05). At least one z-score was <-2 in 15% of children and 10% of adults with PKU (2.3% expected). These differences were apparent in some children already at 6\u00a0years age, the earliest time point measured. Mean BMD was more negative in individuals with history of fracture than in those without, but this difference did not reach statistical significance. Multivariate analysis revealed a positive correlation between BMD and body mass index (BMI) in children, with minor contributions from age and natural protein intake. There was no correlation between BMD and blood Phe concentration measured in the year prior to BMD measurement. The pathophysiologic mechanism causing and the clinical significance of these differences remain uncertain, but concern persists that low BMD in this relatively well-treated cohort could portend frank osteopenia and increased fracture risk as these individuals reach advanced age. Whether novel therapeutics, that both correct hyperphenylalaninemia and allow increased dietary intact protein intake, will impact bone mineralization is yet unknown. Longitudinal monitoring of BMD throughout the lifespan is warranted.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Low bone mineral density (BMD) in individuals with phenylketonuria (PKU) due to phenylalanine hydroxylase (PAH) deficiency has been variably reported in the medical literature, but the clinical significance of this observation has been uncertain. We measured BMD in a cross-sectional cohort of 117 individuals with PAH deficiency between 6.2 and 56.8\u00a0years age who participate in the PHEFREE Consortium Longitudinal Natural History Study. 49% of children under age 18\u00a0years and 26% of adults were consuming a phenylalanine (Phe)-restricted diet, supplemented with low Phe or Phe-free medical foods and treated with sapropterin dihydrochloride. 22% of adults and 32% of children were not responsive to sapropterin and were treated with dietary Phe restriction and supplementary medical foods alone. 20 adults (37%) reported receiving enzyme replacement therapy with pegvaliase. Phenotype predictions from the genotypes of the participants in these three treatment groups were predominantly classical PKU. Participants with mild PKU or mild hyperphenylalaninemia (HPA) phenotypes treatable with sapropterin alone without the need for medical foods made up 9% of adults and 14% of children in the study cohort. Mean (\u00b1 SD) blood phenylalanine (Phe) concentrations over the year prior to bone densitometry studies measured 449\u00a0\u00b1\u00a0336\u00a0\u03bcM in the entire study cohort. Mean BMD z-scores for both adults and children in all body regions were negative with the difference between study participants and the comparator non-PKU population reaching statistical significance (p\u00a0<\u00a00.05). At least one z-score was <-2 in 15% of children and 10% of adults with PKU (2.3% expected). These differences were apparent in some children already at 6\u00a0years age, the earliest time point measured. Mean BMD was more negative in individuals with history of fracture than in those without, but this difference did not reach statistical significance. Multivariate analysis revealed a positive correlation between BMD and body mass index (BMI) in children, with minor contributions from age and natural protein intake. There was no correlation between BMD and blood Phe concentration measured in the year prior to BMD measurement. The pathophysiologic mechanism causing and the clinical significance of these differences remain uncertain, but concern persists that low BMD in this relatively well-treated cohort could portend frank osteopenia and increased fracture risk as these individuals reach advanced age. Whether novel therapeutics, that both correct hyperphenylalaninemia and allow increased dietary intact protein intake, will impact bone mineralization is yet unknown. Longitudinal monitoring of BMD throughout the lifespan is warranted."
+          }
+        ],
+        "pmid": "42648228",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42648228/",
+        "summary": {
+          "text": "Low bone mineral density (BMD) in individuals with phenylketonuria (PKU) due to phenylalanine hydroxylase (PAH) deficiency has been variably reported in the medical literature, but the clinical significance of this observation has been uncertain.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb.",
+        "authors": "Amirgazin A, Mambetpayeva B, Akhmetova A, et al.",
+        "journal": "International journal of molecular sciences",
+        "date": "2026-07-29",
+        "abstract": "The Phenylalanine Hydroxylase Gene Locus-Specific Database and BIOPKU are public databases used to track genotypes in hyperphenylalaninemia. However, the rapidly expanding databases and evolving nomenclature standards require a comprehensive characterization of the current variant landscape. We performed a descriptive statistical analysis of PAH variant allocations, allele frequencies (AF%), and phenotypic annotations using PAHvdb database. Over the period 2022-2026, the PAHvdb expanded by 169.26%. Of the 3409 variants studied, 75.68% of the phenotypes were not assigned. Splicing-related mutations comprised approximately 4.37% of the database, with classic phenylketonuria phenotypes represented in both donor-acceptor and splice-region categories. Only 3.84% of the variants had enzymatic activity (EA%) data, which offer the most direct biochemical evidence for genotype-phenotype inference. The strong Spearman's rank correlation coefficient (\u03c1) between EA% and APV (\u03c1 = 0.745, p < 0.001) was consistent with the established relationship between residual PAH EA% and the severity of metabolic phenotype. The AF% distribution was markedly asymmetric and dominated by a small number of alleles that were most frequently reported in the database. These findings highlight the increasing clinical reliance on these databases. Our analysis highlights a heterogeneity of rare, uncharacterized variants of uncertain significance and underscores the need for unified, systematic reviews to standardize nomenclature and resolve phenotype-genotype discrepancies.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "The Phenylalanine Hydroxylase Gene Locus-Specific Database and BIOPKU are public databases used to track genotypes in hyperphenylalaninemia. However, the rapidly expanding databases and evolving nomenclature standards require a comprehensive characterization of the current variant landscape. We performed a descriptive statistical analysis of PAH variant allocations, allele frequencies (AF%), and phenotypic annotations using PAHvdb database. Over the period 2022-2026, the PAHvdb expanded by 169.26%. Of the 3409 variants studied, 75.68% of the phenotypes were not assigned. Splicing-related mutations comprised approximately 4.37% of the database, with classic phenylketonuria phenotypes represented in both donor-acceptor and splice-region categories. Only 3.84% of the variants had enzymatic activity (EA%) data, which offer the most direct biochemical evidence for genotype-phenotype inference. The strong Spearman's rank correlation coefficient (\u03c1) between EA% and APV (\u03c1 = 0.745, p < 0.001) was consistent with the established relationship between residual PAH EA% and the severity of metabolic phenotype. The AF% distribution was markedly asymmetric and dominated by a small number of alleles that were most frequently reported in the database. These findings highlight the increasing clinical reliance on these databases. Our analysis highlights a heterogeneity of rare, uncharacterized variants of uncertain significance and underscores the need for unified, systematic reviews to standardize nomenclature and resolve phenotype-genotype discrepancies."
+          }
+        ],
+        "pmid": "42589429",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42589429/",
+        "summary": {
+          "text": "The Phenylalanine Hydroxylase Gene Locus-Specific Database and BIOPKU are public databases used to track genotypes in hyperphenylalaninemia.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk.",
+        "authors": "Tummolo A, Tabaku O, Meneleo E, et al.",
+        "journal": "Genes",
+        "date": "2026-07-24",
+        "abstract": "Apulia and neighbouring Southern Italian regions present a complex genetic stratification shaped by historical migrations. Phenylketonuria (PKU), caused by PAH mutations, serves as an excellent model for molecular epidemiology. This study maps the geographical distribution of PAH variants in a large Southern Italian cohort, evaluating their correlation with clinical phenotypes and long-term Body Mass Index (BMI).\n\nA retrospective cohort study was conducted on 344 patients followed for at least 10 years. Genetic characterization evolved from Sanger to Next-Generation Sequencing, and patients were stratified into micro-geographic clusters.\n\nThe genetic landscape was dominated by three ancestral variants (c.1208C>T, c.1066-11G>A, c.898G>T), accounting for 58% of the allelic pool. Significant micro-geographic polarization was observed: c.1222C>T clustered in Central-Northern Apulia, mirroring historical Norman-Swabian migration, whereas c.441+5G>T enriched in Southern Apulia. At final follow-up, classic PKU adult patients exhibited a four-fold increased risk of obesity (p < 0.05), driven by severe null alleles that necessitate a lifelong dependency on engineered low-protein foods.\n\nPAH mutational stratification serves as a contemporary reflection of historical migratory maps. Incorporating regional and genotypic mapping provides a precision medicine framework to anticipate phenotype severity, optimize therapeutic management, and tailor long-term obesity risk monitoring.",
+        "abstract_sections": [
+          {
+            "label": "BACKGROUND",
+            "category": null,
+            "text": "Apulia and neighbouring Southern Italian regions present a complex genetic stratification shaped by historical migrations. Phenylketonuria (PKU), caused by PAH mutations, serves as an excellent model for molecular epidemiology. This study maps the geographical distribution of PAH variants in a large Southern Italian cohort, evaluating their correlation with clinical phenotypes and long-term Body Mass Index (BMI)."
+          },
+          {
+            "label": "METHODS",
+            "category": null,
+            "text": "A retrospective cohort study was conducted on 344 patients followed for at least 10 years. Genetic characterization evolved from Sanger to Next-Generation Sequencing, and patients were stratified into micro-geographic clusters."
+          },
+          {
+            "label": "RESULTS",
+            "category": null,
+            "text": "The genetic landscape was dominated by three ancestral variants (c.1208C>T, c.1066-11G>A, c.898G>T), accounting for 58% of the allelic pool. Significant micro-geographic polarization was observed: c.1222C>T clustered in Central-Northern Apulia, mirroring historical Norman-Swabian migration, whereas c.441+5G>T enriched in Southern Apulia. At final follow-up, classic PKU adult patients exhibited a four-fold increased risk of obesity (p < 0.05), driven by severe null alleles that necessitate a lifelong dependency on engineered low-protein foods."
+          },
+          {
+            "label": "CONCLUSIONS",
+            "category": null,
+            "text": "PAH mutational stratification serves as a contemporary reflection of historical migratory maps. Incorporating regional and genotypic mapping provides a precision medicine framework to anticipate phenotype severity, optimize therapeutic management, and tailor long-term obesity risk monitoring."
+          }
+        ],
+        "pmid": "42650054",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42650054/",
+        "summary": {
+          "text": "Apulia and neighbouring Southern Italian regions present a complex genetic stratification shaped by historical migrations.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      }
+    ],
+    "warnings": []
+  }
+}

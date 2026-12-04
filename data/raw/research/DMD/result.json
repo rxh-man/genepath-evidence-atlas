@@ -1,0 +1,114 @@
+{
+  "skill": "pubmed-summariser",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T20:33:29.543044+00:00",
+  "input_checksum": "",
+  "datasets": [
+    {
+      "namespace": "https://eutils.ncbi.nlm.nih.gov",
+      "name": "pubmed",
+      "version": "2026-12-04"
+    }
+  ],
+  "summary": {
+    "paper_count": 3,
+    "fallback_count": 0
+  },
+  "data": {
+    "query": "DMD[Title] OR Duchenne[Title]",
+    "retrieved_at": "2026-12-04T20:33:29.542035+00:00",
+    "search": {
+      "term": "DMD[Title] OR Duchenne[Title] AND english[la]",
+      "sort": "date",
+      "max_results": 3
+    },
+    "summary_config": {
+      "method": "first-sentence",
+      "provider": null,
+      "model": null,
+      "base_url": null,
+      "timeout": null,
+      "max_output_tokens": null,
+      "model_params": {},
+      "prompt_version": null
+    },
+    "papers": [
+      {
+        "title": "The mineralocorticoid receptor antagonism of vamorolone: A case report highlighting the clinical implications of adrenal insufficiency management in individuals with Duchenne muscular dystrophy.",
+        "authors": "Halloun R, Montero-Lopez R, McMillan HJ, et al.",
+        "journal": "Journal of neuromuscular diseases",
+        "date": "2026-12-02",
+        "abstract": "Glucocorticoids (GC) are standard of care for Duchenne muscular dystrophy (DMD); all GC (prednisone, deflazacort, and vamorolone) have the potential to cause adrenal suppression resulting in cortisol insufficiency. Prednisone exhibits both GC and mineralocorticoid (MC) agonism, deflazacort has little affinity for the mineralocorticoid receptor (MCR), whereas vamorolone is an MCR antagonist with a preferential effect on sodium excretion. The MCR antagonism of vamorolone raises concerns about the risk, prevention, and treatment of adrenal crises. A 12-year-old ambulatory male with vamorolone-treated DMD and dilated cardiomyopathy, on lisinopril and spironolactone, presented with viral symptoms and hemodynamic instability requiring intensive care. He experienced three prior episodes clinically suggestive of adrenal crisis while on vamorolone, two of which occurred while receiving cardioprotective therapy (lisinopril, with or without spironolactone). All three responded to hydrocortisone stress dosing. The fourth episode also occurred on lisinopril and spironolactone but was unresponsive to repeated intravenous fluid boluses and hydrocortisone, requiring inotropic support. Investigations revealed hyponatremia with normal potassium. Following discharge, hyponatremia recurred with marked hyper-reninemia, consistent with MCR antagonism and prompting discontinuation of spironolactone. Sodium levels subsequently normalized, while renin remained elevated with increased urinary sodium excretion. Vamorolone may result in combined GC insufficiency and functional MC insufficiency due to MCR antagonism, demonstrated in this case when prescribed with other therapies targeting the renin-angiotensin-aldosterone pathway. Notably, MC insufficiency may present with normal potassium due to vamorolone's preferential effect on sodium excretion. Clinicians should recognize the unique manifestations and clinical implications of adrenal crisis in individuals with DMD on vamorolone.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Glucocorticoids (GC) are standard of care for Duchenne muscular dystrophy (DMD); all GC (prednisone, deflazacort, and vamorolone) have the potential to cause adrenal suppression resulting in cortisol insufficiency. Prednisone exhibits both GC and mineralocorticoid (MC) agonism, deflazacort has little affinity for the mineralocorticoid receptor (MCR), whereas vamorolone is an MCR antagonist with a preferential effect on sodium excretion. The MCR antagonism of vamorolone raises concerns about the risk, prevention, and treatment of adrenal crises. A 12-year-old ambulatory male with vamorolone-treated DMD and dilated cardiomyopathy, on lisinopril and spironolactone, presented with viral symptoms and hemodynamic instability requiring intensive care. He experienced three prior episodes clinically suggestive of adrenal crisis while on vamorolone, two of which occurred while receiving cardioprotective therapy (lisinopril, with or without spironolactone). All three responded to hydrocortisone stress dosing. The fourth episode also occurred on lisinopril and spironolactone but was unresponsive to repeated intravenous fluid boluses and hydrocortisone, requiring inotropic support. Investigations revealed hyponatremia with normal potassium. Following discharge, hyponatremia recurred with marked hyper-reninemia, consistent with MCR antagonism and prompting discontinuation of spironolactone. Sodium levels subsequently normalized, while renin remained elevated with increased urinary sodium excretion. Vamorolone may result in combined GC insufficiency and functional MC insufficiency due to MCR antagonism, demonstrated in this case when prescribed with other therapies targeting the renin-angiotensin-aldosterone pathway. Notably, MC insufficiency may present with normal potassium due to vamorolone's preferential effect on sodium excretion. Clinicians should recognize the unique manifestations and clinical implications of adrenal crisis in individuals with DMD on vamorolone."
+          }
+        ],
+        "pmid": "43127902",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127902/",
+        "summary": {
+          "text": "Glucocorticoids (GC) are standard of care for Duchenne muscular dystrophy (DMD); all GC (prednisone, deflazacort, and vamorolone) have the potential to cause adrenal suppression resulting in cortisol insufficiency.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Immunotherapy flexes its muscles against Duchenne muscular dystrophy.",
+        "authors": "Topley M, Taleb MAB, Singh SK",
+        "journal": "Cell stem cell",
+        "date": "2026-Dec",
+        "abstract": "Afzal and colleagues identified urokinase plasminogen activator receptor to be upregulated in pro-inflammatory macrophages and fibro-adipogenic progenitors in Duchenne muscular dystrophy. Utilizing CAR T cells against this receptor reduced inflammatory and fibrogenic programs while sparing the pro-regenerative niche, resulting in the enrichment of self-renewal programs, increased muscle regeneration, and force production.1.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Afzal and colleagues identified urokinase plasminogen activator receptor to be upregulated in pro-inflammatory macrophages and fibro-adipogenic progenitors in Duchenne muscular dystrophy. Utilizing CAR T cells against this receptor reduced inflammatory and fibrogenic programs while sparing the pro-regenerative niche, resulting in the enrichment of self-renewal programs, increased muscle regeneration, and force production.1."
+          }
+        ],
+        "pmid": "43132021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132021/",
+        "summary": {
+          "text": "Afzal and colleagues identified urokinase plasminogen activator receptor to be upregulated in pro-inflammatory macrophages and fibro-adipogenic progenitors in Duchenne muscular dystrophy.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Transient telomerase mRNA delivery extends the proliferative capacity of patient-derived Duchenne muscular dystrophy myogenic progenitors.",
+        "authors": "Barone L, Mourkioti F, Cossu G",
+        "journal": "bioRxiv : the preprint server for biology",
+        "date": "2026-11-27",
+        "abstract": "Duchenne muscular dystrophy (DMD) is an X-linked disease, characterised by progressive skeletal and cardiac muscle degeneration and impaired regeneration. Repeated regenerative cycles contribute to muscle stem cell exhaustion, potentially driven by telomere shortening under chronic proliferative demand. Here, we tested whether transient delivery of hTERT mRNA can increase the relative telomere signal (Q-FISH) in patient-derived DMD myogenic progenitors (CD56+) and interstitial (CD56-) cells from two DMD donors, compared with one control donor. hTERT mRNA treatment increased the relative telomere signal and added 2 to 6 population doublings in DMD myogenic progenitors, whereas healthy donor cells showed no comparable benefit in proliferation. Exploratory transcriptomic analysis indicated genotype-associated differences in translation- and cell-cycle-related gene sets following hTERT treatment. Telomere elongation and improved proliferation were not accompanied by recovery of myogenic differentiation; no karyotypic abnormalities were detected under the conditions tested. By transiently increasing the proliferative output of dystrophic cells without genomic integration, this proof of concept provides a basis for further investigation of telomere-associated proliferative limits in DMD and a starting point for future regenerative approaches.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Duchenne muscular dystrophy (DMD) is an X-linked disease, characterised by progressive skeletal and cardiac muscle degeneration and impaired regeneration. Repeated regenerative cycles contribute to muscle stem cell exhaustion, potentially driven by telomere shortening under chronic proliferative demand. Here, we tested whether transient delivery of hTERT mRNA can increase the relative telomere signal (Q-FISH) in patient-derived DMD myogenic progenitors (CD56+) and interstitial (CD56-) cells from two DMD donors, compared with one control donor. hTERT mRNA treatment increased the relative telomere signal and added 2 to 6 population doublings in DMD myogenic progenitors, whereas healthy donor cells showed no comparable benefit in proliferation. Exploratory transcriptomic analysis indicated genotype-associated differences in translation- and cell-cycle-related gene sets following hTERT treatment. Telomere elongation and improved proliferation were not accompanied by recovery of myogenic differentiation; no karyotypic abnormalities were detected under the conditions tested. By transiently increasing the proliferative output of dystrophic cells without genomic integration, this proof of concept provides a basis for further investigation of telomere-associated proliferative limits in DMD and a starting point for future regenerative approaches."
+          }
+        ],
+        "pmid": "43134323",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134323/",
+        "summary": {
+          "text": "Duchenne muscular dystrophy (DMD) is an X-linked disease, characterised by progressive skeletal and cardiac muscle degeneration and impaired regeneration.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      }
+    ],
+    "warnings": []
+  }
+}

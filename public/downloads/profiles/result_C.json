@@ -709,8 +709,8 @@
         "role": "Dispatch one selected public-record profile.",
         "tools": [
           {
-            "name": "Declared ClinVar selection rule",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH orchestrator",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -744,8 +744,8 @@
         "role": "Read source metadata, no patient file.",
         "tools": [
           {
-            "name": "ClinVar JSON parser",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH input",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -779,14 +779,9 @@
         "role": "Read positions and alleles from the public record.",
         "tools": [
           {
-            "name": "ClinVar SPDI and GRCh38 parser",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH source-field parser",
+            "version": "4.0",
             "url": null
-          },
-          {
-            "name": "variant-annotation",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
           }
         ],
         "received": [
@@ -821,7 +816,9 @@
           {
             "name": "clinical-variant-reporter",
             "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+            "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+            "command": "acmg",
+            "licence": "MIT"
           }
         ],
         "received": [
@@ -854,9 +851,9 @@
         "role": "Query public gene-medicine references.",
         "tools": [
           {
-            "name": "clinpgx",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+            "name": "GENEPATH recorded ClinPGx cache reader",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -889,8 +886,8 @@
         "role": "Construct a profile from a public variant, not a patient.",
         "tools": [
           {
-            "name": "Public profile builder",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH case",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -924,8 +921,8 @@
         "role": "Order only the actual source entries and gaps.",
         "tools": [
           {
-            "name": "Gap-first record ordering",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH ranking",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -960,8 +957,8 @@
         "role": "Check the source linkage and profile boundaries.",
         "tools": [
           {
-            "name": "Independent source invariant checker",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH checker",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -995,8 +992,8 @@
         "role": "Build one case-specific explanation from public records.",
         "tools": [
           {
-            "name": "Fixed plain-language templates",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH writer",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1031,8 +1028,8 @@
         "role": "A human clinician reviews before family release.",
         "tools": [
           {
-            "name": "Case-bound session review gate",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH sign-off",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -1073,14 +1070,14 @@
         "agentId": "orchestrator",
         "event": "tool",
         "offsetMs": 0.119,
-        "message": "Loading Declared ClinVar selection rule \u00b7 GENEPATH 2.0",
+        "message": "Loading Declared ClinVar selection rule · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "orchestrator",
         "event": "done",
         "offsetMs": 0.127,
-        "message": "Orchestrator \u00b7 Recorded",
+        "message": "Orchestrator · Recorded",
         "durationMs": 0.014
       },
       {
@@ -1094,14 +1091,14 @@
         "agentId": "input",
         "event": "tool",
         "offsetMs": 0.409,
-        "message": "Loading ClinVar JSON parser \u00b7 GENEPATH 2.0",
+        "message": "Loading ClinVar JSON parser · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "input",
         "event": "done",
         "offsetMs": 0.415,
-        "message": "Input \u00b7 Parsed",
+        "message": "Input · Parsed",
         "durationMs": 0.009
       },
       {
@@ -1115,21 +1112,21 @@
         "agentId": "annotation",
         "event": "tool",
         "offsetMs": 0.685,
-        "message": "Loading ClinVar SPDI and GRCh38 parser \u00b7 GENEPATH 2.0",
+        "message": "Loading ClinVar SPDI and GRCh38 parser · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "annotation",
         "event": "tool",
         "offsetMs": 0.687,
-        "message": "Loading variant-annotation \u00b7 0.1.0, pinned bc233d4",
+        "message": "Loading variant-annotation · 0.1.0, pinned bc233d4",
         "durationMs": null
       },
       {
         "agentId": "annotation",
         "event": "done",
         "offsetMs": 0.693,
-        "message": "Annotation \u00b7 Parsed",
+        "message": "Annotation · Parsed",
         "durationMs": 0.01
       },
       {
@@ -1143,14 +1140,14 @@
         "agentId": "classification",
         "event": "tool",
         "offsetMs": 0.849,
-        "message": "Loading clinical-variant-reporter \u00b7 0.1.0, pinned bc233d4",
+        "message": "Loading clinical-variant-reporter · 0.1.0, pinned bc233d4",
         "durationMs": null
       },
       {
         "agentId": "classification",
         "event": "done",
         "offsetMs": 0.973,
-        "message": "Classification \u00b7 Engine executed",
+        "message": "Classification · Engine executed",
         "durationMs": 0.124
       },
       {
@@ -1164,14 +1161,14 @@
         "agentId": "medicine",
         "event": "tool",
         "offsetMs": 1.126,
-        "message": "Loading clinpgx \u00b7 0.1.0, pinned bc233d4",
+        "message": "Loading clinpgx · 0.1.0, pinned bc233d4",
         "durationMs": null
       },
       {
         "agentId": "medicine",
         "event": "done",
         "offsetMs": 380.213,
-        "message": "Medicine \u00b7 Queried",
+        "message": "Medicine · Queried",
         "durationMs": 379.074
       },
       {
@@ -1185,14 +1182,14 @@
         "agentId": "case",
         "event": "tool",
         "offsetMs": 380.415,
-        "message": "Loading Public profile builder \u00b7 GENEPATH 2.0",
+        "message": "Loading Public profile builder · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "case",
         "event": "done",
         "offsetMs": 380.422,
-        "message": "Case \u00b7 Constructed",
+        "message": "Case · Constructed",
         "durationMs": 0.009
       },
       {
@@ -1206,14 +1203,14 @@
         "agentId": "ranking",
         "event": "tool",
         "offsetMs": 380.538,
-        "message": "Loading Gap-first record ordering \u00b7 GENEPATH 2.0",
+        "message": "Loading Gap-first record ordering · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "ranking",
         "event": "done",
         "offsetMs": 380.544,
-        "message": "Ranking \u00b7 Recorded",
+        "message": "Ranking · Recorded",
         "durationMs": 0.007
       },
       {
@@ -1227,14 +1224,14 @@
         "agentId": "checker",
         "event": "tool",
         "offsetMs": 380.707,
-        "message": "Loading Independent source invariant checker \u00b7 GENEPATH 2.0",
+        "message": "Loading Independent source invariant checker · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "checker",
         "event": "done",
         "offsetMs": 407.617,
-        "message": "Checker \u00b7 Checked",
+        "message": "Checker · Checked",
         "durationMs": 26.906
       },
       {
@@ -1248,14 +1245,14 @@
         "agentId": "writer",
         "event": "tool",
         "offsetMs": 407.905,
-        "message": "Loading Fixed plain-language templates \u00b7 GENEPATH 2.0",
+        "message": "Loading Fixed plain-language templates · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "writer",
         "event": "done",
         "offsetMs": 407.911,
-        "message": "Writer \u00b7 Produced",
+        "message": "Writer · Produced",
         "durationMs": 0.008
       },
       {
@@ -1269,14 +1266,14 @@
         "agentId": "sign-off",
         "event": "tool",
         "offsetMs": 408.035,
-        "message": "Loading Case-bound session review gate \u00b7 GENEPATH 2.0",
+        "message": "Loading Case-bound session review gate · GENEPATH 2.0",
         "durationMs": null
       },
       {
         "agentId": "sign-off",
         "event": "done",
         "offsetMs": 408.042,
-        "message": "Sign-off \u00b7 Awaiting human review",
+        "message": "Sign-off · Awaiting human review",
         "durationMs": 0.007
       }
     ],

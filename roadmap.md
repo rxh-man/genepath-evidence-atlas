@@ -36,3 +36,13 @@ All four records were selected and their API fields verified on 2026-12-04. Clin
 - [x] Display the confirmed Track 1: rare and paediatric disease prominently.
 
 100 actual records (25 per gene) are selected from saved API order. Each has its own measured run; medicine uses explicitly labelled recorded query-cache reads. Source-verified care guidance, variant-specific PubMed papers, HPO terms, neighbouring sequence and affected protein regions remain unavailable. The story and downloadable sample-story report enumerate these gaps without invented biomedical conclusions. Desktop and phone checks confirm gene motion, lens, review release, selection reset and reduced-motion stills. Real-device frame rate and touch feel are not verified. Updates remain in preview until publishing is approved.
+
+## Input and family-story addendum
+- [x] Add family-help sections to the home page and /story, with a glossary in the released family view.
+- [x] Add /upload with transient local VCF validation and random public-record simulated inputs; failed checks stop processing.
+- [x] Compare inputs on four declared features, animate the library lens and show sourced match formulas and limitations.
+- [x] Start the family explanation first after processing, then connect the ordered story, evidence and clinical review.
+- [x] Scrape the ClawBio catalogue, execute a fitting research-source skill and correct every station label to actual execution.
+- [x] Add rule tests, verify both input paths and desktop/phone layouts, and report unavailable steps and page URLs.
+
+/upload accepts transient local VCF files and 91 simulated inputs built only from complete public fields. Nine incomplete records are excluded without invented values. Four-feature scores show the formula and similarity boundary. The family explanation is first, followed by checks, lens, matches and the five-part sourced story. pubmed-summariser 0.2.0 ran four measured gene-level searches with no AI model; clinical-variant-reporter remains the only per-sample ClawBio engine run. Annotation and medicine cache reads no longer carry false execution labels. All 33 Vitest tests and eight relevant Python pipeline tests pass. Desktop and phone browser checks cover valid and failed uploads, random inputs, drawers, sign-off, glossary and downloads with no runtime errors or horizontal overflow. Three older test_check_results cases still expect the previously removed public/downloads/result.json. Updates remain in preview until publishing is approved.

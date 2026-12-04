@@ -20,21 +20,22 @@
     },
     {
       "station": "Annotation",
-      "skill": "variant-annotation",
-      "version": "0.1.0, pinned bc233d4",
-      "licence": "MIT"
+      "skill": "No ClawBio skill: GENEPATH annotation",
+      "version": "GENEPATH 4.0",
+      "licence": "No ClawBio skill"
     },
     {
       "station": "Classification",
       "skill": "clinical-variant-reporter (command acmg)",
       "version": "0.1.0, pinned bc233d4",
-      "licence": "MIT"
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#clinical-variant-reporter"
     },
     {
       "station": "Medicine",
-      "skill": "clinpgx",
-      "version": "0.1.0, pinned bc233d4",
-      "licence": "MIT"
+      "skill": "No ClawBio skill: GENEPATH medicine",
+      "version": "GENEPATH 4.0",
+      "licence": "No ClawBio skill"
     },
     {
       "station": "Case",
@@ -1468,5 +1469,12 @@
         "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
       ]
     }
-  ]
+  ],
+  "researchSkill": {
+    "name": "pubmed-summariser",
+    "version": "0.2.0",
+    "licence": "MIT",
+    "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+    "scope": "Four recorded gene-level searches. Variant matching is not established."
+  }
 }

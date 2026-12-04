@@ -31,6 +31,7 @@ import { FactButton } from "./evidence-drawer";
 import { Helix, Owl } from "./visuals";
 import { AgentFlow } from "./agent-flow";
 import { JourneyNav, CareSection, Claim, ReviewNext } from "./story-shared";
+import { FamilyHelpSection, Glossary } from "./family-help";
 import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
@@ -176,8 +177,8 @@ export function HomePage() {
           </p>
           <div className="hero-buttons">
             <Button className="hero-button" asChild>
-              <Link to="/run">
-                Explore the public records
+              <Link to="/upload">
+                Start with a variant input
                 <ArrowRight />
               </Link>
             </Button>
@@ -208,6 +209,7 @@ export function HomePage() {
           </div>
         </div>
       </section>
+      <FamilyHelpSection />
       <section className="trust-strip">
         <div className="container trust-inner">
           <p className="trust-label">
@@ -511,16 +513,18 @@ export function ClinicianPage() {
 }
 export function FamilyPage() {
   const { profile: p, unlocked } = useProfile();
+  const sourceIds = p ? ["clinvar-" + p.caseId] : [];
   return <>
-    <Heading title="A story to discuss together." description="A plain-language explanation of this public genetic record, with clear limits and questions for the clinical team." />
+    <Heading title="A story to discuss together." description="A plain-language view of the selected public record, with clear limits and questions." />
     <div className="container page-content">
       {p && <JourneyNav />}
       <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
-      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits review.</h2><p>{p.gene} · {p.accession} is not a real patient's result. A constructed clinician review must be recorded for this sample before its family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits review.</h2><p>{p.gene} · {p.accession} is not a real <Glossary term="patient" definition="A person receiving care. The records on this site are public and do not describe a patient.">patient</Glossary>'s result. A constructed <Glossary term="clinician review" definition="A human review recorded for this constructed public-record profile, not a real clinical approval.">clinician review</Glossary> must be recorded before this family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
         <div className="notice"><LockKeyholeOpen className="size-4" />Review recorded for {p.gene} · {p.accession}. No real patient data.</div>
-        <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>{p.family.looked}</p></div></section>
-        <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={["clinvar-" + p.caseId]} /><p>This wording comes from the public record. It does not say what the change means for a particular person.</p></div></section>
-        <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>{p.family.unknown}</p><p>The agents' outcome is {p.outcome}. That does not change the source's classification; it means this separate check is incomplete.</p></div></section>
+        <p className="family-plain-intro">Here is what your result says, in plain words.</p>
+        <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>This story follows public <Glossary term="ClinVar" definition="A public archive of reports about genetic variants and their reported relationships to conditions.">ClinVar</Glossary> record {p.accession} for a <Glossary term="variant" definition="A difference in a genetic sequence.">variant</Glossary> in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{p.gene}</Glossary> gene. It is not a test result for a person.</p></div></section>
+        <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={sourceIds}>ClinVar reports <Glossary term="source classification" definition="The wording submitted to the public record, kept separate from GENEPATH's independent check.">{p.sourceClassification}</Glossary> for {p.accession}.</Claim><p>The <Glossary term="condition" definition="A health-related name supplied in the public record, not a finding about a person.">condition</Glossary> field is <Glossary term={p.condition} definition="The condition wording exactly as supplied in this ClinVar record.">{p.condition}</Glossary>. This wording does not say what the change means for a particular person.</p></div></section>
+        <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
         <CareSection family />
         <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>
       </div>}
@@ -643,12 +647,12 @@ export function AgentsPage() {
                         <a key={t.name} href={t.url} target="_blank" rel="noreferrer">
                           {t.name}
                           <ArrowUpRight className="size-3" />
-                          <span>{t.version}</span>
+                          <span>{t.version}{t.url ? " · MIT" : ""}</span>
                         </a>
                       ) : (
                         <p key={t.name}>
                           {t.name}
-                          <span>{t.version}</span>
+                          <span>{t.version}{t.url ? " · MIT" : ""}</span>
                         </p>
                       ),
                     )}
@@ -960,9 +964,9 @@ export function AboutPage() {
         <section className="pitch-section">
           <h2>No personal data collected</h2>
           <p>
-            No login, upload, chat or form. Selected profiles use public variant records.
-            Constructed review state lives only in this viewing session and is cleared when changing
-            cases.
+            No login, chat, account or persistent form. Variant files are checked only in browser
+            memory and are not sent to a server or retained. Constructed review state lives only
+            in this viewing session and is cleared when changing cases.
           </p>
         </section>
       </div>
@@ -979,9 +983,13 @@ export function SkillsPage() {
       />
       <div className="container page-content">
         <CaseSelector />
+        <section className="actual-skill-runs" aria-labelledby="actual-skills-title"><div className="eyebrow">Execution evidence</div><h2 id="actual-skills-title">Skills that actually ran</h2><div className="actual-skill-grid">
+          <a href="https://clawbio.ai/skills.html#clinical-variant-reporter" target="_blank" rel="noreferrer"><strong>clinical-variant-reporter</strong><span>Version 0.1.0 · command acmg · MIT</span><p>The pinned classification engine ran for saved public records with explicit positions and bases. Incomplete independent evidence remains withheld.</p></a>
+          <a href="https://clawbio.ai/skills.html#pubmed-summariser" target="_blank" rel="noreferrer"><strong>pubmed-summariser</strong><span>Version 0.2.0 · MIT</span><p>Four measured gene-level PubMed searches ran with abstract-opening summaries and no AI model. The results are not variant-matched evidence.</p></a>
+        </div><div className="unavailable-steps"><h3>Steps not shown as skill executions</h3><ul><li>variant-annotation: does not run on Windows yet. Its CLI was not executed; GENEPATH parsed saved source fields.</li><li>Medicine steps in the 100 sample runs are recorded ClinPGx cache reads, not new skill executions.</li><li>Pathway relationships, HPO symptom terms and source-linked care guidance remain unavailable without verified records.</li></ul></div></section>
         <p className="data-note mb-5">
-          MIT-licensed catalogue, fetched 2026-12-04. Full variant-annotation CLI not executed.
-          Catalogue entries alone do not establish tool performance.
+          MIT-licensed catalogue, fetched 2026-12-04. variant-annotation: does not run on Windows yet.
+          Its CLI was not executed. Catalogue entries alone do not establish tool performance.
         </p>
         <div className="toolbar">
           <h2 className="text-xl">Accessible catalogue</h2>
@@ -1081,6 +1089,7 @@ export function DownloadsPage() {
           </div>
         ))}
         <div className="download-row"><div><h2>Sample story report</h2><p className="data-note">100 records, station skills and unavailable chapters by accession.</p></div><Button asChild variant="outline"><a href="/downloads/sample-story-report.json" download><Download />Story report</a></Button></div>
+        <div className="download-row"><div><h2>Input and skill execution report</h2><p className="data-note">Updated page paths, skills that ran and every unavailable input or evidence step.</p></div><Button asChild variant="outline"><a href="/downloads/input-addendum-report.json" download><Download />Input report</a></Button></div>
         <div className="download-row">
           <div>
             <h2>Challenge report</h2>

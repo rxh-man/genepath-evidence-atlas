@@ -34,7 +34,7 @@ export function AgentFlow() {
       <div className="station-rail">
         {stationIds.map((id, i) => {
           const logged = p.runLog.agents.find((item) => item.id === id);
-          const skill = logged?.tools.find((item) => ["variant-annotation", "clinical-variant-reporter", "clinpgx"].includes(item.name));
+          const skill = logged?.tools.find((item) => item.url?.includes("clawbio.ai"));
           return <Button variant="ghost" className={`station ${i === step ? "active-station" : ""}`} data-station={i} key={id} onClick={() => change(i)} aria-pressed={i === step} aria-label={`Station ${i + 1}: ${logged?.name ?? id}`}>
             <span className="station-number">{String(i + 1).padStart(2, "0")}</span>
             <strong>{logged?.name ?? id}</strong>
@@ -49,6 +49,7 @@ export function AgentFlow() {
     <div className="flow-scrubber"><ArrowLeft className="size-3" /><input type="range" min="0" max="9" value={step} onChange={(event) => change(Number(event.target.value))} aria-label="Scrub recorded agent stations" /><ArrowRight className="size-3" /></div>
     {agent && <div className="station-detail">
       <div className="station-detail-head"><h3>{agent.name}</h3><span className="pill">{agent.human && unlocked ? "Constructed review recorded" : agent.status}</span><span className="data-note">{agent.durationMs} ms · measured {agent.human ? "gate preparation" : "execution"}</span></div>
+      <div className="station-skill-list">{agent.tools.map((tool) => tool.url ? <a key={tool.name} href={tool.url} target="_blank" rel="noreferrer"><strong>{tool.name}</strong><span>{tool.version} · MIT · Open ClawBio skill page</span></a> : <p key={tool.name}><strong>{tool.name}</strong><span>{tool.version} · No ClawBio skill</span></p>)}{agent.id === "annotation" && <p className="annotation-status">variant-annotation: does not run on Windows yet.</p>}</div>
       <div className="handoff-fields"><div><h4>Received</h4>{agent.received.map((file) => <span key={file}>{file}</span>)}</div><ArrowRight className="size-4" /><div><h4>Produced</h4>{agent.produced.map((file) => <span key={file}>{file}</span>)}</div></div>
       {agent.why.map((why, i) => <div key={i}><Claim text={why.decision} record={`data/runs/${p.accession}.json#runLog`} /><p className="station-reason">{why.reason}</p></div>)}
     </div>}

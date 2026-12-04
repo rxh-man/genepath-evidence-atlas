@@ -14,6 +14,9 @@ The current website dynamically loads only the selected accession's run file. Sa
 
 Each sample executes the pinned classification engine where explicit source bases permit it. Medicine timings represent reads of the previously executed gene-only ClinPGx query, not new CLI runs. Care guidance, variant-matched papers and HPO symptoms remain unavailable until source/usage verification is supplied. The site displays these absences rather than generating biomedical assertions. All eight chapters are accession-bound.
 
-ClawBio is pinned to bc233d45ab09613663dc57f10ba341e20bbbea56; its MIT licence is retained. Full variant-annotation is not executed. The pinned classification engine treats a missing frequency as PM2; GENEPATH flags this unsupported evidence and withholds assessment rather than declaring an absence or frequency. Engine output is retained for inspection, not reshaped.
+7. Run `PYTHONDONTWRITEBYTECODE=1 python3 scripts/run_research.py` to execute pubmed-summariser 0.2.0 for the four declared gene-level queries. Abstract-opening mode uses no AI model, and query results are not variant-matched evidence.
+8. Run `PYTHONDONTWRITEBYTECODE=1 python3 scripts/build_input_addendum.py` to correct skill identity, attach exact bibliographic claims and build the 100-record matching library plus the complete-field simulated-input set. The browser input checker and score rules are in `src/lib/genepath/input-matching.ts`.
+
+ClawBio is pinned to bc233d45ab09613663dc57f10ba341e20bbbea56; its MIT licence is retained. variant-annotation does not run on Windows yet and is not executed. The pinned classification engine treats a missing frequency as PM2; GENEPATH flags this unsupported evidence and withholds assessment rather than declaring an absence or frequency. Engine output is retained for inspection, not reshaped.
 
 Earlier fictional-fixture scripts and raw snapshots remain historical reference only. They are not imported or served by the current public-record experience. Public-page access may encounter NCBI's browser check; source identities and fields are verified from opened official E-utilities responses.

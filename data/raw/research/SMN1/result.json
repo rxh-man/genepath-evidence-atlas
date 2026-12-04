@@ -1,0 +1,114 @@
+{
+  "skill": "pubmed-summariser",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T20:33:28.564804+00:00",
+  "input_checksum": "",
+  "datasets": [
+    {
+      "namespace": "https://eutils.ncbi.nlm.nih.gov",
+      "name": "pubmed",
+      "version": "2026-12-04"
+    }
+  ],
+  "summary": {
+    "paper_count": 3,
+    "fallback_count": 0
+  },
+  "data": {
+    "query": "SMN1[Title]",
+    "retrieved_at": "2026-12-04T20:33:28.563236+00:00",
+    "search": {
+      "term": "SMN1[Title] AND english[la]",
+      "sort": "date",
+      "max_results": 3
+    },
+    "summary_config": {
+      "method": "first-sentence",
+      "provider": null,
+      "model": null,
+      "base_url": null,
+      "timeout": null,
+      "max_output_tokens": null,
+      "model_params": {},
+      "prompt_version": null
+    },
+    "papers": [
+      {
+        "title": "DBS Direct Elution and Multiplex Digital PCR for SMN1 and SMN2 Copy-Number and CFTR Variant Detection: Development and Validation of a Molecular Screening Workflow.",
+        "authors": "Dikoglou-Tzanetatou E, Skopa I, Poulou M, et al.",
+        "journal": "Diagnostics (Basel, Switzerland)",
+        "date": "2026-10-28",
+        "abstract": "Background/Objectives: Scalable molecular workflows may facilitate carrier screening for spinal muscular atrophy (SMA) and cystic fibrosis (CF). This study aimed to develop and validate a dried blood spot (DBS)-based multiplex digital PCR (dPCR) workflow for SMN1 and SMN2 copy-number analysis and targeted detection of CFTR p.Phe508del. Methods: The workflow combined direct DNA elution with multiplex dPCR. Analytical validation used 50 previously characterized samples, with multiplex ligation-dependent probe amplification (MLPA) and Sanger sequencing as reference methods. The workflow was subsequently applied to 1670 women from Crete and Ikaria, Greece, followed by targeted testing of 10 partners. Results: All 50 directly eluted samples amplified successfully. dPCR showed complete agreement with reference methods. Repeatability coefficients of variation were below 5%. Copy-number classification performance estimates are apparent, as thresholds were derived and evaluated in the same small validation cohort. Among 1670 women screened, 34 (2.04%) were identified as SMN1 carriers and 20 (1.20%) as CFTR p.Phe508del carriers. Partner testing identified two carrier couples. Conclusions: The DBS-based multiplex dPCR workflow demonstrated complete analytical concordance with reference methods in this preliminary validation and was implemented in a population screening cohort. Its targeted scope leaves residual carrier risk, requiring appropriate counseling. Larger independent validation and formal throughput and cost assessments are needed before routine implementation.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Background/Objectives: Scalable molecular workflows may facilitate carrier screening for spinal muscular atrophy (SMA) and cystic fibrosis (CF). This study aimed to develop and validate a dried blood spot (DBS)-based multiplex digital PCR (dPCR) workflow for SMN1 and SMN2 copy-number analysis and targeted detection of CFTR p.Phe508del. Methods: The workflow combined direct DNA elution with multiplex dPCR. Analytical validation used 50 previously characterized samples, with multiplex ligation-dependent probe amplification (MLPA) and Sanger sequencing as reference methods. The workflow was subsequently applied to 1670 women from Crete and Ikaria, Greece, followed by targeted testing of 10 partners. Results: All 50 directly eluted samples amplified successfully. dPCR showed complete agreement with reference methods. Repeatability coefficients of variation were below 5%. Copy-number classification performance estimates are apparent, as thresholds were derived and evaluated in the same small validation cohort. Among 1670 women screened, 34 (2.04%) were identified as SMN1 carriers and 20 (1.20%) as CFTR p.Phe508del carriers. Partner testing identified two carrier couples. Conclusions: The DBS-based multiplex dPCR workflow demonstrated complete analytical concordance with reference methods in this preliminary validation and was implemented in a population screening cohort. Its targeted scope leaves residual carrier risk, requiring appropriate counseling. Larger independent validation and formal throughput and cost assessments are needed before routine implementation."
+          }
+        ],
+        "pmid": "43028409",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43028409/",
+        "summary": {
+          "text": "Background/Objectives: Scalable molecular workflows may facilitate carrier screening for spinal muscular atrophy (SMA) and cystic fibrosis (CF).",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Analytical Study Showing a False-Negative Limitation of Deletion-Based Newborn Screening for Spinal Muscular Atrophy Using a Compound Heterozygous SMN1 Control.",
+        "authors": "Abe Y, Suzuki-Muromoto S, Kosuga M, et al.",
+        "journal": "International journal of neonatal screening",
+        "date": "2026-08-31",
+        "abstract": "Newborn screening (NBS) facilitates the presymptomatic diagnosis and early treatment of spinal muscular atrophy (SMA). An analytical study was conducted to evaluate the performance and limitations of a real-time polymerase chain reaction-based SMA-NBS assay. Dried blood spot specimens collected from 21 newborns and three patients with genetically confirmed SMA were analyzed. The SMA controls included two patients with homozygous SMN1 deletion and one with compound heterozygous SMN1 variants. SMN1 exon 7 copy numbers were quantified and interpreted. All newborn participants had SMN1 copy numbers above the screening cutoff value of 668 copies/\u00b5L and were classified as screening-negative. The two SMA controls with homozygous SMN1 deletion showed no detectable SMN1 amplification, which is consistent with positive screening results. In contrast, the compound heterozygous SMA control exhibited a mean SMN1 value of 7330 copies/\u00b5L, which was more than tenfold above the screening cutoff and would therefore have been classified as screening-negative; this value also fell within the range observed in the newborn cohort. This patient had a negative NBS result at birth despite subsequently developing genetically confirmed SMA. The SMA-NBS assay accurately detected patients with homozygous SMN1 deletion. However, it did not identify patients with compound heterozygous SMN1 variants. In conclusion, deletion-based SMA-NBS has an inherent false-negative limitation, and a negative screening result does not completely exclude an SMA diagnosis.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Newborn screening (NBS) facilitates the presymptomatic diagnosis and early treatment of spinal muscular atrophy (SMA). An analytical study was conducted to evaluate the performance and limitations of a real-time polymerase chain reaction-based SMA-NBS assay. Dried blood spot specimens collected from 21 newborns and three patients with genetically confirmed SMA were analyzed. The SMA controls included two patients with homozygous SMN1 deletion and one with compound heterozygous SMN1 variants. SMN1 exon 7 copy numbers were quantified and interpreted. All newborn participants had SMN1 copy numbers above the screening cutoff value of 668 copies/\u00b5L and were classified as screening-negative. The two SMA controls with homozygous SMN1 deletion showed no detectable SMN1 amplification, which is consistent with positive screening results. In contrast, the compound heterozygous SMA control exhibited a mean SMN1 value of 7330 copies/\u00b5L, which was more than tenfold above the screening cutoff and would therefore have been classified as screening-negative; this value also fell within the range observed in the newborn cohort. This patient had a negative NBS result at birth despite subsequently developing genetically confirmed SMA. The SMA-NBS assay accurately detected patients with homozygous SMN1 deletion. However, it did not identify patients with compound heterozygous SMN1 variants. In conclusion, deletion-based SMA-NBS has an inherent false-negative limitation, and a negative screening result does not completely exclude an SMA diagnosis."
+          }
+        ],
+        "pmid": "42782615",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42782615/",
+        "summary": {
+          "text": "Newborn screening (NBS) facilitates the presymptomatic diagnosis and early treatment of spinal muscular atrophy (SMA).",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "A Single-Tube Nested PCR Method for SMN1 Deletion Detection in Spinal Muscular Atrophy.",
+        "authors": "Kosaka A, Sakima M, Noguchi Y, et al.",
+        "journal": "Methods and protocols",
+        "date": "2026-08-31",
+        "abstract": "Spinal muscular atrophy (SMA) is a rare autosomal recessive neuromuscular disorder caused predominantly by homozygous deletion of SMN1, resulting in degeneration of lower motor neurons and progressive muscle weakness and atrophy. In recent years, newborn screening programs for SMA using dried blood spots and PCR-based assays have been introduced in several countries, enabling presymptomatic diagnosis and earlier initiation of therapy. However, newborn screening does not eliminate the need for diagnostic testing in routine clinical practice, because adolescents and adults with milder or ambulant phenotypes may still present only after symptom onset and may experience diagnostic delay. We therefore developed a single-tube nested PCR (STNPCR) method as a practical diagnostic approach for symptomatic patients with suspected SMA. This method enables detection of homozygous SMN1 deletions using only standard PCR procedures and gel electrophoresis and may help identify patients with SMA who are not captured by newborn screening. Our assay using dried blood spot samples demonstrated preliminary technical feasibility in this proof-of-concept cohort, although further validation in larger independent cohorts will be required before its diagnostic utility can be established.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Spinal muscular atrophy (SMA) is a rare autosomal recessive neuromuscular disorder caused predominantly by homozygous deletion of SMN1, resulting in degeneration of lower motor neurons and progressive muscle weakness and atrophy. In recent years, newborn screening programs for SMA using dried blood spots and PCR-based assays have been introduced in several countries, enabling presymptomatic diagnosis and earlier initiation of therapy. However, newborn screening does not eliminate the need for diagnostic testing in routine clinical practice, because adolescents and adults with milder or ambulant phenotypes may still present only after symptom onset and may experience diagnostic delay. We therefore developed a single-tube nested PCR (STNPCR) method as a practical diagnostic approach for symptomatic patients with suspected SMA. This method enables detection of homozygous SMN1 deletions using only standard PCR procedures and gel electrophoresis and may help identify patients with SMA who are not captured by newborn screening. Our assay using dried blood spot samples demonstrated preliminary technical feasibility in this proof-of-concept cohort, although further validation in larger independent cohorts will be required before its diagnostic utility can be established."
+          }
+        ],
+        "pmid": "42776681",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42776681/",
+        "summary": {
+          "text": "Spinal muscular atrophy (SMA) is a rare autosomal recessive neuromuscular disorder caused predominantly by homozygous deletion of SMN1, resulting in degeneration of lower motor neurons and progressive muscle weakness and atrophy.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      }
+    ],
+    "warnings": []
+  }
+}

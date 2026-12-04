@@ -1,0 +1,123 @@
+{
+  "skill": "pubmed-summariser",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T20:33:26.915117+00:00",
+  "input_checksum": "",
+  "datasets": [
+    {
+      "namespace": "https://eutils.ncbi.nlm.nih.gov",
+      "name": "pubmed",
+      "version": "2026-12-04"
+    }
+  ],
+  "summary": {
+    "paper_count": 3,
+    "fallback_count": 0
+  },
+  "data": {
+    "query": "CFTR[Title]",
+    "retrieved_at": "2026-12-04T20:33:26.914109+00:00",
+    "search": {
+      "term": "CFTR[Title] AND english[la]",
+      "sort": "date",
+      "max_results": 3
+    },
+    "summary_config": {
+      "method": "first-sentence",
+      "provider": null,
+      "model": null,
+      "base_url": null,
+      "timeout": null,
+      "max_output_tokens": null,
+      "model_params": {},
+      "prompt_version": null
+    },
+    "papers": [
+      {
+        "title": "Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA.",
+        "authors": "Elsner Pacheco AG, Betts JM, Hao S, et al.",
+        "journal": "RNA (New York, N.Y.)",
+        "date": "2026-12-02",
+        "abstract": "Splice site mutations represent a major class of pathogenic mutations in many diseases, as these changes disrupt normal splicing, leading to gene expression changes. Cystic fibrosis (CF) results from mutations to the cystic fibrosis transmembrane conductance regulator (CFTR) gene that encodes an important ion channel. Approximately 13% of the over 2,100 known CFTR mutations disrupt 3' or 5' splice sites and are predicted to cause splicing defects. Because each splicing mutation is rare, developing individualized therapies to treat each one is financially challenging. Exon-Specific U1 snRNA (ExSpeU1) targets the intronic region downstream of the 5' splice site (ss) to rescue exon skipping. Because this approach is exon- rather than mutation-specific, a single agent can potentially rescue multiple mutations. In this study, we have developed a platform to systematically classify all patient variants associated with an exon that are predicted to affect splicing and then determine their rescue potential using ExSpeU1. Here we report the results of these studies. Our minigene reporter study shows that 7 of 10 exon-18 variants resulted in exon skipping. Four mutations at the 3' and 5' ss were rescued at least partially using a single ExSpeU1. We demonstrate exon-targeting ExSpeU1s can also rescue 3' and 5' ss mutations. Lastly, using a luciferase reporter, we observe that the splicing rescue is reflected at the protein level. Overall, this study exemplifies the power of our platform to screen and rescue multiple patient-derived splicing mutations using a single agent.",
+        "abstract_sections": [
+          {
+            "label": null,
+            "category": null,
+            "text": "Splice site mutations represent a major class of pathogenic mutations in many diseases, as these changes disrupt normal splicing, leading to gene expression changes. Cystic fibrosis (CF) results from mutations to the cystic fibrosis transmembrane conductance regulator (CFTR) gene that encodes an important ion channel. Approximately 13% of the over 2,100 known CFTR mutations disrupt 3' or 5' splice sites and are predicted to cause splicing defects. Because each splicing mutation is rare, developing individualized therapies to treat each one is financially challenging. Exon-Specific U1 snRNA (ExSpeU1) targets the intronic region downstream of the 5' splice site (ss) to rescue exon skipping. Because this approach is exon- rather than mutation-specific, a single agent can potentially rescue multiple mutations. In this study, we have developed a platform to systematically classify all patient variants associated with an exon that are predicted to affect splicing and then determine their rescue potential using ExSpeU1. Here we report the results of these studies. Our minigene reporter study shows that 7 of 10 exon-18 variants resulted in exon skipping. Four mutations at the 3' and 5' ss were rescued at least partially using a single ExSpeU1. We demonstrate exon-targeting ExSpeU1s can also rescue 3' and 5' ss mutations. Lastly, using a luciferase reporter, we observe that the splicing rescue is reflected at the protein level. Overall, this study exemplifies the power of our platform to screen and rescue multiple patient-derived splicing mutations using a single agent."
+          }
+        ],
+        "pmid": "43126673",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126673/",
+        "summary": {
+          "text": "Splice site mutations represent a major class of pathogenic mutations in many diseases, as these changes disrupt normal splicing, leading to gene expression changes.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models.",
+        "authors": "Railean V, Rodrigues CS, Pankonien I, et al.",
+        "journal": "Molecular diagnosis & therapy",
+        "date": "2026-12-02",
+        "abstract": "",
+        "abstract_sections": [],
+        "pmid": "43123440",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123440/",
+        "summary": {
+          "text": "",
+          "method": "unavailable",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      },
+      {
+        "title": "Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells.",
+        "authors": "Damy L, Estivalezes M, Callebaut I, et al.",
+        "journal": "Frontiers in pharmacology",
+        "date": "2026-11-19",
+        "abstract": "CFTR c.3233\u00a0T>C (p.(Phe1078Ser); F1078S) is an ultra-rare missense variant for which clinical and functional data are very limited. As theratyping is an important experimental component of precision theranostics in cystic fibrosis (CF), we investigated the molecular and functional consequences of F1078S and its responsiveness to CFTR modulators.\n\nF1078S-CFTR was transiently expressed in human bronchial epithelial CFBE41o- cells using a GFP-tagged CFTR construct. CFTR protein processing and biosynthesis were assessed by Western blotting, while channel function was evaluated by Ussing chamber recordings. The effects of elexacaftor and vanzacaftor, each combined with tezacaftor were investigated. F1078 was mapped on the three-dimensional (3D) structure of human CFTR.\n\nF1078 is located at the ICL1/ICL4 interface, near the \"pocket\" left vacant by F508 in patients with F508del (ICL4/NBD1 interface). F1078S-CFTR exhibited defective protein processing, as evidenced by the absence of the mature C-band, and showed no detectable CFTR channel function. Treatment of F1078S-expressing CFBE41o- cells with elexacaftor/tezacaftor or vanzacaftor/tezacaftor restored CFTR protein processing and rescued channel function.\n\nF1078S located in a critical region for folding and assembly, exhibits a CFTR processing/trafficking defect consistent with a class II molecular phenotype, together with impaired channel function. Both defects were rescued by elexacaftor/tezacaftor and vanzacaftor/tezacaftor, providing functional evidence of CFTR modulator responsiveness for this ultra-rare variant. These findings highlight the potential of theratyping to inform individualized therapeutic strategies for patients carrying rare CFTR variants.",
+        "abstract_sections": [
+          {
+            "label": "BACKGROUND",
+            "category": "UNASSIGNED",
+            "text": "CFTR c.3233\u00a0T>C (p.(Phe1078Ser); F1078S) is an ultra-rare missense variant for which clinical and functional data are very limited. As theratyping is an important experimental component of precision theranostics in cystic fibrosis (CF), we investigated the molecular and functional consequences of F1078S and its responsiveness to CFTR modulators."
+          },
+          {
+            "label": "METHODS",
+            "category": "UNASSIGNED",
+            "text": "F1078S-CFTR was transiently expressed in human bronchial epithelial CFBE41o- cells using a GFP-tagged CFTR construct. CFTR protein processing and biosynthesis were assessed by Western blotting, while channel function was evaluated by Ussing chamber recordings. The effects of elexacaftor and vanzacaftor, each combined with tezacaftor were investigated. F1078 was mapped on the three-dimensional (3D) structure of human CFTR."
+          },
+          {
+            "label": "RESULTS",
+            "category": "UNASSIGNED",
+            "text": "F1078 is located at the ICL1/ICL4 interface, near the \"pocket\" left vacant by F508 in patients with F508del (ICL4/NBD1 interface). F1078S-CFTR exhibited defective protein processing, as evidenced by the absence of the mature C-band, and showed no detectable CFTR channel function. Treatment of F1078S-expressing CFBE41o- cells with elexacaftor/tezacaftor or vanzacaftor/tezacaftor restored CFTR protein processing and rescued channel function."
+          },
+          {
+            "label": "CONCLUSION",
+            "category": "UNASSIGNED",
+            "text": "F1078S located in a critical region for folding and assembly, exhibits a CFTR processing/trafficking defect consistent with a class II molecular phenotype, together with impaired channel function. Both defects were rescued by elexacaftor/tezacaftor and vanzacaftor/tezacaftor, providing functional evidence of CFTR modulator responsiveness for this ultra-rare variant. These findings highlight the potential of theratyping to inform individualized therapeutic strategies for patients carrying rare CFTR variants."
+          }
+        ],
+        "pmid": "43135089",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135089/",
+        "summary": {
+          "text": "CFTR c.3233\u00a0T>C (p.(Phe1078Ser); F1078S) is an ultra-rare missense variant for which clinical and functional data are very limited.",
+          "method": "first-sentence",
+          "provider": null,
+          "model": null,
+          "prompt_version": null,
+          "usage": null,
+          "fallback_reason": null
+        }
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,16 +1,18 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ArrowRight, Check, LockKeyhole } from "lucide-react";
+import type { ReactNode } from "react";
+import { ArrowRight, ArrowUpRight, Check, LockKeyhole } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useProfile } from "./profile-context";
 import { FactButton } from "./evidence-drawer";
 import { verificationBadge } from "@/lib/genepath/evidence-rules";
+import research from "@/lib/genepath/research.json";
 
-export function Claim({ text, sourceIds = [], record }: { text: string; sourceIds?: string[]; record?: string }) {
+export function Claim({ text, sourceIds = [], record, children }: { text: string; sourceIds?: string[]; record?: string; children?: ReactNode }) {
   const { profile } = useProfile();
   const verified = profile?.verifiedClaims.find((claim) => claim.text === text);
   const badge = verificationBadge(verified);
   return <div className="story-claim">
-    <FactButton text={text} sourceIds={sourceIds} record={record ?? null} />
+    <FactButton text={text} sourceIds={sourceIds} record={record ?? null}>{children}</FactButton>
     <span className={`verification-badge ${badge === "Verified" ? "is-verified" : ""}`}>
       {badge === "Verified" && <Check className="size-3" />}{badge}
     </span>
@@ -24,8 +26,8 @@ export function JourneyNav() {
   return <div className="journey-band">
     <div className="journey-record"><strong>{profile.gene}</strong><span>{profile.accession}</span></div>
     <nav aria-label="Selected sample views" className="journey-nav">
-      <Button variant="ghost" asChild className={path.startsWith("/samples/") ? "current" : ""}>
-        <Link to="/samples/$accession" params={{ accession: profile.accession ?? "" }}>Story</Link>
+      <Button variant="ghost" asChild className={path === "/story" || path.startsWith("/samples/") ? "current" : ""}>
+        <Link to="/story">Story</Link>
       </Button>
       {[
         { to: "/run" as const, label: "Agent run" },
@@ -63,4 +65,23 @@ export function ReviewNext() {
     <div><h3>Ready for a human review</h3><p>The public record is not a patient result. Source statements and missing evidence remain separate.</p></div>
     <Button asChild><Link to="/clinician">Clinical review<ArrowRight /></Link></Button>
   </div>;
+}
+
+export function ResearchBriefing({ gene }: { gene: string }) {
+  const run = research.runs.find((item) => item.gene === gene);
+  if (!run) return <p className="notice">No recorded research-source run is available for {gene}.</p>;
+  return <section className="research-run" aria-label={`Recorded research sources for ${gene}`}>
+    <div className="eyebrow">Recorded research-source step · not live</div>
+    <h3>Research sources found by ClawBio</h3>
+    <a className="research-skill" href={run.url} target="_blank" rel="noreferrer">
+      <strong>{run.skill}</strong><span>Version {run.version} · MIT · Open ClawBio skill page</span>
+    </a>
+    <p className="data-note">Query: {run.query} · {run.summaryMethod} · measured {run.durationMs} ms · {run.recordedAt}</p>
+    <p>{run.scope} Abstract-opening summaries were generated, but they are not used here as medical claims.</p>
+    {run.papers.map((paper) => <div className="research-paper" key={paper.pmid}>
+      <Claim text={`PubMed query result for ${gene}: ${paper.title} (PMID ${paper.pmid}).`} sourceIds={[`pubmed-${paper.pmid}`]} />
+      <a className="text-link" href={paper.url} target="_blank" rel="noreferrer">PubMed {paper.pmid} · {paper.date}<ArrowUpRight className="size-3" /></a>
+    </div>)}
+    <p className="data-note">Exact variant-matched papers remain unavailable unless separately verified. Query relevance is not study-quality assessment.</p>
+  </section>;
 }

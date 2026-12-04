@@ -1,0 +1,38 @@
+{
+  "publicationStatus": "Preview changes only until publishing is approved.",
+  "pages": [
+    "/upload",
+    "/story",
+    "/family",
+    "/samples",
+    "/run"
+  ],
+  "skillsThatRan": [
+    {
+      "name": "clinical-variant-reporter",
+      "command": "acmg",
+      "version": "0.1.0",
+      "pin": "bc233d45ab09613663dc57f10ba341e20bbbea56",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+      "scope": "Executed for each public record with explicit position and bases. Assessment remains withheld where evidence is incomplete."
+    },
+    {
+      "name": "pubmed-summariser",
+      "version": "0.2.0",
+      "pin": "bc233d45ab09613663dc57f10ba341e20bbbea56",
+      "licence": "MIT",
+      "url": "https://clawbio.ai/skills.html#pubmed-summariser",
+      "scope": "Four measured gene-level PubMed searches using abstract-opening summaries without an AI model."
+    }
+  ],
+  "stepsNotShownOrUnavailable": [
+    "variant-annotation does not run on Windows yet. Its CLI was not executed; GENEPATH parsed saved source fields instead.",
+    "ClinPGx entries in the 100 sample runs are recorded cache reads, not new skill executions.",
+    "No source-verified pathway mapping or HPO symptom terms are supplied. Those two match features remain unestablished.",
+    "Uploaded files are checked transiently in the browser. No server processing, file retention or personal-data collection occurs.",
+    "Read-count audits cannot run when AD values are absent, including the generated simulated inputs.",
+    "9 public records lack a complete chromosome, position, reference or alternate field, so no VCF input was constructed for them.",
+    "Source-linked care guidance and variant-matched research evidence remain unavailable where no exact verified record exists."
+  ]
+}

@@ -127,8 +127,8 @@ def build():
             for ident, name in STATIONS:
                 start = perf_counter()
                 events.append({'agentId': ident, 'event': 'start', 'offsetMs': round((start - started) * 1000, 3), 'message': name + ' starts', 'durationMs': None})
-                tool_name = {'annotation': 'variant-annotation', 'classification': 'clinical-variant-reporter', 'medicine': 'clinpgx'}.get(ident)
-                tools = [{'name': tool_name, 'version': '0.1.0, pinned bc233d4', 'url': f'https://github.com/ClawBio/ClawBio/blob/{PIN}/skills/{tool_name}/SKILL.md'}] if tool_name else [{'name': 'GENEPATH ' + ident, 'version': '3.0', 'url': None}]
+                tool_name = {'classification': 'clinical-variant-reporter'}.get(ident)
+                tools = [{'name': tool_name, 'version': '0.1.0, pinned bc233d4', 'url': f'https://clawbio.ai/skills.html#{tool_name}', 'command': 'acmg', 'licence': 'MIT'}] if tool_name else [{'name': 'GENEPATH ' + ('source-field parser' if ident == 'annotation' else 'recorded ClinPGx cache reader' if ident == 'medicine' else ident), 'version': '4.0', 'url': None}]
                 status, decision, reason = 'Recorded', '', ''
                 if ident == 'orchestrator':
                     assert qualifies(rec, gene)
@@ -210,7 +210,7 @@ def build():
         'publicationStatus': 'These changes are in preview; not yet published.',
         'track': 'Track 1: rare and paediatric disease',
         'sampleCount': len(samples), 'generatedAt': date,
-        'stations': [{'station': name, 'skill': {'annotation': 'variant-annotation', 'classification': 'clinical-variant-reporter (command acmg)', 'medicine': 'clinpgx'}.get(ident, 'No ClawBio skill: GENEPATH ' + ident), 'version': '0.1.0, pinned bc233d4' if ident in ['annotation', 'classification', 'medicine'] else 'GENEPATH 3.0', 'licence': 'MIT' if ident in ['annotation', 'classification', 'medicine'] else 'No ClawBio skill'} for ident, name in STATIONS],
+        'stations': [{'station': name, 'skill': {'classification': 'clinical-variant-reporter (command acmg)'}.get(ident, 'No ClawBio skill: GENEPATH ' + ident), 'version': '0.1.0, pinned bc233d4' if ident == 'classification' else 'GENEPATH 4.0', 'licence': 'MIT' if ident == 'classification' else 'No ClawBio skill', 'url': 'https://clawbio.ai/skills.html#clinical-variant-reporter' if ident == 'classification' else None} for ident, name in STATIONS],
         'sampleAvailability': [{'accession': item['accession'], 'gene': item['gene'], 'notAvailable': ['Chapter 3: neighbouring sequence and affected protein region', 'Chapter 4: verified HPO symptoms and patient match', 'Chapter 7: source-verified care guidance', 'Chapter 8: variant-matched PubMed papers'], 'notYetVerified': ['Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions', 'Chapter 6: CPIC pair, named allele, variant label and Qatar access']} for item in samples],
     }
     write(ROOT / 'public/downloads/sample-story-report.json', report)

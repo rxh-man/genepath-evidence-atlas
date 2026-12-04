@@ -8,7 +8,8 @@ import library from "@/lib/genepath/samples.json";
 import { evidenceForAccession } from "@/lib/genepath/story-types";
 import { useProfile } from "./profile-context";
 import { AgentFlow } from "./agent-flow";
-import { CareSection, Claim, JourneyNav, ReviewNext } from "./story-shared";
+import { CareSection, Claim, JourneyNav, ResearchBriefing, ReviewNext } from "./story-shared";
+import { FamilyHelpSection } from "./family-help";
 const GeneViewer = lazy(() => import("./gene-viewer"));
 const chapters = [
   { name: "The record", question: "What does the public record say?", icon: FileText },
@@ -66,6 +67,7 @@ export function SampleStory({ accession }: { accession: string }) {
   const papers = evidenceForAccession(p.story?.evidence.papers ?? [], accession);
   return <>
     <div className="page-heading story-heading"><div className="container"><Link className="text-link" to="/samples"><ArrowLeft className="size-3" />Public sample library</Link><div className="eyebrow">Track 1: rare and paediatric disease</div><h1>{p.gene}. The evidence story.</h1><p>{accession} · {sample.name}</p></div></div>
+    <FamilyHelpSection />
     <div className="container page-content"><JourneyNav />
       <div className="chapter-layout"><nav className="chapter-nav" aria-label="Story chapters">{chapters.map((item, i) => <Button key={item.name} variant="ghost" className={chapter === i ? "current-chapter" : ""} onClick={() => setChapter(i)} aria-pressed={chapter === i}><item.icon className="size-4" /><span><small>Chapter {i + 1}</small>{item.name}</span></Button>)}</nav>
         <div className="chapter-body"><div className="eyebrow">Chapter {chapter + 1} / {chapters.length}</div><h2>{current?.question}</h2>
@@ -76,7 +78,7 @@ export function SampleStory({ accession }: { accession: string }) {
           {chapter === 4 && <AgentFlow />}
           {chapter === 5 && <><p className="data-note">Gene-only ClinPGx lookup. Pair guidance, allele guidance and label listings are separate checks.</p>{variant?.medicine.facts.map((fact) => <Claim key={fact.label} text={`${fact.label}: ${fact.value}`} sourceIds={["clinpgx"]} />)}<Claim text="Medicine access in Qatar: NOT VERIFIED" /><div className="chapter-boundary"><h3>No medicine conclusion</h3><p>A gene-only query cannot establish guidance for this allele. No treatment statement is inferred.</p></div></>}
           {chapter === 6 && <CareSection />}
-          {chapter === 7 && <>{papers.length ? papers.map((paper) => <div key={paper.url}><Claim text={paper.title} sourceIds={[paper.sourceId]} /><a className="text-link" href={paper.url} target="_blank" rel="noreferrer">PubMed · {paper.year}<ArrowUpRight className="size-3" /></a></div>) : <div className="chapter-boundary"><h3>Variant-matched papers: not available</h3><p>{p.story?.evidence.reason ?? "No accession-specific research evidence file is available."}</p><span className="pill warning">Not yet verified</span></div>}<ReviewNext /></>}
+          {chapter === 7 && <>{papers.length ? papers.map((paper) => <div key={paper.url}><Claim text={paper.title} sourceIds={[paper.sourceId]} /><a className="text-link" href={paper.url} target="_blank" rel="noreferrer">PubMed · {paper.year}<ArrowUpRight className="size-3" /></a></div>) : <div className="chapter-boundary"><h3>Variant-matched papers: not available</h3><p>{p.story?.evidence.reason ?? "No accession-specific research evidence file is available."}</p><span className="pill warning">Not yet verified</span></div>}<ResearchBriefing gene={p.gene} /><ReviewNext /></>}
           <div className="chapter-pager"><Button variant="outline" disabled={chapter === 0} onClick={() => setChapter(chapter - 1)}><ArrowLeft />Previous chapter</Button><span className="data-note">{chapter + 1} / 8</span><Button variant="outline" disabled={chapter === 7} onClick={() => setChapter(chapter + 1)}>Next chapter<ArrowRight /></Button></div>
         </div>
       </div>
