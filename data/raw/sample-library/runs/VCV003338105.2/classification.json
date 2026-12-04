@@ -1,0 +1,7 @@
+{
+  "caseId": "C",
+  "accession": "VCV003338105.2",
+  "status": "Not assessed",
+  "decision": "Explicit bases or position are missing, so the engine was not called.",
+  "reason": "Pinned acmg classification engine executed where explicit bases permit it. Source assertions remain separate."
+}

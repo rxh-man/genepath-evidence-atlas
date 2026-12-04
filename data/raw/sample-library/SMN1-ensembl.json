@@ -1,0 +1,18 @@
+{
+  "description": "survival of motor neuron 1, telomeric [Source:HGNC Symbol;Acc:HGNC:11117]",
+  "id": "ENSG00000172062",
+  "display_name": "SMN1",
+  "object_type": "Gene",
+  "species": "homo_sapiens",
+  "source": "ensembl_havana",
+  "logic_name": "ensembl_havana_gene_homo_sapiens",
+  "canonical_transcript": "ENST00000380707.9",
+  "strand": 1,
+  "seq_region_name": "5",
+  "biotype": "protein_coding",
+  "db_type": "core",
+  "version": 19,
+  "assembly_name": "GRCh38",
+  "end": 70953942,
+  "start": 70925030
+}

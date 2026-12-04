@@ -1,0 +1,1390 @@
+{
+  "caseId": "A",
+  "runId": "GP-VCV005034486.1-2026-12-04",
+  "createdAt": "2026-12-04",
+  "gene": "CFTR",
+  "condition": "Cystic fibrosis",
+  "notice": "Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.",
+  "disclaimer": "Research prototype, not a medical device.",
+  "selectionRule": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records.",
+  "selection": {
+    "query": "CFTR[gene]",
+    "checked": [
+      {
+        "uid": "5039830",
+        "geneMatched": true,
+        "classification": "Likely benign",
+        "reviewStatus": "criteria provided, single submitter",
+        "reviewStars": 1,
+        "qualifies": true
+      },
+      {
+        "uid": "5034490",
+        "geneMatched": true,
+        "classification": "Uncertain significance",
+        "reviewStatus": "criteria provided, single submitter",
+        "reviewStars": 1,
+        "qualifies": true
+      },
+      {
+        "uid": "5034488",
+        "geneMatched": true,
+        "classification": "Uncertain significance",
+        "reviewStatus": "criteria provided, single submitter",
+        "reviewStars": 1,
+        "qualifies": true
+      },
+      {
+        "uid": "5034487",
+        "geneMatched": true,
+        "classification": "Likely benign",
+        "reviewStatus": "criteria provided, single submitter",
+        "reviewStars": 1,
+        "qualifies": true
+      },
+      {
+        "uid": "5034486",
+        "geneMatched": true,
+        "classification": "Uncertain significance",
+        "reviewStatus": "criteria provided, single submitter",
+        "reviewStars": 1,
+        "qualifies": true
+      }
+    ],
+    "accession": "VCV005034486.1",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5034486/",
+    "missing": null
+  },
+  "sourceClassification": "Uncertain significance",
+  "reviewStatus": "criteria provided, single submitter",
+  "reviewStars": 1,
+  "accession": "VCV005034486.1",
+  "clinvarUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5034486/",
+  "outcome": "not assessed",
+  "variants": [
+    {
+      "id": "VCV005034486.1:1",
+      "accession": "VCV005034486.1",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5034486/",
+      "name": "NM_000492.4(CFTR):c.4090G>A (p.Ala1364Thr)",
+      "gene": "CFTR",
+      "position": 117664814,
+      "reference": "G",
+      "alternate": "A",
+      "chromosome": "7",
+      "assembly": "GRCh38",
+      "spdi": "NC_000007.14:117664813:G:A",
+      "sourceClassification": "Uncertain significance",
+      "reviewStatus": "criteria provided, single submitter",
+      "reviewStars": 1,
+      "fetchedAt": "2026-12-04",
+      "agentOutcome": "not assessed",
+      "classification": null,
+      "criteria": [
+        "PM2"
+      ],
+      "phase": "unknown",
+      "phaseNote": "No patient genotype is supplied. The record cannot establish whether changes sit on the same copy of a gene.",
+      "frequency": null,
+      "frequencyNote": "Not yet verified. No population frequency inferred.",
+      "matchedTerms": [],
+      "symptomNote": "No patient symptom terms are supplied. No symptom match score is computed.",
+      "medicine": {
+        "name": "Ivacaftor",
+        "facts": [
+          {
+            "label": "CPIC guidance covers this gene and medicine pair",
+            "value": "Not yet verified"
+          },
+          {
+            "label": "The guideline names this allele",
+            "value": "Not yet verified"
+          },
+          {
+            "label": "A drug label lists this variant",
+            "value": "Not yet verified"
+          }
+        ],
+        "qatar": "NOT VERIFIED"
+      },
+      "engineOutcome": "Uncertain Significance",
+      "sourceAuditFlags": [
+        "UNSUPPORTED_FREQUENCY_CRITERION"
+      ],
+      "agentReason": "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged.",
+      "engineAuditPassed": true
+    }
+  ],
+  "family": {
+    "looked": "This story follows public ClinVar record VCV005034486.1 in the CFTR gene. It is not a test result for a person.",
+    "found": "ClinVar reports Uncertain significance. The condition field is Cystic fibrosis. These are statements from the public record, not findings about a family member.",
+    "unknown": "The agents did not make a clinical assessment. No patient genotype, symptoms, phase or verified population frequency was provided.",
+    "questions": [
+      "Which guidance applies to the actual clinical findings?",
+      "What information is needed before discussing monitoring?",
+      "Which public sources can the clinical team explain?"
+    ]
+  },
+  "sources": [
+    {
+      "id": "sidra",
+      "name": "Sidra Medical and Research Center",
+      "url": "https://www.sidra.org/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.sidra.org/",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 0,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Sidra Medicine.",
+      "httpStatus": 200
+    },
+    {
+      "id": "hamad",
+      "name": "Hamad Medical Corporation",
+      "url": "https://www.hamad.qa/EN/Pages/default.aspx",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.hamad.qa/EN/Pages/default.aspx",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 1,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Hamad Medical Corporation.",
+      "httpStatus": 200
+    },
+    {
+      "id": "moph",
+      "name": "Qatar Ministry of Public Health",
+      "url": "https://www.moph.gov.qa/english/Pages/default.aspx",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.moph.gov.qa/english/Pages/default.aspx",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 2,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Ministry of Public Health.",
+      "httpStatus": 200
+    },
+    {
+      "id": "qna",
+      "name": "Qatar News Agency",
+      "url": "https://www.qna.org.qa/en",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qna.org.qa/en",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 3,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Qatar News Agency.",
+      "httpStatus": 200
+    },
+    {
+      "id": "biobank",
+      "name": "Qatar Biobank",
+      "url": "https://www.qatarbiobank.org.qa/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qatarbiobank.org.qa/",
+      "status": "unavailable",
+      "note": "Source could not be reached: HTTPSConnectionPool(host='www.qatarbiobank.org.qa', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='",
+      "region": "Qatar",
+      "priority": 4,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "This opened page identifies Qatar Biobank."
+    },
+    {
+      "id": "qf",
+      "name": "Qatar Foundation",
+      "url": "https://www.qf.org.qa/",
+      "fetchedAt": "2026-12-04",
+      "version": "Institution homepage snapshot",
+      "license": "Not yet verified; homepage text not republished",
+      "licenseUrl": "https://www.qf.org.qa/",
+      "status": "fetched",
+      "note": "Institution identity found in opened homepage. This verifies only the page identity, not CFTR, hackathon or medical claims.",
+      "region": "Qatar",
+      "priority": 5,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "This opened page identifies Qatar Foundation.",
+      "httpStatus": 200
+    },
+    {
+      "id": "qatar-papers",
+      "name": "Qatar-authored CFTR papers / PubMed",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+Qatar%5BAffiliation%5D&retmode=json&retmax=10",
+      "fetchedAt": "2026-12-04",
+      "version": "E-utilities response snapshot",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar author affiliations were found in ten opened PubMed XML records. This verifies affiliation metadata only, not medical claims.",
+      "region": "Qatar",
+      "priority": 6,
+      "opened": true,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "These paper records have verified Qatar author affiliations."
+    },
+    {
+      "id": "qatar-paper-32300549",
+      "name": "Qatar-authored paper / PMID 32300549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32300549/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 32300549 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-32674984",
+      "name": "Qatar-authored paper / PMID 32674984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32674984/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 32674984 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-34377682",
+      "name": "Qatar-authored paper / PMID 34377682",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34377682/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 34377682 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-35944004",
+      "name": "Qatar-authored paper / PMID 35944004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35944004/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 35944004 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-36983631",
+      "name": "Qatar-authored paper / PMID 36983631",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36983631/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 36983631 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-38089672",
+      "name": "Qatar-authored paper / PMID 38089672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38089672/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 38089672 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-40102290",
+      "name": "Qatar-authored paper / PMID 40102290",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40102290/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 40102290 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-40733537",
+      "name": "Qatar-authored paper / PMID 40733537",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40733537/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 40733537 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-42724044",
+      "name": "Qatar-authored paper / PMID 42724044",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42724044/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 42724044 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "qatar-paper-42884638",
+      "name": "Qatar-authored paper / PMID 42884638",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42884638/",
+      "fetchedAt": "2026-12-04",
+      "version": "Opened PubMed XML metadata, 2026-12-04",
+      "license": "NCBI public metadata policy; article text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Qatar affiliation found in public metadata. Paper conclusions are not asserted.",
+      "region": "Qatar",
+      "priority": 7,
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "verificationClaim": "PubMed record 42884638 contains a Qatar author affiliation.",
+      "evidenceRecord": "data/raw/qatar-pubmed-records.xml"
+    },
+    {
+      "id": "clawbio",
+      "name": "ClawBio catalogue",
+      "url": "https://clawbio.ai/skills.html",
+      "fetchedAt": "2026-12-04",
+      "version": "v0.7.0 catalogue; pinned engine bc233d4",
+      "license": "MIT, verified in repository LICENSE",
+      "licenseUrl": "https://github.com/ClawBio/ClawBio/blob/main/LICENSE",
+      "status": "fetched",
+      "note": "Catalogue is reference metadata. Unknown means not executed in this profile. Purposes paraphrased for site wording rules.",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "ensembl",
+      "name": "Ensembl",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json",
+      "fetchedAt": "2026-12-04",
+      "version": "Ensembl REST, current response",
+      "license": "Project-generated data unrestricted, verified in Ensembl disclaimer; third-party constraints may apply",
+      "licenseUrl": "https://www.ensembl.org/info/about/legal/disclaimer.html",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "clinvar",
+      "name": "ClinVar / NCBI",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&term=CFTR%5Bgene%5D&retmode=json&retmax=20",
+      "fetchedAt": "2026-12-04",
+      "version": "Live E-utilities snapshot",
+      "license": "Public metadata; NCBI policy",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "hpo",
+      "name": "Human Phenotype Ontology",
+      "url": "https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo",
+      "fetchedAt": "2026-12-04",
+      "version": "hp/releases/2026-09-01",
+      "license": "Not verified; terms could not be read",
+      "licenseUrl": "https://hpo.jax.org/app/license",
+      "status": "fetched",
+      "note": "Ontology version read from raw header. Licence page returned 404; ontology text and public gene matches withheld.",
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "hpo-links",
+      "name": "HPO gene associations",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/genes_to_phenotype.txt",
+      "fetchedAt": "2026-12-04",
+      "version": "Latest official release download, exact release not verified",
+      "license": "Not verified; terms could not be read",
+      "licenseUrl": "https://raw.githubusercontent.com/monarch-initiative/hpo-annotation/master/LICENSE",
+      "status": "fetched",
+      "note": "Original association URL returned 404. Official release download succeeded, but licence verification remains incomplete; public coverage withheld.",
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "clinpgx",
+      "name": "ClinPGx",
+      "url": "https://api.clinpgx.org/v1/data/gene?symbol=CFTR&view=max",
+      "fetchedAt": "2026-12-04",
+      "version": "API v1",
+      "license": "CC BY-SA 4.0 stated by ClawBio; original terms NOT VERIFIED",
+      "licenseUrl": "https://www.clinpgx.org/page/dataUsagePolicy",
+      "status": "fetched",
+      "note": "Recorded CFTR-only query cache. Allele-specific guidance and original reuse terms remain not verified.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "cpic",
+      "name": "CPIC ivacaftor guideline",
+      "url": "https://cpicpgx.org/guidelines/guideline-for-ivacaftor-and-cftr/",
+      "fetchedAt": "2026-12-04",
+      "version": "Current guideline page",
+      "license": "Not verified; biomedical claims withheld",
+      "licenseUrl": "https://cpicpgx.org/",
+      "status": "fetched",
+      "note": "Guideline redirects to a JavaScript-only ClinPGx page. G551D and F508del coverage not verified.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "gnomad",
+      "name": "gnomAD",
+      "url": "https://gnomad.broadinstitute.org/about",
+      "fetchedAt": "2026-12-04",
+      "version": "Not verified",
+      "license": "Not verified; terms could not be read",
+      "licenseUrl": "https://gnomad.broadinstitute.org/terms",
+      "status": "unavailable",
+      "note": "robots.txt disallows collection Biomedical figures and allele assertions withheld until terms and content can be verified.",
+      "termsStatus": "unavailable",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed / NCBI",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR&retmode=json&retmax=12&sort=pub_date",
+      "fetchedAt": "2026-12-04",
+      "version": "Live E-utilities snapshot",
+      "license": "Public metadata; paper text not reused",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "ecfs",
+      "name": "ECFS Patient Registry",
+      "url": "https://www.ecfs.eu/projects/ecfs-patient-registry/annual-reports",
+      "fetchedAt": "2026-12-04",
+      "version": "Not verified",
+      "license": "Not verified; registry figures withheld",
+      "licenseUrl": "https://www.ecfs.eu/",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed. Biomedical figures and allele assertions withheld until terms and content can be verified.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "cftr2",
+      "name": "CFTR2",
+      "url": "https://cftr2.org/",
+      "fetchedAt": "2026-12-04",
+      "version": "Not verified",
+      "license": "Not verified; variant data withheld",
+      "licenseUrl": "https://cftr2.org/",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed. Biomedical figures and allele assertions withheld until terms and content can be verified.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "trials",
+      "name": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cystic%20fibrosis&pageSize=10&format=json",
+      "fetchedAt": "2026-12-04",
+      "version": "API v2",
+      "license": "Not verified from fetched page; study metadata withheld from public display",
+      "licenseUrl": "https://clinicaltrials.gov/about-site/terms-conditions",
+      "status": "fetched",
+      "note": "Data fetched; no exhaustive CFTR collection claimed.",
+      "termsStatus": "fetched",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "cff-screening",
+      "name": "Cystic Fibrosis Foundation screening reference",
+      "url": "https://www.cff.org/intro-cf/newborn-screening-cf",
+      "fetchedAt": "2026-12-04",
+      "version": "Not verified",
+      "license": "Not verified; blocked response, content withheld",
+      "licenseUrl": "https://www.cff.org/terms-use",
+      "status": "unavailable",
+      "note": "Direct request returned HTTP 403. No screening rate or outcome claim is asserted.",
+      "region": "International",
+      "priority": 100,
+      "opened": false,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "No claim-level verification recorded."
+    },
+    {
+      "id": "clinvar-A",
+      "name": "ClinVar VCV005034486.1",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5034486/",
+      "fetchedAt": "2026-12-04",
+      "version": "VCV005034486.1",
+      "license": "NCBI public metadata policy; record assertions retained as source statements",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "region": "International",
+      "opened": true,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "ClinVar record VCV005034486.1 is the selected CFTR source record.",
+      "note": "Selected by the declared API-order rule, not by expected outcome."
+    },
+    {
+      "id": "gene-CFTR",
+      "name": "Ensembl CFTR",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json",
+      "fetchedAt": "2026-12-04",
+      "version": "ENSG00000001626",
+      "license": "NCBI public metadata policy; record assertions retained as source statements",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "region": "International",
+      "opened": true,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "Ensembl gene metadata.",
+      "note": "Selected by the declared API-order rule, not by expected outcome."
+    }
+  ],
+  "verifiedClaims": [
+    {
+      "text": "ClinVar reports Uncertain significance for VCV005034486.1.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "Review status: criteria provided, single submitter; 1 review stars.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "The condition field in VCV005034486.1 is Cystic fibrosis.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "CFTR position 117664814; reference G; alternate A.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "Ensembl describes CFTR: CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884].",
+      "sourceIds": [
+        "gene-CFTR"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-ensembl.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "CFTR is on chromosome 7, positions 117287120 to 117715971 (GRCh38).",
+      "sourceIds": [
+        "gene-CFTR"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-ensembl.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "ClinVar lists the molecular consequence for VCV005034486.1 as missense variant.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    }
+  ],
+  "runLog": {
+    "caseId": "A",
+    "runId": "GP-VCV005034486.1-2026-12-04",
+    "recordedAt": "2026-12-04T19:41:56.194998+00:00",
+    "durationMs": 1.62,
+    "selectionDurationMs": 0,
+    "agents": [
+      {
+        "id": "orchestrator",
+        "name": "Orchestrator",
+        "role": "Dispatch one selected public-record profile.",
+        "tools": [
+          {
+            "name": "GENEPATH orchestrator",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "CFTR-summary.json"
+        ],
+        "produced": [
+          "orchestrator.json"
+        ],
+        "durationMs": 0.137,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded",
+        "decisions": [
+          "Retain VCV005034486.1, qualifying record 5 for CFTR."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Retain VCV005034486.1, qualifying record 5 for CFTR.",
+            "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+          }
+        ]
+      },
+      {
+        "id": "input",
+        "name": "Input",
+        "role": "Read source metadata, no patient file.",
+        "tools": [
+          {
+            "name": "GENEPATH input",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "orchestrator.json"
+        ],
+        "produced": [
+          "input.json"
+        ],
+        "durationMs": 0.103,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded",
+        "decisions": [
+          "Read VCV005034486.1, Uncertain significance, criteria provided, single submitter."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Read VCV005034486.1, Uncertain significance, criteria provided, single submitter.",
+            "reason": "Only public fields are read. No patient input is present."
+          }
+        ]
+      },
+      {
+        "id": "annotation",
+        "name": "Annotation",
+        "role": "Read positions and alleles from the public record.",
+        "tools": [
+          {
+            "name": "variant-annotation",
+            "version": "0.1.0, pinned bc233d4",
+            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
+          }
+        ],
+        "received": [
+          "input.json"
+        ],
+        "produced": [
+          "annotation.json"
+        ],
+        "durationMs": 0.089,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Source fields parsed",
+        "decisions": [
+          "Retain 1 actual source variant entries."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Retain 1 actual source variant entries.",
+            "reason": "variant-annotation does not run on Windows yet. Its CLI was not executed here; source SPDI fields were parsed, not annotated by that skill."
+          }
+        ]
+      },
+      {
+        "id": "classification",
+        "name": "Classification",
+        "role": "Apply the actual engine; distinguish source assertions from agent output.",
+        "tools": [
+          {
+            "name": "clinical-variant-reporter",
+            "version": "0.1.0, pinned bc233d4",
+            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+          }
+        ],
+        "received": [
+          "annotation.json"
+        ],
+        "produced": [
+          "classification.json"
+        ],
+        "durationMs": 0.159,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Engine executed",
+        "decisions": [
+          "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged.",
+            "reason": "Pinned acmg classification engine executed where explicit bases permit it. Source assertions remain separate."
+          }
+        ]
+      },
+      {
+        "id": "medicine",
+        "name": "Medicine",
+        "role": "Query public gene-medicine references.",
+        "tools": [
+          {
+            "name": "clinpgx",
+            "version": "0.1.0, pinned bc233d4",
+            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+          }
+        ],
+        "received": [
+          "classification.json"
+        ],
+        "produced": [
+          "medicine.json"
+        ],
+        "durationMs": 0.218,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded cache read",
+        "decisions": [
+          "The gene-only ClinPGx response is available; the three allele-specific medicine facts remain Not yet verified."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "The gene-only ClinPGx response is available; the three allele-specific medicine facts remain Not yet verified.",
+            "reason": "A measured read of a previously executed gene query, not a new clinpgx CLI execution. Qatar access is NOT VERIFIED."
+          }
+        ]
+      },
+      {
+        "id": "case",
+        "name": "Case",
+        "role": "Construct a profile from a public variant, not a patient.",
+        "tools": [
+          {
+            "name": "GENEPATH case",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "medicine.json"
+        ],
+        "produced": [
+          "case.json"
+        ],
+        "durationMs": 0.1,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded",
+        "decisions": [
+          "Construct one public-record profile for VCV005034486.1."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Construct one public-record profile for VCV005034486.1.",
+            "reason": "No patient history, genotype or symptoms are invented."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "name": "Ranking",
+        "role": "Order only the actual source entries and gaps.",
+        "tools": [
+          {
+            "name": "GENEPATH ranking",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "case.json"
+        ],
+        "produced": [
+          "ranking.json"
+        ],
+        "durationMs": 0.1,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded",
+        "decisions": [
+          "Retain source variant order; no patient match or clinical ranking is computed."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Retain source variant order; no patient match or clinical ranking is computed.",
+            "reason": "No patient profile has been supplied."
+          }
+        ]
+      },
+      {
+        "id": "checker",
+        "name": "Checker",
+        "role": "Check the source linkage and profile boundaries.",
+        "tools": [
+          {
+            "name": "GENEPATH checker",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "ranking.json"
+        ],
+        "produced": [
+          "checker.json"
+        ],
+        "durationMs": 0.1,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Flagged",
+        "decisions": [
+          "Assessment withheld. UNSUPPORTED_FREQUENCY_CRITERION"
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Assessment withheld. UNSUPPORTED_FREQUENCY_CRITERION",
+            "reason": "Accession linkage, source-star mapping and unsupported frequency criteria checked independently of the source classification."
+          }
+        ]
+      },
+      {
+        "id": "writer",
+        "name": "Writer",
+        "role": "Build one case-specific explanation from public records.",
+        "tools": [
+          {
+            "name": "GENEPATH writer",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "checker.json"
+        ],
+        "produced": [
+          "writer.json"
+        ],
+        "durationMs": 0.102,
+        "human": false,
+        "usesLanguageModel": false,
+        "status": "Recorded",
+        "decisions": [
+          "Prepare the eight chapters, clinician summary and family explanation from this accession only."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Prepare the eight chapters, clinician summary and family explanation from this accession only.",
+            "reason": "Source classifications never become a new clinical conclusion."
+          }
+        ]
+      },
+      {
+        "id": "sign-off",
+        "name": "Sign-off",
+        "role": "A human clinician reviews before family release.",
+        "tools": [
+          {
+            "name": "GENEPATH sign-off",
+            "version": "3.0",
+            "url": null
+          }
+        ],
+        "received": [
+          "writer.json"
+        ],
+        "produced": [
+          "sign-off.json"
+        ],
+        "durationMs": 0.1,
+        "human": true,
+        "usesLanguageModel": false,
+        "status": "Awaiting human review",
+        "decisions": [
+          "Keep this run locked until a human records a constructed profile review."
+        ],
+        "declined": [
+          "No patient-specific conclusion or invented evidence."
+        ],
+        "why": [
+          {
+            "rule": "Public source and accession boundary",
+            "decision": "Keep this run locked until a human records a constructed profile review.",
+            "reason": "Measured time is gate preparation, not a completed clinician review."
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "agentId": "orchestrator",
+        "event": "start",
+        "offsetMs": 0.006,
+        "message": "Orchestrator starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "orchestrator",
+        "event": "done",
+        "offsetMs": 0.147,
+        "message": "Orchestrator \u00b7 Recorded",
+        "durationMs": 0.137
+      },
+      {
+        "agentId": "input",
+        "event": "start",
+        "offsetMs": 0.148,
+        "message": "Input starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "input",
+        "event": "done",
+        "offsetMs": 0.254,
+        "message": "Input \u00b7 Recorded",
+        "durationMs": 0.103
+      },
+      {
+        "agentId": "annotation",
+        "event": "start",
+        "offsetMs": 0.328,
+        "message": "Annotation starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "annotation",
+        "event": "done",
+        "offsetMs": 0.419,
+        "message": "Annotation \u00b7 Source fields parsed",
+        "durationMs": 0.089
+      },
+      {
+        "agentId": "classification",
+        "event": "start",
+        "offsetMs": 0.446,
+        "message": "Classification starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "classification",
+        "event": "done",
+        "offsetMs": 0.608,
+        "message": "Classification \u00b7 Engine executed",
+        "durationMs": 0.159
+      },
+      {
+        "agentId": "medicine",
+        "event": "start",
+        "offsetMs": 0.636,
+        "message": "Medicine starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "medicine",
+        "event": "done",
+        "offsetMs": 0.857,
+        "message": "Medicine \u00b7 Recorded cache read",
+        "durationMs": 0.218
+      },
+      {
+        "agentId": "case",
+        "event": "start",
+        "offsetMs": 0.912,
+        "message": "Case starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "case",
+        "event": "done",
+        "offsetMs": 1.015,
+        "message": "Case \u00b7 Recorded",
+        "durationMs": 0.1
+      },
+      {
+        "agentId": "ranking",
+        "event": "start",
+        "offsetMs": 1.049,
+        "message": "Ranking starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "ranking",
+        "event": "done",
+        "offsetMs": 1.152,
+        "message": "Ranking \u00b7 Recorded",
+        "durationMs": 0.1
+      },
+      {
+        "agentId": "checker",
+        "event": "start",
+        "offsetMs": 1.176,
+        "message": "Checker starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "checker",
+        "event": "done",
+        "offsetMs": 1.279,
+        "message": "Checker \u00b7 Flagged",
+        "durationMs": 0.1
+      },
+      {
+        "agentId": "writer",
+        "event": "start",
+        "offsetMs": 1.339,
+        "message": "Writer starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "writer",
+        "event": "done",
+        "offsetMs": 1.443,
+        "message": "Writer \u00b7 Recorded",
+        "durationMs": 0.102
+      },
+      {
+        "agentId": "sign-off",
+        "event": "start",
+        "offsetMs": 1.478,
+        "message": "Sign-off starts",
+        "durationMs": null
+      },
+      {
+        "agentId": "sign-off",
+        "event": "done",
+        "offsetMs": 1.58,
+        "message": "Sign-off \u00b7 Awaiting human review",
+        "durationMs": 0.1
+      }
+    ],
+    "handoffs": [
+      {
+        "from": "orchestrator",
+        "to": "input",
+        "file": "orchestrator.json",
+        "sha256": "63cfd975865f58e87640bc703745ee1f7b4ae56ff3704c137b77f34e4df79a87"
+      },
+      {
+        "from": "input",
+        "to": "annotation",
+        "file": "input.json",
+        "sha256": "20f261e7f2aeff996995f09aca0330c86ec427eef878707803eb6a726c08d7d5"
+      },
+      {
+        "from": "annotation",
+        "to": "classification",
+        "file": "annotation.json",
+        "sha256": "470abc0fa5ec72bfecc414f5d65df89115c1e33b24350b387a1695a8508f5ffe"
+      },
+      {
+        "from": "classification",
+        "to": "medicine",
+        "file": "classification.json",
+        "sha256": "d545cf62c080283c02ebccabdfca2cf628a3cdca544a1c261ff4b142c2624ead"
+      },
+      {
+        "from": "medicine",
+        "to": "case",
+        "file": "medicine.json",
+        "sha256": "09c397d435e8967e3b228469e7b75b881aecc07425b8838bdd9bbf4d7897544b"
+      },
+      {
+        "from": "case",
+        "to": "ranking",
+        "file": "case.json",
+        "sha256": "cff6ae2b4bebca9216e67b3e5d01491d2a8e1a7f75a446164db26cd8a908f9f5"
+      },
+      {
+        "from": "ranking",
+        "to": "checker",
+        "file": "ranking.json",
+        "sha256": "5ecce2677021c545505968df21c9e4475f5a2620349cb111ee481ad09763d9f8"
+      },
+      {
+        "from": "checker",
+        "to": "writer",
+        "file": "checker.json",
+        "sha256": "1f2409172135a368bf84a3168f32169d353a2b9b8002137f1238062c78624a16"
+      },
+      {
+        "from": "writer",
+        "to": "sign-off",
+        "file": "writer.json",
+        "sha256": "8d8744d57e2cf4a6b0068bcb3a496735d6b0c155dd464b47e7bac97b2c09d9d7"
+      }
+    ],
+    "usesLanguageModel": false,
+    "timingNote": "Measured offline execution. Annotation CLI deferred; medicine timing is a recorded cache read. Human-review timing is gate preparation only."
+  },
+  "limitations": [
+    "No patient genotype, read counts, symptom terms or phase information.",
+    "Public classification is a source assertion, not a new clinical conclusion.",
+    "Population frequencies, medicine allele lists and Qatar access are not verified.",
+    "Full ClawBio variant-annotation CLI not executed."
+  ],
+  "readingGrade": null,
+  "story": {
+    "gene": {
+      "id": "ENSG00000001626",
+      "display_name": "CFTR",
+      "description": "CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884]",
+      "assembly_name": "GRCh38",
+      "start": 117287120,
+      "end": 117715971,
+      "strand": 1,
+      "seq_region_name": "7"
+    },
+    "care": {
+      "gene": "CFTR",
+      "items": [],
+      "status": "not available",
+      "reason": "No public care guideline with verified reuse terms and exact source claims has been supplied for this gene. No care plan is inferred from a ClinVar entry.",
+      "questions": [
+        "Which guidance applies to the actual clinical findings?",
+        "What information is needed before discussing monitoring?",
+        "Which public sources can the clinical team explain?"
+      ],
+      "fetchedAt": "2026-12-04"
+    },
+    "evidence": {
+      "gene": "CFTR",
+      "papers": [],
+      "status": "not available",
+      "reason": "No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.",
+      "fetchedAt": "2026-12-04"
+    },
+    "consequences": [
+      "missense variant"
+    ],
+    "proteinRegion": null,
+    "sequenceContext": null,
+    "hpo": {
+      "status": "not available",
+      "reason": "Gene-linked HPO terms with verified reuse terms are not available. No patient symptoms are supplied, so no match count is computed."
+    }
+  }
+}

@@ -1,8 +1,11 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type profileShape from "@/lib/genepath/profiles/result_A.json";
 import { familyReleased, type ReviewApproval } from "@/lib/genepath/profile-rules";
+import library from "@/lib/genepath/samples.json";
+import type { GeneStory } from "@/lib/genepath/story-types";
 type BaseVariant = (typeof profileShape.variants)[number];
 export type Profile = Omit<typeof profileShape, "variants" | "selection"> & {
+  story?: GeneStory;
   selection: Omit<typeof profileShape.selection, "missing" | "accession"> & {
     missing: string | null;
     accession: string | null;
@@ -18,16 +21,12 @@ export type Profile = Omit<typeof profileShape, "variants" | "selection"> & {
   >;
 };
 export type CaseId = "A" | "B" | "C" | "D";
-const loaders = {
-  A: () => import("@/lib/genepath/profiles/result_A.json"),
-  B: () => import("@/lib/genepath/profiles/result_B.json"),
-  C: () => import("@/lib/genepath/profiles/result_C.json"),
-  D: () => import("@/lib/genepath/profiles/result_D.json"),
-};
 const Context = createContext<{
   caseId: CaseId;
   profile: Profile | null;
   select: (id: CaseId) => void;
+  selectSample: (accession: string) => void;
+  error: string | null;
   approval: ReviewApproval | null;
   approve: () => void;
   revoke: () => void;
@@ -35,35 +34,58 @@ const Context = createContext<{
   caseId: "A",
   profile: null,
   select: () => {},
+  selectSample: () => {},
+  error: null,
   approval: null,
   approve: () => {},
   revoke: () => {},
 });
 export function ProfileProvider({ children }: { children: ReactNode }) {
   const [caseId, setCaseId] = useState<CaseId>("A");
+  const [accession, setAccession] = useState(library.samples[0]?.accession ?? "");
+  const [error, setError] = useState<string | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [approval, setApproval] = useState<ReviewApproval | null>(null);
   useEffect(() => {
-    let current = true;
-    loaders[caseId]().then((mod) => {
-      if (current) setProfile(mod.default);
-    });
+    const controller = new AbortController();
+    setProfile(null);
+    setApproval(null);
+    setError(null);
+    fetch(`/data/runs/${encodeURIComponent(accession)}.json`, { signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok) throw new Error("The selected sample run is not available.");
+        const result: Profile = await response.json();
+        if (result.accession !== accession) throw new Error("The sample run does not match this accession.");
+        if (!controller.signal.aborted) setProfile(result);
+      })
+      .catch((cause: unknown) => {
+        if (!controller.signal.aborted)
+          setError(cause instanceof Error ? cause.message : "Sample run not available.");
+      });
     return () => {
-      current = false;
+      controller.abort();
     };
-  }, [caseId]);
+  }, [accession]);
+  function selectSample(next: string) {
+    const sample = library.samples.find((item) => item.accession === next);
+    if (!sample || next === accession) return;
+    setProfile(null);
+    setApproval(null);
+    setError(null);
+    setCaseId(sample.caseId as CaseId);
+    setAccession(next);
+  }
   return (
     <Context.Provider
       value={{
         caseId,
         profile,
+        error,
+        selectSample,
         approval,
         select: (id) => {
-          if (id !== caseId) {
-            setProfile(null);
-            setApproval(null);
-            setCaseId(id);
-          }
+          const sample = library.samples.find((item) => item.caseId === id);
+          if (sample) selectSample(sample.accession);
         },
         approve: () => {
           if (profile)

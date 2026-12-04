@@ -1,0 +1,18 @@
+{
+  "db_type": "core",
+  "logic_name": "ensembl_havana_gene_homo_sapiens",
+  "object_type": "Gene",
+  "version": 12,
+  "species": "homo_sapiens",
+  "seq_region_name": "12",
+  "assembly_name": "GRCh38",
+  "display_name": "PAH",
+  "source": "ensembl_havana",
+  "biotype": "protein_coding",
+  "start": 102836889,
+  "canonical_transcript": "ENST00000553106.6",
+  "strand": -1,
+  "id": "ENSG00000171759",
+  "description": "phenylalanine hydroxylase [Source:HGNC Symbol;Acc:HGNC:8582]",
+  "end": 102958410
+}

@@ -1,0 +1,18 @@
+{
+  "object_type": "Gene",
+  "version": 20,
+  "logic_name": "ensembl_havana_gene_homo_sapiens",
+  "db_type": "core",
+  "description": "CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884]",
+  "id": "ENSG00000001626",
+  "end": 117715971,
+  "strand": 1,
+  "source": "ensembl_havana",
+  "biotype": "protein_coding",
+  "canonical_transcript": "ENST00000003084.11",
+  "start": 117287120,
+  "display_name": "CFTR",
+  "assembly_name": "GRCh38",
+  "species": "homo_sapiens",
+  "seq_region_name": "7"
+}

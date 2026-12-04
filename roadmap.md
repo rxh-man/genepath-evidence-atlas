@@ -26,3 +26,13 @@ Qatar Biobank could not be reached. Five institution identities and ten Qatar au
 - [x] Verify accessions, switching, wording, evidence drawers and mobile/desktop layouts.
 
 All four records were selected and their API fields verified on 2026-12-04. ClinVar HTML pages show a browser check in this environment. All final outcomes are not assessed because unsupported frequency criteria were flagged; raw engine uncertainty is retained separately.
+
+## Sample stories addendum
+- [x] Generate a rule-selected public sample library and accession-bound run, care and evidence files.
+- [x] Connect eight story chapters, evidence, clinician review and the locked family explanation.
+- [x] Show all ten recorded stations with skill/version/licence chips and reversible movement.
+- [x] Add a bundled 3D schematic with pointer magnification and reduced-motion still fallback.
+- [x] Verify selection rules, case isolation, review flow and desktop/phone rendering.
+- [x] Display the confirmed Track 1: rare and paediatric disease prominently.
+
+100 actual records (25 per gene) are selected from saved API order. Each has its own measured run; medicine uses explicitly labelled recorded query-cache reads. Source-verified care guidance, variant-specific PubMed papers, HPO terms, neighbouring sequence and affected protein regions remain unavailable. The story and downloadable sample-story report enumerate these gaps without invented biomedical conclusions. Desktop and phone checks confirm gene motion, lens, review release, selection reset and reduced-motion stills. Real-device frame rate and touch feel are not verified. Updates remain in preview until publishing is approved.

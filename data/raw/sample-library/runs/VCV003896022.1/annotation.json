@@ -1,0 +1,7 @@
+{
+  "caseId": "C",
+  "accession": "VCV003896022.1",
+  "status": "Source fields parsed",
+  "decision": "Retain 1 actual source variant entries.",
+  "reason": "variant-annotation does not run on Windows yet. Its CLI was not executed here; source SPDI fields were parsed, not annotated by that skill."
+}

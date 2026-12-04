@@ -18,7 +18,7 @@ import { EvidenceProvider } from "./evidence-drawer";
 import { ProfileProvider, useProfile } from "./profile-context";
 
 const mainLinks = [
-  { to: "/" as const, label: "Overview" },
+  { to: "/samples" as const, label: "Samples" },
   { to: "/agents" as const, label: "Agents" },
   { to: "/run" as const, label: "Walkthrough" },
   { to: "/evidence" as const, label: "Evidence" },
@@ -94,6 +94,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             )}
           </div>
         </header>
+        <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/samples">Public sample library<ArrowUpRight className="size-3" /></Link></div></div>
         <main>{children}</main>
         <footer className="site-footer">
           <div className="container">
@@ -103,6 +104,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 <p>Evidence before conclusions.</p>
               </div>
               <nav className="footer-links" aria-label="Footer navigation">
+                <Link to="/samples">Public samples</Link>
                 <Link to="/agents">Agents</Link>
                 <Link to="/sources">Sources</Link>
                 <Link to="/pitch">The pitch</Link>

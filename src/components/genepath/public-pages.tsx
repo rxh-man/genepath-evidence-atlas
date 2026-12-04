@@ -29,6 +29,8 @@ import {
 import { useProfile, type CaseId, type Profile } from "./profile-context";
 import { FactButton } from "./evidence-drawer";
 import { Helix, Owl } from "./visuals";
+import { AgentFlow } from "./agent-flow";
+import { JourneyNav, CareSection, Claim, ReviewNext } from "./story-shared";
 import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
@@ -59,28 +61,29 @@ function Heading({ title, description }: { title: string; description: string })
   );
 }
 function Loading() {
+  const { error } = useProfile();
   return (
     <div className="container page-content">
-      <p className="data-note">Loading the selected public record.</p>
+      <p className="data-note">{error ?? "Loading the selected public record."}</p>
     </div>
   );
 }
 export function CaseSelector() {
-  const { caseId, select, profile } = useProfile();
+  const { select, profile } = useProfile();
   return (
     <section className="case-selector">
       <div className="case-selector-top">
-        <h2>Choose a public-record profile.</h2>
-        <span className="data-note">ClinVar snapshot · {index[0]?.fetchedAt}</span>
+        <h2>Public-record profiles.</h2>
+        <Link className="text-link" to="/samples">Browse all 100 public samples<ArrowUpRight className="size-3" /></Link>
       </div>
       <div className="case-selector-grid">
         {index.map((c) => (
           <Button
             key={c.caseId}
             variant="outline"
-            className={`case-select-card ${caseId === c.caseId ? "is-selected" : ""}`}
+            className={`case-select-card ${profile?.accession === c.accession ? "is-selected" : ""}`}
             onClick={() => select(c.caseId as CaseId)}
-            aria-pressed={caseId === c.caseId}
+            aria-pressed={profile?.accession === c.accession}
             aria-label={`Case ${c.caseId}: ${c.gene}`}
           >
             <span className="case-letter">{c.caseId}</span>
@@ -307,93 +310,6 @@ export function HomePage() {
     </>
   );
 }
-function DNA({ className = "" }: { className?: string }) {
-  return (
-    <svg className={`variant-dna ${className}`} viewBox="0 0 50 30" aria-hidden="true">
-      <path
-        d="M3 5C15 28 35 2 47 25M3 25C15 2 35 28 47 5"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-      />
-      {[8, 16, 25, 34, 42].map((x) => (
-        <path key={x} d={`M${x} 9v12`} stroke="currentColor" />
-      ))}
-    </svg>
-  );
-}
-const stepIds = ["input", "annotation", "classification", "medicine", "case", "checker", "writer"];
-function Magnifier({ step }: { step: number }) {
-  const { profile: p } = useProfile();
-  const [factCount, setFactCount] = useState(0);
-  useEffect(() => {
-    setFactCount(0);
-    if (step !== 3) return;
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) {
-      setFactCount(3);
-      return;
-    }
-    const timer = setInterval(() => setFactCount((n) => Math.min(3, n + 1)), 350);
-    return () => clearInterval(timer);
-  }, [step, p]);
-  if (!p) return null;
-  const agent = p.runLog.agents.find((a) => a.id === stepIds[step]);
-  return (
-    <div className={`variant-magnifier step-tone-${step}`}>
-      <div className="magnifier-top">
-        <DNA />
-        <span>{agent?.name} reads the public record</span>
-        <Tag>Schematic, not to scale</Tag>
-      </div>
-      {p.variants.length ? (
-        p.variants.map((v) => (
-          <div className="magnifier-record" key={v.id}>
-            <h3>
-              {p.gene} / {v.accession}
-            </h3>
-            <FactButton
-              text={`${p.gene} position ${v.position}; reference ${v.reference}; alternate ${v.alternate}.`}
-              sourceIds={["clinvar-" + p.caseId]}
-            >
-              <span className="sequence-bases">
-                <span>{v.reference ?? "Not available"}</span>
-                <ArrowRight className="size-4" />
-                <span>{v.alternate ?? "Not available"}</span>
-              </span>
-            </FactButton>
-            <p className="data-note">
-              {v.assembly ?? "Assembly not provided"} · chr {v.chromosome ?? "?"} · position{" "}
-              {v.position ?? "not provided"} · ClinVar, {v.fetchedAt}
-            </p>
-            {step === 2 && (
-              <div className="magnifier-rule">
-                <h4>Rule applied to this variant</h4>
-                <p>{agent?.why[0]?.rule}</p>
-                <FactButton
-                  text={v.agentReason ?? "No engine call: explicit position or bases missing."}
-                  record={`result_${p.caseId}.json`}
-                />
-              </div>
-            )}
-            {step === 3 && (
-              <div className="medicine-facts">
-                {v.medicine.facts.slice(0, factCount).map((f) => (
-                  <div className="medicine-fact medicine-appears" key={f.label}>
-                    <FactButton text={f.label + ": " + f.value} />
-                  </div>
-                ))}
-                <p className="data-note">Medicine access in Qatar: NOT VERIFIED</p>
-              </div>
-            )}
-          </div>
-        ))
-      ) : (
-        <p>No qualifying variant entry. {p.selection.missing}</p>
-      )}
-    </div>
-  );
-}
 function Replay() {
   const { profile: p } = useProfile();
   const [position, setPosition] = useState(0);
@@ -473,111 +389,30 @@ function Replay() {
 }
 export function WalkthroughPage() {
   const { profile: p } = useProfile();
-  const [step, setStep] = useState(0);
-  const [previous, setPrevious] = useState(0);
-  useEffect(() => {
-    setStep(0);
-    setPrevious(0);
-  }, [p]);
-  function change(n: number) {
-    setPrevious(step);
-    setStep(n);
-  }
-  const agent = p?.runLog.agents.find((a) => a.id === stepIds[step]);
-  return (
-    <>
-      <Heading
-        title="Follow the public record."
-        description="Choose a profile and watch its real variant move through the recorded steps. Source assertions and agent outcomes remain distinct."
-      />
-      <div className="container page-content">
-        <CaseSelector />
-        {!p ? (
-          <Loading />
-        ) : (
-          <>
-            <Replay />
-            <div className="variant-step-track">
-              {stepIds.map((id, i) => (
-                <Button
-                  key={id}
-                  variant="ghost"
-                  className={step === i ? "selected" : ""}
-                  onClick={() => change(i)}
-                  aria-label={`Step ${i + 1}: ${p.runLog.agents.find((a) => a.id === id)?.name}`}
-                >
-                  <span>{i + 1}</span>
-                  {p.runLog.agents.find((a) => a.id === id)?.name}
-                </Button>
-              ))}
-              <div
-                key={`${p.caseId}-${previous}-${step}`}
-                className={`travelling-variant travel-from-${previous} travel-to-${step}`}
-              >
-                <DNA />
-              </div>
-            </div>
-            <Magnifier step={step} />
-            <section className="flow-detail mt-8">
-              <div className="flex justify-between gap-4">
-                <h2>{agent?.name}</h2>
-                <Tag>{agent?.status}</Tag>
-              </div>
-              <p>{agent?.role}</p>
-              <div className="detail-row">
-                <h3>Received / produced</h3>
-                <p className="font-mono">
-                  {agent?.received.join(", ")} → {agent?.produced.join(", ")}
-                </p>
-              </div>
-              <div className="detail-row">
-                <h3>Decision and reason</h3>
-                {agent?.why.map((w, i) => (
-                  <div key={i}>
-                    <FactButton text={w.decision} record={`result_${p.caseId}.json`} />
-                    <p>{w.reason}</p>
-                  </div>
-                ))}
-              </div>
-              <div className="flex justify-between mt-6">
-                <Button variant="outline" disabled={step === 0} onClick={() => change(step - 1)}>
-                  Previous
-                </Button>
-                {step < 6 ? (
-                  <Button onClick={() => change(step + 1)}>
-                    Next step
-                    <ArrowRight />
-                  </Button>
-                ) : (
-                  <Button asChild>
-                    <Link to="/clinician">
-                      Review this case
-                      <ArrowRight />
-                    </Link>
-                  </Button>
-                )}
-              </div>
-            </section>
-          </>
-        )}
-      </div>
-    </>
-  );
+  return <>
+    <Heading title="From record to review." description="Follow the recorded handoffs for this public sample, then review the evidence before opening its family explanation." />
+    <div className="container page-content">
+      {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow />
+        <details className="recorded-console-details"><summary>Full recorded console</summary><Replay /></details>
+        <ReviewNext />
+      </>}
+    </div>
+  </>;
 }
 export function EvidencePage() {
   const { profile: p } = useProfile();
   return (
     <>
       <Heading
-        title="Evidence, without the guesswork."
-        description="The public record's classification is shown as a source assertion, alongside the separate agent outcome and all remaining gaps."
+        title="What the evidence actually says."
+        description="The source statement, the agent check and the missing evidence are three different things. This view keeps them apart."
       />
       <div className="container page-content">
-        <CaseSelector />
         {!p ? (
           <Loading />
         ) : (
           <>
+            <JourneyNav />
             <ProfileNotice />
             <RecordFacts />
             {p.variants.map((v) => (
@@ -599,7 +434,7 @@ export function EvidencePage() {
                     text={`ClinVar reports ${v.sourceClassification} for ${v.accession}.`}
                     sourceIds={["clinvar-" + p.caseId]}
                   />
-                  <h3>Agent outcome / {v.agentOutcome}</h3>
+                  <h3>Independent agent check / {v.agentOutcome}</h3>
                   <p>
                     {v.agentReason ??
                       "No engine call: explicit variant bases or positions are missing."}
@@ -637,6 +472,7 @@ export function EvidencePage() {
               </article>
             ))}
             {p.selection.missing && <p>{p.selection.missing}</p>}
+            <ReviewNext />
           </>
         )}
       </div>
@@ -647,198 +483,49 @@ export function ClinicianPage() {
   const { profile: p, unlocked, approve, revoke } = useProfile();
   const [dialog, setDialog] = useState(false);
   useEffect(() => setDialog(false), [p]);
-  return (
-    <>
-      <Heading
-        title="The gaps come first."
-        description="Review the selected public-record profile, its source classification and the limits of the agent result before sharing the family view."
-      />
-      <div className="container page-content">
-        <CaseSelector />
-        {!p ? (
-          <Loading />
-        ) : (
-          <>
-            <ProfileNotice />
-            <RecordFacts />
-            <div className="clinician-summary">
-              <div>
-                <h2 className="text-xl">
-                  Case {p.caseId} / {p.gene}
-                </h2>
-                <p>{p.outcome}. No patient genotype, read counts or symptoms provided.</p>
-              </div>
-              <div className="signoff-action">
-                {unlocked ? (
-                  <>
-                    <Tag>Review recorded for this case</Tag>
-                    <Button asChild>
-                      <Link to="/family">
-                        Family view
-                        <ArrowRight />
-                      </Link>
-                    </Button>
-                    <Button
-                      variant="outline"
-                      size="icon"
-                      aria-label="Reset sign-off"
-                      onClick={revoke}
-                    >
-                      <RotateCcw />
-                    </Button>
-                  </>
-                ) : (
-                  <Button onClick={() => setDialog(true)}>
-                    <FileCheck2 />
-                    Sign off this profile
-                  </Button>
-                )}
-              </div>
-            </div>
-            {p.variants.map((v) => (
-              <article key={v.id} className="variant-row">
-                <span className="rank-number">↳</span>
-                <div className="variant-identity">
-                  <h2>{v.gene}</h2>
-                  <Tag>{v.agentOutcome}</Tag>
-                  <a
-                    href={v.url ?? "#"}
-                    className="text-link mt-3"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    {v.accession}
-                  </a>
-                </div>
-                <div className="variant-detail">
-                  <p>
-                    <strong>Ranked here because:</strong> this is an actual entry from the first
-                    qualifying record, with evidence gaps retained.
-                  </p>
-                  <p>
-                    <strong>Not ranked higher because:</strong> no patient symptoms or independent
-                    complete evidence set is supplied.
-                  </p>
-                  <p>
-                    {v.agentReason ??
-                      "No complete explicit sequence representation for an engine call."}
-                  </p>
-                  <p>{v.symptomNote}</p>
-                  <Link className="text-link mt-3" to="/evidence">
-                    Evidence trail
-                    <ArrowUpRight className="size-3" />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </>
-        )}
-      </div>
-      <Dialog open={dialog} onOpenChange={setDialog}>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>Review case {p?.caseId}?</DialogTitle>
-            <DialogDescription>
-              This is a constructed clinician review of a public-record profile, not approval of a
-              real patient's test.
-            </DialogDescription>
-          </DialogHeader>
-          <p className="text-sm text-muted-foreground leading-7">
-            The source classification remains separate from the agent outcome. Missing patient
-            evidence and medicine facts stay visible. Switching cases resets this review.
-          </p>
-          <DialogFooter>
-            <Button variant="outline" onClick={() => setDialog(false)}>
-              Cancel
-            </Button>
-            <Button
-              onClick={() => {
-                approve();
-                setDialog(false);
-              }}
-            >
-              <Check />
-              Confirm profile review
-            </Button>
-          </DialogFooter>
-        </DialogContent>
-      </Dialog>
-    </>
-  );
+  return <>
+    <Heading title="Review before sharing." description="Read the source statement, inspect the agent's limits and check available guidance. The family explanation stays locked until this profile is reviewed." />
+    <div className="container page-content">
+      {!p ? <Loading /> : <>
+        <JourneyNav /><ProfileNotice />
+        <div className="review-overview"><div><div className="eyebrow">Selected public record</div><h2>{p.gene} · {p.accession}</h2><p>{p.condition}</p></div><Tag warning>{p.outcome}</Tag></div>
+        <RecordFacts />
+        <section className="clinical-review-section"><h2>What the source says</h2>
+          <Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={["clinvar-" + p.caseId]} />
+          <Claim text={`The condition field in ${p.accession} is ${p.condition}.`} sourceIds={["clinvar-" + p.caseId]} />
+          <p>A source classification is not a new clinical conclusion about a person.</p>
+        </section>
+        <section className="clinical-review-section"><h2>What the agents could not conclude</h2>
+          {p.variants.map((variant) => <div key={variant.id}><Claim text={variant.agentReason ?? "Explicit bases or position are missing; no engine call was made."} record={`data/runs/${p.accession}.json`} /></div>)}
+          <ul>{p.limitations.map((limit) => <li key={limit}>{limit}</li>)}</ul>
+          <Button variant="outline" asChild><Link to="/evidence">Inspect the evidence<ArrowUpRight /></Link></Button>
+        </section>
+        <CareSection />
+        <section className="review-release"><div><div className="eyebrow">Human review only</div><h2>{unlocked ? "Profile review recorded." : "The family explanation is locked."}</h2><p>This only releases a constructed public-record explanation. It is not approval of a real person's test or care plan.</p></div>
+          <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset sign-off" onClick={revoke}><RotateCcw /></Button></> : <Button onClick={() => setDialog(true)}><FileCheck2 />Sign off this profile</Button>}</div>
+        </section>
+      </>}
+    </div>
+    <Dialog open={dialog} onOpenChange={setDialog}><DialogContent><DialogHeader><DialogTitle>Review {p?.gene} · {p?.accession}?</DialogTitle><DialogDescription>This is a constructed clinician review of a public-record profile, not approval of a real patient's test.</DialogDescription></DialogHeader><p className="text-sm text-muted-foreground leading-7">The source classification remains separate from the agent outcome. Missing patient evidence and medicine facts stay visible. Choosing another sample resets this review. It is held only during this browser session.</p><DialogFooter><Button variant="outline" onClick={() => setDialog(false)}>Cancel</Button><Button onClick={() => { approve(); setDialog(false); }}><Check />Confirm profile review</Button></DialogFooter></DialogContent></Dialog>
+  </>;
 }
 export function FamilyPage() {
   const { profile: p, unlocked } = useProfile();
-  return (
-    <>
-      <Heading
-        title="A clearer story, together."
-        description="A short account of the selected public record, reviewed before sharing."
-      />
-      <div className="container page-content">
-        <CaseSelector />
-        <div className="family-header-owl">
-          <Owl />
-          <span className="data-note">
-            Ollie looked at the evidence. Here is what it shows and what it cannot show yet.
-          </span>
-        </div>
-        {!p ? (
-          <Loading />
-        ) : !unlocked ? (
-          <div className="family-lock">
-            <div className="lock-orbit">
-              <LockKeyhole />
-            </div>
-            <h2>Your results are being reviewed by your clinical team.</h2>
-            <p>
-              Case {p.caseId} is a public-record profile, not a real patient. Its family story stays
-              locked until this case has a constructed clinician review.
-            </p>
-            <Button asChild>
-              <Link to="/clinician">
-                View the clinical review
-                <ArrowRight />
-              </Link>
-            </Button>
-          </div>
-        ) : (
-          <div className="family-story unlock-animation">
-            <div className="notice">
-              <LockKeyholeOpen className="size-4" />
-              Review recorded for case {p.caseId}. No real patient data.
-            </div>
-            {[
-              { title: "What we looked at", text: p.family.looked },
-              { title: "What we found", text: p.family.found },
-              { title: "What we still don't know", text: p.family.unknown },
-            ].map((s, i) => (
-              <section className="family-section" key={s.title}>
-                <span className="rank-number">0{i + 1}</span>
-                <div>
-                  <h2>{s.title}</h2>
-                  <p>{s.text}</p>
-                </div>
-              </section>
-            ))}
-            <section className="family-section">
-              <span className="rank-number">04</span>
-              <div>
-                <h2>Questions for the clinic</h2>
-                <ul>
-                  {p.family.questions.map((q) => (
-                    <li key={q}>{q}</li>
-                  ))}
-                </ul>
-              </div>
-            </section>
-            <p className="data-note mt-5">
-              Reading grade not assessed for this public-record story.
-            </p>
-          </div>
-        )}
-      </div>
-    </>
-  );
+  return <>
+    <Heading title="A story to discuss together." description="A plain-language explanation of this public genetic record, with clear limits and questions for the clinical team." />
+    <div className="container page-content">
+      {p && <JourneyNav />}
+      <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
+      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits review.</h2><p>{p.gene} · {p.accession} is not a real patient's result. A constructed clinician review must be recorded for this sample before its family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+        <div className="notice"><LockKeyholeOpen className="size-4" />Review recorded for {p.gene} · {p.accession}. No real patient data.</div>
+        <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>{p.family.looked}</p></div></section>
+        <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={["clinvar-" + p.caseId]} /><p>This wording comes from the public record. It does not say what the change means for a particular person.</p></div></section>
+        <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>{p.family.unknown}</p><p>The agents' outcome is {p.outcome}. That does not change the source's classification; it means this separate check is incomplete.</p></div></section>
+        <CareSection family />
+        <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>
+      </div>}
+    </div>
+  </>;
 }
 function HandoffGraph() {
   const { profile: p } = useProfile();
@@ -916,6 +603,7 @@ export function AgentsPage() {
               These agents follow fixed rules and tools. No language model decides anything in this
               build.
             </div>
+            <AgentFlow />
             <div className="agents-intro">
               <div>
                 <h2>Files move. Evidence stays attached.</h2>
@@ -1111,7 +799,7 @@ export function PublicDataPage() {
                       <td>
                         {r.reviewStatus} · {r.reviewStars} stars
                       </td>
-                      <td>{r.qualifies ? "First qualifying record" : "Excluded"}</td>
+                      <td>{r.qualifies ? "Qualifying record" : "Excluded"}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -1139,7 +827,7 @@ export function CasesPage() {
         {p && (
           <>
             <RecordFacts />
-            <Magnifier step={0} />
+            <JourneyNav />
             <section className="mt-9">
               <h2 className="text-2xl font-medium mb-4">Why these genes?</h2>
               <p className="text-sm text-muted-foreground leading-8">
@@ -1348,7 +1036,7 @@ export function DownloadsPage() {
     <>
       <Heading
         title="Take the evidence with you."
-        description="Independent result files for all four public-record profiles, containing source fields, agent logs and exact-claim evidence."
+        description="The selected sample's independent result file, containing source fields, agent logs and exact-claim evidence."
       />
       <div className="container page-content">
         <CaseSelector />
@@ -1357,13 +1045,13 @@ export function DownloadsPage() {
             <ProfileNotice />
             <div className="download-row">
               <div>
-                <h2 className="font-mono">result_{p.caseId}.json</h2>
+                <h2 className="font-mono">{p.accession}.json</h2>
                 <p className="data-note">
                   Selected profile {p.gene} · {p.accession} · {p.createdAt}
                 </p>
               </div>
               <Button asChild variant="outline">
-                <a download href={`/downloads/profiles/result_${p.caseId}.json`}>
+                <a download href={`/data/runs/${p.accession}.json`}>
                   <Download />
                   Selected result
                 </a>
@@ -1392,6 +1080,7 @@ export function DownloadsPage() {
             </Button>
           </div>
         ))}
+        <div className="download-row"><div><h2>Sample story report</h2><p className="data-note">100 records, station skills and unavailable chapters by accession.</p></div><Button asChild variant="outline"><a href="/downloads/sample-story-report.json" download><Download />Story report</a></Button></div>
         <div className="download-row">
           <div>
             <h2>Challenge report</h2>

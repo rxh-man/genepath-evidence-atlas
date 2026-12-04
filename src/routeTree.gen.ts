@@ -20,8 +20,10 @@ import { Route as EvidenceDataRouteImport } from './routes/evidence-data'
 import { Route as FamilyRouteImport } from './routes/family'
 import { Route as PitchRouteImport } from './routes/pitch'
 import { Route as RunRouteImport } from './routes/run'
+import { Route as SamplesRouteImport } from './routes/samples'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as SamplesAccessionRouteImport } from './routes/samples_.$accession'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -78,6 +80,11 @@ const RunRoute = RunRouteImport.update({
   path: '/run',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SamplesRoute = SamplesRouteImport.update({
+  id: '/samples',
+  path: '/samples',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SkillsRoute = SkillsRouteImport.update({
   id: '/skills',
   path: '/skills',
@@ -86,6 +93,11 @@ const SkillsRoute = SkillsRouteImport.update({
 const SourcesRoute = SourcesRouteImport.update({
   id: '/sources',
   path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SamplesAccessionRoute = SamplesAccessionRouteImport.update({
+  id: '/samples_/$accession',
+  path: '/samples/$accession',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -101,8 +113,10 @@ export interface FileRoutesByFullPath {
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
+  '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/samples/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -116,8 +130,10 @@ export interface FileRoutesByTo {
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
+  '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/samples/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -132,8 +148,10 @@ export interface FileRoutesById {
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
   '/run': typeof RunRoute
+  '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
+  '/samples_/$accession': typeof SamplesAccessionRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -149,8 +167,10 @@ export interface FileRouteTypes {
     | '/family'
     | '/pitch'
     | '/run'
+    | '/samples'
     | '/skills'
     | '/sources'
+    | '/samples/$accession'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -164,8 +184,10 @@ export interface FileRouteTypes {
     | '/family'
     | '/pitch'
     | '/run'
+    | '/samples'
     | '/skills'
     | '/sources'
+    | '/samples/$accession'
   id:
     | '__root__'
     | '/'
@@ -179,8 +201,10 @@ export interface FileRouteTypes {
     | '/family'
     | '/pitch'
     | '/run'
+    | '/samples'
     | '/skills'
     | '/sources'
+    | '/samples_/$accession'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -195,8 +219,10 @@ export interface RootRouteChildren {
   FamilyRoute: typeof FamilyRoute
   PitchRoute: typeof PitchRoute
   RunRoute: typeof RunRoute
+  SamplesRoute: typeof SamplesRoute
   SkillsRoute: typeof SkillsRoute
   SourcesRoute: typeof SourcesRoute
+  SamplesAccessionRoute: typeof SamplesAccessionRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -278,6 +304,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RunRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/samples': {
+      id: '/samples'
+      path: '/samples'
+      fullPath: '/samples'
+      preLoaderRoute: typeof SamplesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/skills': {
       id: '/skills'
       path: '/skills'
@@ -290,6 +323,13 @@ declare module '@tanstack/react-router' {
       path: '/sources'
       fullPath: '/sources'
       preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/samples_/$accession': {
+      id: '/samples_/$accession'
+      path: '/samples/$accession'
+      fullPath: '/samples/$accession'
+      preLoaderRoute: typeof SamplesAccessionRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -307,8 +347,10 @@ const rootRouteChildren: RootRouteChildren = {
   FamilyRoute: FamilyRoute,
   PitchRoute: PitchRoute,
   RunRoute: RunRoute,
+  SamplesRoute: SamplesRoute,
   SkillsRoute: SkillsRoute,
   SourcesRoute: SourcesRoute,
+  SamplesAccessionRoute: SamplesAccessionRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

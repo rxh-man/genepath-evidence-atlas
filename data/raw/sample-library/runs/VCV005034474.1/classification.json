@@ -1,0 +1,7 @@
+{
+  "caseId": "A",
+  "accession": "VCV005034474.1",
+  "status": "Engine executed",
+  "decision": "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged.",
+  "reason": "Pinned acmg classification engine executed where explicit bases permit it. Source assertions remain separate."
+}

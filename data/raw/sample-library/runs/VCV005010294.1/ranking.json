@@ -1,0 +1,7 @@
+{
+  "caseId": "B",
+  "accession": "VCV005010294.1",
+  "status": "Recorded",
+  "decision": "Retain source variant order; no patient match or clinical ranking is computed.",
+  "reason": "No patient profile has been supplied."
+}

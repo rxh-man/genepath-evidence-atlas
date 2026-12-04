@@ -44,3 +44,6 @@ use the editor.
 - Use a shared evidence drawer for report facts and a stable Qatar-first source ordering; institution identity does not verify biomedical or event claims.
 
 - Apply ClinVar API returned order with exact gene membership and review-status star mapping before selecting the first qualifying record; never reinterpret missing criteria as a review star.
+- Build the public library offline from saved API order and serve accession-keyed run summaries; abort stale loads and clear review approval whenever the selected accession changes to prevent mixed evidence.
+- Keep story, evidence, clinician and family views on the same selected run; source-linked care is rendered before human release and only after release in the family view.
+- Mount the bundled 3D schematic only in client-rendered story routes with lazy imports and a vector still fallback, so WebGL never enters SSR and reduced motion has no rotating scene.

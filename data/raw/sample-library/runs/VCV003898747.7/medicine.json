@@ -1,0 +1,7 @@
+{
+  "caseId": "C",
+  "accession": "VCV003898747.7",
+  "status": "Recorded cache read",
+  "decision": "The gene-only ClinPGx response is available; the three allele-specific medicine facts remain Not yet verified.",
+  "reason": "A measured read of a previously executed gene query, not a new clinpgx CLI execution. Qatar access is NOT VERIFIED."
+}

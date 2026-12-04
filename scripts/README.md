@@ -7,7 +7,12 @@ Python 3.10+ with requests and beautifulsoup4. No private credentials or patient
 3. Run `python3 scripts/check_public_profile.py public/downloads/profiles/result_A.json` for an independent single-file check. Repeat for B, C and D.
 4. Run `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_public_profile.py'`.
 
-The current website dynamically loads only the selected result file. Case changes clear the loaded record and constructed review state. Source classifications remain distinct from engine outcomes.
+The current website dynamically loads only the selected accession's run file. Sample changes clear the loaded record and constructed review state. Source classifications remain distinct from engine outcomes.
+
+5. Run `PYTHONDONTWRITEBYTECODE=1 python3 scripts/build_sample_library.py` to select the first 25 qualifying records per gene from the saved API order and produce `data/samples.json`, accession-keyed `data/runs/`, and gene-keyed care/evidence files. The frontend serves processed copies in `public/data/`; raw snapshots and measured handoff files stay under `data/raw/sample-library/`.
+6. Run `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_sample_library.py'` and the GENEPATH Vitest tests.
+
+Each sample executes the pinned classification engine where explicit source bases permit it. Medicine timings represent reads of the previously executed gene-only ClinPGx query, not new CLI runs. Care guidance, variant-matched papers and HPO symptoms remain unavailable until source/usage verification is supplied. The site displays these absences rather than generating biomedical assertions. All eight chapters are accession-bound.
 
 ClawBio is pinned to bc233d45ab09613663dc57f10ba341e20bbbea56; its MIT licence is retained. Full variant-annotation is not executed. The pinned classification engine treats a missing frequency as PM2; GENEPATH flags this unsupported evidence and withholds assessment rather than declaring an absence or frequency. Engine output is retained for inspection, not reshaped.
 

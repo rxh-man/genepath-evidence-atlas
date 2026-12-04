@@ -1,0 +1,7 @@
+{
+  "caseId": "D",
+  "accession": "VCV005035407.1",
+  "status": "Recorded",
+  "decision": "Retain VCV005035407.1, qualifying record 24 for DMD.",
+  "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+}

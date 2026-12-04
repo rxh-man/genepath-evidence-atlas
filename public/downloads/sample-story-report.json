@@ -1,0 +1,1472 @@
+{
+  "previewUrl": "https://id-preview--3c295db8-fdaf-4d5c-9f44-97c125f4a830.lovable.app/samples",
+  "publishedUrl": "https://genepath-evidence-atlas.lovable.app",
+  "publicationStatus": "These changes are in preview; not yet published.",
+  "track": "Track 1: rare and paediatric disease",
+  "sampleCount": 100,
+  "generatedAt": "2026-12-04",
+  "stations": [
+    {
+      "station": "Orchestrator",
+      "skill": "No ClawBio skill: GENEPATH orchestrator",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Input",
+      "skill": "No ClawBio skill: GENEPATH input",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Annotation",
+      "skill": "variant-annotation",
+      "version": "0.1.0, pinned bc233d4",
+      "licence": "MIT"
+    },
+    {
+      "station": "Classification",
+      "skill": "clinical-variant-reporter (command acmg)",
+      "version": "0.1.0, pinned bc233d4",
+      "licence": "MIT"
+    },
+    {
+      "station": "Medicine",
+      "skill": "clinpgx",
+      "version": "0.1.0, pinned bc233d4",
+      "licence": "MIT"
+    },
+    {
+      "station": "Case",
+      "skill": "No ClawBio skill: GENEPATH case",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Ranking",
+      "skill": "No ClawBio skill: GENEPATH ranking",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Checker",
+      "skill": "No ClawBio skill: GENEPATH checker",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Writer",
+      "skill": "No ClawBio skill: GENEPATH writer",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    },
+    {
+      "station": "Sign-off",
+      "skill": "No ClawBio skill: GENEPATH sign-off",
+      "version": "GENEPATH 3.0",
+      "licence": "No ClawBio skill"
+    }
+  ],
+  "sampleAvailability": [
+    {
+      "accession": "VCV005039830.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034490.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034488.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034487.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034486.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034485.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034484.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034483.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034481.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034480.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034479.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034478.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034477.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034476.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034475.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034474.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034473.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034471.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034470.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034469.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034468.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034467.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034466.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034465.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005034464.1",
+      "gene": "CFTR",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005042834.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005042833.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005041851.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005019627.2",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005016062.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005016061.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005016045.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005014657.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005014236.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005013018.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005012482.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005012446.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005012435.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005012049.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005011545.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005010294.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005005027.2",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005005026.2",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005005024.2",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005004895.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005004877.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005004796.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005003807.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005003736.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005003556.1",
+      "gene": "PAH",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005038473.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005020564.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV004682302.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV004536116.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV004075817.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003898747.7",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003897011.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003896388.2",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003896095.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003896022.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571980.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571591.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571588.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571502.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571501.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003571473.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003446379.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003376793.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003339588.2",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003338105.2",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003239717.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003239716.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003239715.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003239714.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV003239713.1",
+      "gene": "SMN1",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005043104.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005043103.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005041638.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005041561.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005041560.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005041312.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005040764.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005040317.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005040089.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005040013.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005039687.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005039397.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005038449.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005037900.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005037875.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005037874.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005037849.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035414.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035413.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035412.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035411.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035410.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035408.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035407.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    },
+    {
+      "accession": "VCV005035406.1",
+      "gene": "DMD",
+      "notAvailable": [
+        "Chapter 3: neighbouring sequence and affected protein region",
+        "Chapter 4: verified HPO symptoms and patient match",
+        "Chapter 7: source-verified care guidance",
+        "Chapter 8: variant-matched PubMed papers"
+      ],
+      "notYetVerified": [
+        "Chapter 5: recorded decisions are execution facts, not verified biomedical conclusions",
+        "Chapter 6: CPIC pair, named allele, variant label and Qatar access"
+      ]
+    }
+  ]
+}

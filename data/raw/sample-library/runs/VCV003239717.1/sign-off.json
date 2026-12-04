@@ -1,0 +1,7 @@
+{
+  "caseId": "C",
+  "accession": "VCV003239717.1",
+  "status": "Awaiting human review",
+  "decision": "Keep this run locked until a human records a constructed profile review.",
+  "reason": "Measured time is gate preparation, not a completed clinician review."
+}

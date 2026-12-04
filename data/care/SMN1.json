@@ -1,0 +1,12 @@
+{
+  "gene": "SMN1",
+  "items": [],
+  "status": "not available",
+  "reason": "No public care guideline with verified reuse terms and exact source claims has been supplied for this gene. No care plan is inferred from a ClinVar entry.",
+  "questions": [
+    "Which guidance applies to the actual clinical findings?",
+    "What information is needed before discussing monitoring?",
+    "Which public sources can the clinical team explain?"
+  ],
+  "fetchedAt": "2026-12-04"
+}
