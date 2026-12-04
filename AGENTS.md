@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,13 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Keep the public demo frontend-only with an in-memory, run-bound fictional approval; no personal data is collected or persisted.
+- Generate the static result and source register with the offline Python pipeline; every report consumes the same checked snapshot to prevent divergent claims.
+- Pin vendored ClawBio code and retain its MIT licence; distinguish classification-engine execution from the deferred annotation CLI so execution claims stay accurate.
+- Store raw fetched snapshots under data/raw and serve only processed public summaries; unverified usage terms withhold biomedical assertions.
+- Define visual styling and motion in src/styles.css with semantic tokens; reusable report controls use the existing design-system buttons.

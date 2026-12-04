@@ -1,0 +1,7 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR&retmode=json&retmax=12&sort=pub_date",
+  "fetchedAt": "2026-12-04",
+  "status": "fetched",
+  "httpStatus": 200,
+  "resolvedUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR&retmode=json&retmax=12&sort=pub_date"
+}

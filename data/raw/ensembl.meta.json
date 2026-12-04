@@ -1,0 +1,7 @@
+{
+  "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json",
+  "fetchedAt": "2026-12-04",
+  "status": "fetched",
+  "httpStatus": 200,
+  "resolvedUrl": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json"
+}

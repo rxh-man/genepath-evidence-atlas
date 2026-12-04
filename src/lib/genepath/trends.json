@@ -1,0 +1,92 @@
+[
+  {
+    "allele": "F508del",
+    "series": [
+      {
+        "year": 2021,
+        "count": 133,
+        "query": "CFTR AND F508del AND 2021[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2021%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2022,
+        "count": 134,
+        "query": "CFTR AND F508del AND 2022[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2022%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2023,
+        "count": 111,
+        "query": "CFTR AND F508del AND 2023[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2023%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2024,
+        "count": 111,
+        "query": "CFTR AND F508del AND 2024[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2024%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2025,
+        "count": 124,
+        "query": "CFTR AND F508del AND 2025[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2025%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2026,
+        "count": 107,
+        "query": "CFTR AND F508del AND 2026[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+F508del+AND+2026%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      }
+    ],
+    "source": "PubMed E-utilities",
+    "fetchedAt": "2026-12-04",
+    "license": "NCBI public metadata policy; paper text not copied",
+    "note": "Counts of query matches. Current-year count is partial. Query variants are not attached to the fictional sample."
+  },
+  {
+    "allele": "G551D",
+    "series": [
+      {
+        "year": 2021,
+        "count": 16,
+        "query": "CFTR AND G551D AND 2021[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2021%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2022,
+        "count": 10,
+        "query": "CFTR AND G551D AND 2022[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2022%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2023,
+        "count": 9,
+        "query": "CFTR AND G551D AND 2023[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2023%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2024,
+        "count": 11,
+        "query": "CFTR AND G551D AND 2024[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2024%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2025,
+        "count": 10,
+        "query": "CFTR AND G551D AND 2025[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2025%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      },
+      {
+        "year": 2026,
+        "count": 10,
+        "query": "CFTR AND G551D AND 2026[Date - Publication]",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2026%5BDate+-+Publication%5D&retmode=json&retmax=0"
+      }
+    ],
+    "source": "PubMed E-utilities",
+    "fetchedAt": "2026-12-04",
+    "license": "NCBI public metadata policy; paper text not copied",
+    "note": "Counts of query matches. Current-year count is partial. Query variants are not attached to the fictional sample."
+  }
+]

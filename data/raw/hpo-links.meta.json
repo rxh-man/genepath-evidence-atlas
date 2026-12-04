@@ -1,0 +1,8 @@
+{
+  "url": "https://raw.githubusercontent.com/monarch-initiative/hpo-annotation/master/genes_to_phenotype.txt",
+  "fetchedAt": "2026-12-04",
+  "status": "unavailable",
+  "httpStatus": 404,
+  "resolvedUrl": "https://raw.githubusercontent.com/monarch-initiative/hpo-annotation/master/genes_to_phenotype.txt",
+  "reason": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/monarch-initiative/hpo-annotation/master/genes_to_phenotype.txt"
+}

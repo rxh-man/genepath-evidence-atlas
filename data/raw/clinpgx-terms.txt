@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClinPGx</title>
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- favicon should be in the root directory -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#33669a" />
+    <meta name="application-name" content="ClinPGx" />
+    <meta name="apple-mobile-web-app-title" content="ClinPGx"/>
+
+    <meta property="og:site_name" content="ClinPGx" />
+    <meta property="og:publisher" content="https://www.facebook.com/ClinPGx" />
+
+    <!-- for stylesheets from typekit -->
+    <link rel="preconnect" href="//p.typekit.net" />
+    <!-- for fonts from typekit (must specify cross-origin) -->
+    <link rel="preconnect" href="//use.typekit.net" crossorigin />
+    <!-- for api requests (must specify cross-origin) -->
+    <link rel="preconnect" href="//api.clinpgx.org" crossorigin />
+    <!-- for Clerk's scripts and API (loaded with crossorigin="anonymous", so it must specify cross-origin). Clerk
+         starts its chain of requests only after the app renders; connecting now takes DNS, TCP and TLS off that
+         chain, which is what a slow connection otherwise spends most of the 10 s auth timeout on. -->
+    <link rel="preconnect" href="//clerk.clinpgx.org" crossorigin />
+    <!-- the header logo: an <img>, so the browser can fetch it now rather than once the app has rendered the header.
+         It lives in @repo/ui, outside this app, so the path is relative: the build rewrites it to the hashed asset the
+         header uses, but the dev server leaves it as is and it misses there, which costs nothing but a console warning. -->
+    <link rel="preload" as="image" href="/assets/logo-compact-D9phpGK6.svg"  nonce="ca21ca8d66c2f31386b1c6e7385dd70e"/>
+    <link rel="preload" as="style" href="//use.typekit.net/fhh1bra.css" nonce="ca21ca8d66c2f31386b1c6e7385dd70e" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+      <!-- fallback for browsers with JavaScript disabled -->
+      <link rel="stylesheet" type="text/css" href="//use.typekit.net/fhh1bra.css" nonce="ca21ca8d66c2f31386b1c6e7385dd70e" />
+    </noscript>
+
+    <link rel="search" type="application/opensearchdescription+xml" href="/osdd.xml" title="ClinPGx Search" />
+    <meta property="csp-nonce" nonce="ca21ca8d66c2f31386b1c6e7385dd70e">
+    <script type="module" crossorigin src="/assets/main-DXbVapy4.js" nonce="ca21ca8d66c2f31386b1c6e7385dd70e"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-Dtxlu2Rp.css" nonce="ca21ca8d66c2f31386b1c6e7385dd70e">
+  </head>
+  <body>
+    <noscript>
+      <div class="page">
+        <div class="page-content">
+          <div class="container">
+            <div class="error-box island-md static">
+              <h3>Javascript Is Disabled!</h3>
+              <p>
+                ClinPGx requires Javascript.
+              </p>
+              <p>
+                Here are the <a href="https://www.whatismybrowser.com/guides/how-to-enable-javascript/">
+                instructions on how to enable JavaScript in your web browser</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </noscript>
+    <div id="app"></div>
+    <script nonce="ca21ca8d66c2f31386b1c6e7385dd70e">window.__CSP_NONCE__ = 'ca21ca8d66c2f31386b1c6e7385dd70e';</script>
+    <script nonce="ca21ca8d66c2f31386b1c6e7385dd70e">
+      // Sends beacons from screen sizes that scraper fleets report, and from browsers a script is driving
+      // (navigator.webdriver), to a site of their own, so they stay out of this site's numbers but can still be
+      // counted (league-servers' docs/bots.md). Without that site, drops them. umami's server already discards
+      // the user agents isbot() knows, which covers the rest of isAutomatedBrowser() in src/conf/Sentry.ts.
+      // umami calls it as data-before-send, so it has to be on window before u.js loads.
+      window.umamiBeforeSend = function (type, payload) {
+        var scraper = navigator.webdriver || ['800x600', '1200x3000', '1280x1200', '1928x1211'].includes(payload.screen);
+        if (!scraper) return payload;
+        var skipped = '08711d72-9b66-463d-8566-919ecc55fefe';
+        return skipped ? Object.assign({}, payload, {website: skipped}) : false;
+      };
+    </script>
+    <script async src="//api.clinpgx.org/analytics/u.js" data-website-id="2f8a7e92-a277-4a84-8d90-432a01474242" data-before-send="umamiBeforeSend" nonce="ca21ca8d66c2f31386b1c6e7385dd70e"></script>
+  </body>
+</html>

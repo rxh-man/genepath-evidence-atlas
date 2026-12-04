@@ -1,0 +1,1165 @@
+{
+  "skill": "clinpgx",
+  "version": "0.2.0",
+  "completed_at": "2026-12-04T11:45:40.381299+00:00",
+  "input_checksum": "",
+  "datasets": [],
+  "summary": {
+    "genes_queried": 1,
+    "drugs_queried": 1,
+    "annotations_found": 136,
+    "guidelines_found": 2,
+    "labels_found": 18
+  },
+  "data": {
+    "gene_results": [
+      {
+        "symbol": "CFTR",
+        "found": true,
+        "gene": {
+          "symbol": "CFTR",
+          "name": "CF transmembrane conductance regulator",
+          "id": "PA109",
+          "chr": "chr7",
+          "cpic_gene": true,
+          "allele_type": ""
+        },
+        "clinical_annotations": [
+          {
+            "id": "PA166152868",
+            "gene": "",
+            "drug": "cysteamine",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178191",
+            "gene": "",
+            "drug": "lumacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166163369",
+            "gene": "",
+            "drug": "cavosonstat",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178232",
+            "gene": "",
+            "drug": "ivacaftor, tezacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178192",
+            "gene": "",
+            "drug": "lumacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166161190",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166160728",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178099",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178126",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178124",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178113",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178132",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178119",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178220",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166152966",
+            "gene": "",
+            "drug": "curcumin, ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166134643",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "4",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166151961",
+            "gene": "",
+            "drug": "ataluren",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166151962",
+            "gene": "",
+            "drug": "ataluren",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166151963",
+            "gene": "",
+            "drug": "ataluren",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346221",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346241",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346262",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346281",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346301",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178151",
+            "gene": "",
+            "drug": "ivacaftor / lumacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178201",
+            "gene": "",
+            "drug": "ivacaftor / lumacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178202",
+            "gene": "",
+            "drug": "ivacaftor / lumacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178114",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396881",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397161",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396942",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397041",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396901",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397141",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178122",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178118",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178203",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396921",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178103",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397062",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397081",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135484",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178145",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178116",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166152934",
+            "gene": "",
+            "drug": "ivacaftor / lumacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166175760",
+            "gene": "",
+            "drug": "ivacaftor / tezacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178104",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178105",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178106",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178117",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166134642",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178129",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178130",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178100",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178101",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178133",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178125",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178127",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178128",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135487",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178120",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178131",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135485",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178102",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178115",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135488",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166161191",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135489",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166346261",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135490",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166152872",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178108",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135492",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135486",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178121",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178107",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178123",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135491",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          }
+        ],
+        "guidelines": [
+          {
+            "id": "PA166114461",
+            "name": "Annotation of CPIC Clinical Guideline for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "CPIC",
+            "dosing_info": false
+          },
+          {
+            "id": "PA166178241",
+            "name": "Annotation of CFF Clinical Guideline for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "CFF",
+            "dosing_info": false
+          }
+        ],
+        "drug_labels": [
+          {
+            "id": "PA166127684",
+            "name": "Annotation of HCSC Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166152939",
+            "name": "Annotation of FDA Drug Label for ivacaftor / lumacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / lumacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166104890",
+            "name": "Annotation of FDA Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166104928",
+            "name": "Annotation of EMA Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166179847",
+            "name": "Annotation of FDA Drug Label for ivacaftor / tezacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / tezacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166182953",
+            "name": "Annotation of EMA Drug Label for ivacaftor / lumacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / lumacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166182954",
+            "name": "Annotation of EMA Drug Label for ivacaftor / tezacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / tezacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166190101",
+            "name": "Annotation of FDA Drug Label for elexacaftor / tezacaftor / ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166283001",
+            "name": "Annotation of EMA Drug Label for elexacaftor / tezacaftor / ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166283021",
+            "name": "Annotation of HCSC Drug Label for elexacaftor / tezacaftor / ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "elexacaftor / tezacaftor / ivacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166398921",
+            "name": "Annotation of HCSC Drug Label for ivacaftor / tezacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / tezacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166398941",
+            "name": "Annotation of HCSC Drug Label for ivacaftor / lumacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor / lumacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166402161",
+            "name": "Annotation of EMA Drug Label for vanzacaftor / tezacaftor / deutivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "vanzacaftor / tezacaftor / deutivacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166401541",
+            "name": "Annotation of FDA Drug Label for vanzacaftor / tezacaftor / deutivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "vanzacaftor / tezacaftor / deutivacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166419701",
+            "name": "Annotation of HCSC Drug Label for vanzacaftor / tezacaftor / deutivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "vanzacaftor / tezacaftor / deutivacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          }
+        ]
+      }
+    ],
+    "drug_results": [
+      {
+        "name": "ivacaftor",
+        "found": true,
+        "chemical": {
+          "id": "PA165950341",
+          "name": "ivacaftor",
+          "types": [
+            "Drug"
+          ]
+        },
+        "clinical_annotations": [
+          {
+            "id": "PA166134642",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166134643",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "4",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135492",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135489",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135484",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135490",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135487",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135491",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135485",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135486",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166135488",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178099",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178101",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178102",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178104",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178105",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178106",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178107",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178108",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178113",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178114",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178115",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178116",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178117",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178118",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178119",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178120",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178122",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178123",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178124",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178125",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178126",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178127",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178130",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178131",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178132",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178133",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178145",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178100",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178128",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166152966",
+            "gene": "",
+            "drug": "curcumin, ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166161190",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166161191",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178121",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178129",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178203",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178220",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166178232",
+            "gene": "",
+            "drug": "ivacaftor, tezacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166152872",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166163081",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166160728",
+            "gene": "",
+            "drug": "ivacaftor",
+            "evidence_level": "3",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396881",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396942",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397041",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396901",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166396921",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397161",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          },
+          {
+            "id": "PA166397141",
+            "gene": "",
+            "drug": "elexacaftor / tezacaftor / ivacaftor, ivacaftor",
+            "evidence_level": "1A",
+            "phenotype_category": ""
+          }
+        ],
+        "drug_labels": [
+          {
+            "id": "PA166104890",
+            "name": "Annotation of FDA Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "FDA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166104928",
+            "name": "Annotation of EMA Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "EMA",
+            "testing_level": ""
+          },
+          {
+            "id": "PA166127684",
+            "name": "Annotation of HCSC Drug Label for ivacaftor and CFTR",
+            "gene": "CFTR",
+            "drug": "ivacaftor",
+            "source": "HCSC",
+            "testing_level": ""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "15849",
+    "retmax": "12",
+    "retstart": "0",
+    "idlist": [
+      "42988245",
+      "43033971",
+      "42999678",
+      "42959763",
+      "42959355",
+      "43126673",
+      "43123572",
+      "43123460",
+      "43123440",
+      "43123397",
+      "42518245",
+      "43113091"
+    ],
+    "translationset": [
+      {
+        "from": "CFTR",
+        "to": "\"cftr protein, human\"[Supplementary Concept] OR \"cftr protein, human\"[All Fields] OR \"cftr\"[All Fields]"
+      }
+    ],
+    "querytranslation": "\"cftr protein human\"[Supplementary Concept] OR \"cftr protein human\"[All Fields] OR \"cftr\"[All Fields]"
+  }
+}

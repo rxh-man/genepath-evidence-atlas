@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="html--glazed-sticky-footer" prefix="content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/types# skos: http://www.w3.org/2004/02/skos/core# xsd: http://www.w3.org/2001/XMLSchema#">
+<head>
+  <link rel="profile" href="http://www.w3.org/1999/xhtml/vocab" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+<link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:400italic,700italic,400,700" rel="stylesheet" />
+<link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300" rel="stylesheet" />
+<link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300italic" rel="stylesheet" />
+<link rel="shortcut icon" href="https://www.ecfs.eu/sites/default/files/favicon_0.ico" type="image/vnd.microsoft.icon" />
+<meta name="description" content="The European Cystic Fibrosis Society is an international community of scientific and clinical professionals committed to improving survival and quality of life for people with CF by promoting high quality research, education and care." />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="image_src" href="https://www.ecfs.eu/sites/default/files/ecfs-logo-100h.png" />
+<link rel="canonical" href="https://www.ecfs.eu/" />
+<link rel="shortlink" href="https://www.ecfs.eu/" />
+  <title>Welcome to the ECFS | European Cystic Fibrosis Society (ECFS)</title>
+  <link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_lQaZfjVpwP_oGNqdtWCSpJT1EMqXdMiU84ekLLxQnc4.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_EjmYcwklM_zgvOHfff5MGhPWG25R5qEIAvpmjQbooEQ.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_lcUbex9e9jGE_Jqz82gbZC_NL39AsWZooIpirwAO1DU.css" media="all" />
+<style>
+</style>
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_4H5Djrn8x4O-cbevocsCroLdnYHMDhr0dPgxCtr3v8E.css" media="all" />
+<style>#sliding-popup.sliding-popup-top,#sliding-popup.sliding-popup-top .eu-cookie-withdraw-banner,.eu-cookie-withdraw-tab{background:#0779BF;}#sliding-popup.sliding-popup-top.eu-cookie-withdraw-wrapper{background:transparent}#sliding-popup .popup-content #popup-text h1,#sliding-popup .popup-content #popup-text h2,#sliding-popup .popup-content #popup-text h3,#sliding-popup .popup-content #popup-text p,#sliding-popup label,#sliding-popup div,.eu-cookie-compliance-secondary-button,.eu-cookie-withdraw-tab{color:#ffffff !important;}.eu-cookie-withdraw-tab{border-color:#ffffff;}.eu-cookie-compliance-more-button{color:#ffffff !important;}
+</style>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/bootstrap/3.3.5/css/bootstrap.min.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_eWMj-2FV7B0R1SZqmaty1LmzieN8sr3eBF_89bNnmPM.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_1.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_2.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_3.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_4.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_5.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_6.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_7.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_8.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_9.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_10.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_12.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_13.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_17.css?tpijo9" media="print" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_18.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_19.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_22.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_G9On3CI1cUCizcSQctSIeu_g0IFnPgQb_n1c7XASjY8.css" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_jjoM-ZY095vEx2zS2GML5hrZEu6javl5fC312edQXqQ.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_hzK6660FUQSw-fosHxGAyNIjUXufIvX7FwjKQQGp080.css" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css/css_7uy8xgDOlRAaaIwu0OFlqQaayvs1L1GaazGn1Six76s.css" media="all" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_43.css?tpijo9" media="screen" />
+<link rel="stylesheet" href="https://www.ecfs.eu/sites/default/files/css_injector/css_injector_45.css?tpijo9" media="screen" />
+  <!-- HTML5 element support for IE6-8 -->
+  <!--[if lt IE 9]>
+    <script src="https://cdn.jsdelivr.net/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+  <script src="https://www.ecfs.eu/sites/default/files/js/js_1llt-gMhEYyB1iUrUNNFv553qFTKGAbfxXIBx5feVMU.js"></script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_RulCPHj8aUtatsXPqRSFtJIhBjBSAzFXZzADEVD4CHY.js"></script>
+<script src="//cdn.jsdelivr.net/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_oQEtK2YGc8IepoNFFu6mSAD6Ys7tbjIUd1g5YKX9sb0.js"></script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_7eiRHvpmUZmcrrvcpc2oORYgPMLBglJ7RKZdSoq4--E.js"></script>
+<script>window.glazed_ajaxurl = 'https://www.ecfs.eu/?q=glazed_builder_ajaxurl';</script>
+<script>window.glazed_ajaxurl = 'https://www.ecfs.eu/?q=glazed_builder_ajaxurl';</script>
+<script>window.glazed_lang = 'en';</script>
+<script>window.glazed_lang = 'en';</script>
+<script>window.glazed_baseurl = 'https://www.ecfs.eu/profiles/cms/modules/sooperthemes_premium/glazed_builder/glazed_builder/';</script>
+<script>window.glazed_baseurl = 'https://www.ecfs.eu/profiles/cms/modules/sooperthemes_premium/glazed_builder/glazed_builder/';</script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_lA0SucK8PpkgkctaLsV9wX7Hs-oiI8AlCp2HrWrUDkw.js"></script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_7dJIE6Uyue7O7IdGmSkKDTjAOXTJyvwKvXNe_l8vjC0.js"></script>
+<script>jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"ecfs_2017","theme_token":"PDUMUMmjBozeTkFnlmJAgsVB1YeH3y6AmnA9wBISi88","js":{"0":1,"sites\/all\/modules\/eu_cookie_compliance\/js\/eu_cookie_compliance.js":1,"profiles\/cms\/themes\/bootstrap\/js\/bootstrap.js":1,"profiles\/cms\/modules\/contrib\/jquery_update\/replace\/jquery\/2.1\/jquery.min.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"sites\/all\/modules\/eu_cookie_compliance\/js\/jquery.cookie-1.4.1.min.js":1,"misc\/form-single-submit.js":1,"\/\/cdn.jsdelivr.net\/bootstrap\/3.3.5\/js\/bootstrap.min.js":1,"sites\/all\/modules\/admin_menu\/admin_devel\/admin_devel.js":1,"sites\/all\/modules\/ajax_links_api\/ajax_links_api.js":1,"profiles\/cms\/modules\/cms\/cms_core\/styles.js":1,"profiles\/cms\/modules\/cms\/cms_portfolio\/js\/cms-portfolio.js":1,"sites\/all\/modules\/vv_collab\/scripts\/jstree.min.js":1,"sites\/all\/modules\/extlink\/extlink.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_builder\/vendor\/underscore\/underscore-min.js":1,"profiles\/cms\/modules\/contrib\/behavior_weights\/behavior_weights.js":1,"sites\/all\/modules\/lightbox2\/js\/lightbox.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/rs-plugin\/js\/jquery.themepunch.tools.min.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/rs-plugin\/js\/jquery.themepunch.revolution.min.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/js\/revslider.js":1,"1":1,"2":1,"3":1,"4":1,"5":1,"6":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_elements\/ECFS Hot Areas\/Section - Slide\/..\/..\/..\/glazed_builder\/vendor\/WOW\/dist\/wow.min.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_elements\/ECFS Hot Areas\/Section - Slide\/..\/..\/..\/glazed_builder\/js\/glazed.wow.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_builder\/vendor\/jquery.waypoints\/lib\/jquery.waypoints.min.js":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_builder\/glazed_frontend.min.js":1,"profiles\/cms\/themes\/glazed\/js\/minified\/classie.min.js":1,"profiles\/cms\/themes\/glazed\/js\/minified\/glazed-mobile-nav.min.js":1,"profiles\/cms\/themes\/glazed\/js\/minified\/glazed.min.js":1},"css":{"modules\/system\/system.base.css":1,"sites\/all\/modules\/ajax_links_api\/ajax_links_api.css":1,"profiles\/cms\/modules\/cms\/cms_blog\/cms-blog.css":1,"profiles\/cms\/modules\/cms\/cms_core\/cms-core.css":1,"profiles\/cms\/modules\/contrib\/date\/date_api\/date.css":1,"profiles\/cms\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/forena\/forena_query.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"sites\/all\/modules\/ubercart\/uc_order\/uc_order.css":1,"sites\/all\/modules\/ubercart\/uc_product\/uc_product.css":1,"sites\/all\/modules\/ubercart\/uc_store\/uc_store.css":1,"sites\/all\/modules\/vv_collab\/themes\/default\/style.min.css":1,"sites\/all\/modules\/vv_custom\/css\/conference-web-colors.css":1,"sites\/all\/modules\/extlink\/extlink.css":1,"profiles\/cms\/modules\/contrib\/views\/css\/views.css":1,"profiles\/cms\/modules\/contrib\/media\/modules\/media_wysiwyg\/css\/media_wysiwyg.base.css":1,"profiles\/cms\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/lightbox2\/css\/lightbox.css":1,"sites\/all\/modules\/panels\/css\/panels.css":1,"profiles\/cms\/modules\/contrib\/tagclouds\/tagclouds.css":1,"sites\/all\/modules\/user_dashboard\/user_dashboard.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/rs-plugin\/css\/settings.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/css\/revslider.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/css\/captions.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/revslider\/css\/rs-settings.css":1,"sites\/all\/modules\/print\/print_ui\/css\/print_ui.theme.css":1,"sites\/all\/modules\/eu_cookie_compliance\/css\/eu_cookie_compliance.css":1,"1":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_elements\/ECFS Hot Areas\/Section - Slide\/..\/..\/..\/glazed_builder\/vendor\/animate.css\/animate.min.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_builder\/vendor\/animate.css\/animate.min.css":1,"profiles\/cms\/modules\/sooperthemes_premium\/glazed_builder\/glazed_builder\/css\/glazed_builder.css":1,"0":1,"\/\/cdn.jsdelivr.net\/bootstrap\/3.3.5\/css\/bootstrap.min.css":1,"sites\/all\/themes\/ecfs_2017\/css\/glazed.css":1,"sites\/all\/themes\/ecfs_2017\/css\/glazed_subtheme.css":1,"sites\/all\/themes\/ecfs_2017\/css\/conference-web-colors.css":1,"sites\/default\/files\/glazed-themesettings-ecfs_2017.css":1,"public:\/\/css_injector\/css_injector_1.css":1,"public:\/\/css_injector\/css_injector_2.css":1,"public:\/\/css_injector\/css_injector_3.css":1,"public:\/\/css_injector\/css_injector_4.css":1,"public:\/\/css_injector\/css_injector_5.css":1,"public:\/\/css_injector\/css_injector_6.css":1,"public:\/\/css_injector\/css_injector_7.css":1,"public:\/\/css_injector\/css_injector_8.css":1,"public:\/\/css_injector\/css_injector_9.css":1,"public:\/\/css_injector\/css_injector_10.css":1,"public:\/\/css_injector\/css_injector_12.css":1,"public:\/\/css_injector\/css_injector_13.css":1,"public:\/\/css_injector\/css_injector_17.css":1,"public:\/\/css_injector\/css_injector_18.css":1,"public:\/\/css_injector\/css_injector_19.css":1,"public:\/\/css_injector\/css_injector_22.css":1,"public:\/\/css_injector\/css_injector_24.css":1,"public:\/\/css_injector\/css_injector_25.css":1,"public:\/\/css_injector\/css_injector_29.css":1,"public:\/\/css_injector\/css_injector_30.css":1,"public:\/\/css_injector\/css_injector_31.css":1,"public:\/\/css_injector\/css_injector_33.css":1,"public:\/\/css_injector\/css_injector_34.css":1,"public:\/\/css_injector\/css_injector_35.css":1,"public:\/\/css_injector\/css_injector_37.css":1,"public:\/\/css_injector\/css_injector_38.css":1,"public:\/\/css_injector\/css_injector_43.css":1,"public:\/\/css_injector\/css_injector_45.css":1}},"ajax_links_api":{"selector":"#content","trigger":".ajax-link","negative_triggers":"","html5":1,"vpager":1},"lightbox2":{"rtl":0,"file_path":"\/(\\w\\w\/)public:\/","default_image":"\/sites\/all\/modules\/lightbox2\/images\/brokenimage.jpg","border_size":10,"font_color":"000","box_color":"fff","top_position":"","overlay_opacity":"0.8","overlay_color":"000","disable_close_click":true,"resize_sequence":0,"resize_speed":400,"fade_in_speed":400,"slide_down_speed":600,"use_alt_layout":false,"disable_resize":false,"disable_zoom":false,"force_show_nav":false,"show_caption":true,"loop_items":false,"node_link_text":"View Image Details","node_link_target":false,"image_count":"Image !current of !total","video_count":"Video !current of !total","page_count":"Page !current of !total","lite_press_x_close":"press \u003Ca href=\u0022#\u0022 onclick=\u0022hideLightbox(); return FALSE;\u0022\u003E\u003Ckbd\u003Ex\u003C\/kbd\u003E\u003C\/a\u003E to close","download_link_text":"","enable_login":false,"enable_contact":false,"keys_close":"c x 27","keys_previous":"p 37","keys_next":"n 39","keys_zoom":"z","keys_play_pause":"32","display_image_size":"original","image_node_sizes":"()","trigger_lightbox_classes":"","trigger_lightbox_group_classes":"","trigger_slideshow_classes":"","trigger_lightframe_classes":"","trigger_lightframe_group_classes":"","custom_class_handler":0,"custom_trigger_classes":"","disable_for_gallery_lists":true,"disable_for_acidfree_gallery_lists":true,"enable_acidfree_videos":true,"slideshow_interval":5000,"slideshow_automatic_start":true,"slideshow_automatic_exit":true,"show_play_pause":true,"pause_on_next_click":false,"pause_on_previous_click":true,"loop_slides":false,"iframe_width":600,"iframe_height":400,"iframe_border":1,"enable_video":false,"useragent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.0.0 Safari\/537.36 Edg\/158.0.0.0"},"rs":{"global":{"url":"https:\/\/www.ecfs.eu\/sites\/default\/files\/","dir":"\/profiles\/cms\/modules\/sooperthemes_premium\/revslider"},"render":[{"id":"20","options":{"shuffle":"off","autoHeight":"off","forceFullWidth":"off","navigationType":"bullet","navigationStyle":"preview4","navigationHAlign":"center","naigationVAlign":"bottom","navigationHOffset":"0","navigationVOffset":"20","delay":"9000","startheight":"300","startwidth":"1024","startWithSlide":"0","onHoverStop":"on","keyboardNavigation":"on","navigationArrows":"none","soloArrowLeftHalign":"left","soloArrowLeftValign":"center","soloArrowLeftHOffset":"20","soloArrowLeftVOffset":"0","soloArrowRightHalign":"right","soloArrowRightValign":"center","soloArrowRightHOffset":"20","soloArrowRightVOffset":"0","touchenabled":"on","swipe_velocity":0.7,"swipe_max_touches":1,"swipe_min_touches":1,"drag_block_vertical":"true","stopAtSlide":"-1","stopAfterLoops":-1,"loopSingleSlide":"true","thumbWidth":"100","thumbHeight":"50","thumbAmount":"3","hideThumbs":"0","hideSliderAtLimit":"0","hideCaptionAtLimit":"0","hideAllCaptionAtLimit":"0","hideArrowsOnMobile":"on","hideBulletsOnMobile":"on","hideThumbsOnMobile":"on","hideThumbsUnderResoluition":"0","hideNavDelayOnMobile":"1500","spinner":"spinner1","slider_layout":"auto","hideTimerBar":"on","timer ":"top","fullWidth":"on","minHeight":0,"shadow":"0","dottedOverlay":"none","parallax_enabled":"on","parallaxDisableOnMobile":"on","parallax":"mouse","parallaxBgFreeze":"on","parallaxLevels":[10,7,4,3,2,5,4,3,2,1],"panZoomDisableOnMobile":"on","simplifyAll":"on","timer":"none","loop_single":"off","global_settings__active_tab":"edit-general-settings"}}]},"glazed_builder":{"DisallowContainers":["83|cb_body","4|field_cb_block_content"],"currentPath":"node\/83"},"eu_cookie_compliance":{"popup_enabled":1,"popup_agreed_enabled":0,"popup_hide_agreed":0,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003ENo, give me more info\u003C\/button\u003E\n          \u003C\/div\u003E\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022 \u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n                    \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003ENo, give me more info\u003C\/button\u003E\n          \u003C\/div\u003E\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022 \u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E\n","mobile_breakpoint":"768","popup_html_agreed":"\u003Cdiv\u003E\n  \u003Cdiv class=\u0022popup-content agreed\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Ch2\u003EThank you for accepting cookies\u003C\/h2\u003E\u003Cp\u003EYou can now hide this message or find out more about cookies.\u003C\/p\u003E    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022hide-popup-button eu-cookie-compliance-hide-button\u0022\u003EHide\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button-thank-you\u0022 \u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/privacy-policy","popup_link_new_window":1,"popup_position":true,"fixed_top_position":false,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":0,"reload_page":0,"domain":"www.ecfs.eu","domain_all_sites":null,"popup_eu_only_js":0,"cookie_lifetime":"100","cookie_session":false,"disagree_do_not_show_popup":0,"method":"opt_in","whitelisted_cookies":".www.ecfs.eu\r\nwww.ecfs.eu\r\n.ecfs.eu\r\nlearning.ecfs.eu\r\nevents.ecfs.eu\r\nlms.ecfs.eu\r\n.imgur.com","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button\u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E\n","withdraw_enabled":false,"withdraw_button_on_info_popup":0,"cookie_categories":[],"enable_save_preferences_button":1,"fix_first_cookie_category":1,"select_all_categories_by_default":0},"extlink":{"extTarget":"_blank","extClass":0,"extLabel":"(link is external)","extImgClass":0,"extSubdomains":1,"extExclude":"","extInclude":"","extCssExclude":"","extCssExplicit":"","extAlert":0,"extAlertText":"This link will take you to an external web site.","mailtoClass":0,"mailtoLabel":"(link sends e-mail)"},"urlIsAjaxTrusted":{"\/":true},"bootstrap":{"anchorsFix":"0","anchorsSmoothScrolling":"0","formHasError":1,"popoverEnabled":1,"popoverOptions":{"animation":1,"html":0,"placement":"right","selector":"","trigger":"click","triggerAutoclose":1,"title":"","content":"","delay":0,"container":"body"},"tooltipEnabled":0,"tooltipOptions":{"animation":1,"html":0,"placement":"top","selector":"","trigger":"hover focus","delay":0,"container":"body"}},"glazed":{"glazedPath":"profiles\/cms\/themes\/glazed\/"}});</script>
+</head>
+<body class="navbar-is-static-top html front not-logged-in no-sidebars page-node page-node- page-node-83 node-type-cb-drag-drop-page body--glazed-header-top body--glazed-header-overlay">
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    <script>
+  var glazedNavBreakpoint = 1200;
+  var glazedWindowWidth = window.innerWidth;
+  if (glazedWindowWidth > glazedNavBreakpoint) {
+    document.body.className += ' body--glazed-nav-desktop';
+  }
+  else {
+    document.body.className += ' body--glazed-nav-mobile';
+  }
+  </script>    
+
+
+
+<header id="navbar" role="banner" class="navbar glazed-header glazed-header--top glazed-header--overlay glazed-header--sticky glazed-header--hover-text" data-spy="affix" data-offset-top="0">
+  <div class="container navbar-container">
+    <div class="row container-row"><div class="col-sm-12 container-col">        <div class="navbar-header">
+                    <div class="wrap-branding">
+                      <a class="logo navbar-btn" href="/" title="Home">
+              <img src="https://www.ecfs.eu/sites/default/files/ecfs-logo-dark-blue-transparent-100h_0.png" id="logo" alt="Home" />
+            </a>
+          
+                    </div>
+          
+                      <a id="glazed-menu-toggle" href="#"><span></span></a>
+                  </div>
+
+                  <nav role="navigation" id="glazed-main-menu" class="glazed-main-menu">
+                                        <div class="region region-navigation">
+    <section id="block-glazed-helper-full-screen-search" class="block block-glazed-helper clearfix">
+
+      
+  <button class="btn-link full-screen-search-button btn form-button" type="submit" name="op" value="&lt;span class=&quot;icon glyphicon glyphicon-search&quot;&gt;&lt;/span&gt;"><span class="icon glyphicon glyphicon-search"></span></button>
+<form class="form-search content-search hidden full-screen-search-form" action="/" method="post" id="search-block-form" accept-charset="UTF-8"><div><div>
+      <h2 class="element-invisible">Search form</h2>
+    <div class="full-screen-search-form-input"><label class="text-primary">Type and Press “enter” to Search</label><input title="Enter the terms you wish to search for." placeholder="" autocomplete="off" class="search-query form-control form-text form-search" type="search" id="edit-search-block-form--2" name="search_block_form" value="" size="15" maxlength="128" /></div><div class="form-actions form-wrapper form-group" id="edit-actions"><button class="element-invisible btn btn-primary form-submit" type="submit" id="edit-submit" name="op" value="Search">Search</button>
+</div><input type="hidden" name="form_build_id" value="form-AEFMUUwULmEp2EO-ZwYYW3_3gCrEXUwatC9skk8Aagg" />
+<input type="hidden" name="form_id" value="search_block_form" />
+</div>
+</div></form>
+</section>
+<section id="block-system-main-menu" class="block block-system block-menu clearfix">
+
+      
+  <ul class="menu nav"><li class="first expanded dropdown"><a href="/about-us" class="disabled dropdown-toggle" data-target="#" data-toggle="dropdown">ABOUT US</a><ul class="dropdown-menu"><li class="first expanded"><a href="/society-details/about" class="glazed-megamenu__heading">ECFS Society Details</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/society-details/about">Society Information</a></li>
+<li class="last leaf"><a href="/society-details/support">Applications for Support</a></li>
+</ul></li>
+<li class="expanded"><a href="/membership" class="disabled glazed-megamenu__heading">ECFS Membership</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/membership-subscription">Membership Subscription</a></li>
+<li class="last leaf"><a href="/membership-demographics">Membership Demographics</a></li>
+</ul></li>
+<li class="last expanded"><a class="glazed-megamenu__heading nolink">Other Information</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/news">Latest News</a></li>
+<li class="leaf"><a href="/jobs">Job Opportunities</a></li>
+<li class="leaf"><a href="/grants-and-programmes">Grants and Programmes</a></li>
+<li class="last leaf"><a href="/links">Links</a></li>
+</ul></li>
+</ul></li>
+<li class="expanded dropdown"><a href="/research" class="disabled dropdown-toggle" data-target="#" data-toggle="dropdown">RESEARCH</a><ul class="dropdown-menu"><li class="first expanded"><a href="/groups-projects/ecfs-projects" class="glazed-megamenu__heading">ECFS Projects</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/ctn">ECFS Clinical Trials Network</a></li>
+<li class="last leaf"><a href="https://pr.ecfs.eu/">ECFS Patient Registry</a></li>
+</ul></li>
+<li class="expanded"><a href="/ecfs-working-groups/ecfs-working-groups" class="glazed-megamenu__heading">ECFS Working Groups</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/ecfs_dnwg">Diagnostic Network</a></li>
+<li class="leaf"><a href="/ecfs_exercise_wg">Exercise</a></li>
+<li class="leaf"><a href="/ecfs-neonatal-screening-wg">Neonatal Screening</a></li>
+<li class="leaf"><a href="/ecfs-fungal-pathogens-wg">Fungal Pathogens</a></li>
+<li class="last leaf"><a href="/ecfs-working-groups/ecfs-pulmonary-exacerbation-working-group">Pulmonary Exacerbation</a></li>
+</ul></li>
+<li class="expanded"><a href="/research/research-opportunities" class="glazed-megamenu__heading">Research Opportunities</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/special-projects/ecfs-post-doctoral-research-fellowship">ECFS / CF Europe Post-Doctoral Research Fellowship</a></li>
+<li class="last leaf"><a href="/research/research-opportunities/ecfs-short-term-fellowships">ECFS Short-Term Fellowships</a></li>
+</ul></li>
+<li class="last expanded"><a class="glazed-megamenu__heading nolink">Past Working Groups</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/Mol_CellBiol_Physiol_wg">Cystic Fibrosis Molecular and Cell Biology and Physiology Basic Science</a></li>
+<li class="leaf"><a href="/ecfs-working-groups/ecfs-gene-modifier-working-group">ECFS Gene Modifier Working Group</a></li>
+<li class="last leaf"><a href="/ecfs-ntm-working-group">ECFS Non Tuberculous Mycobacteria Working Group</a></li>
+</ul></li>
+</ul></li>
+<li class="expanded dropdown"><a href="/care" class="disabled dropdown-toggle" data-target="#" data-toggle="dropdown">CARE</a><ul class="dropdown-menu"><li class="first leaf"><a href="/ecfs-standards-care/introduction%20and%20aims">ECFS Standards Of Care</a></li>
+<li class="expanded"><a href="/ecfs-working-groups/ecfs-working-groups" class="glazed-megamenu__heading">ECFS Working Groups </a><ul class="glazed-megamenu"><li class="first leaf"><a href="/ecfs_exercise_wg">Exercise</a></li>
+<li class="leaf"><a href="/ecfs_dnwg">Diagnostic Network</a></li>
+<li class="leaf"><a href="/ecfs-neonatal-screening-wg">Neonatal Screening</a></li>
+<li class="leaf"><a href="/mental-health-in_CF">Mental Health</a></li>
+<li class="leaf"><a href="/ecfs-fungal-pathogens-wg">Fungal Pathogens</a></li>
+<li class="leaf"><a href="/ecfs-working-groups/ecfs-pulmonary-exacerbation-working-group">Pulmonary Exacerbation</a></li>
+<li class="leaf"><a href="/telehealth">Telehealth</a></li>
+<li class="last leaf"><a href="/iowg">Intestinal Organoid Working Group</a></li>
+</ul></li>
+<li class="last expanded"><a href="/special-interest-groups" class="glazed-megamenu__heading">Special Interest Groups</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/projects/insg-cf/intro">ECFS Nursing Special interest Group</a></li>
+<li class="leaf"><a href="/projects/european-cf-pharmacy-group/introduction">European CF Pharmacy Group</a></li>
+<li class="leaf"><a href="/projects/ecfng/welcome">European Cystic Fibrosis Nutrition Group</a></li>
+<li class="leaf"><a href="/projects/epsig/welcome">European Psychosocial Special Interest Group</a></li>
+<li class="leaf"><a href="/care/PhySIIG/welcome">ECFS Physiotherapy Special Interest International Group</a></li>
+<li class="last collapsed"><a href="/care/special-interest-groups/early-career-physicians-paediatricians">Early Career Physicians &amp; Paediatricians</a></li>
+</ul></li>
+</ul></li>
+<li class="leaf"><a href="/education">EDUCATION</a></li>
+<li class="expanded dropdown"><a href="/conferences" class="disabled dropdown-toggle" data-target="#" data-toggle="dropdown">CONFERENCES & EVENTS</a><ul class="dropdown-menu"><li class="first leaf"><a href="/lille2027">European Cystic Fibrosis Conference</a></li>
+<li class="collapsed"><a href="/bsc2027">ECFS Basic Science Conference</a></li>
+<li class="last leaf"><a href="/conferences/meetings-milestones">Past ECFS conferences</a></li>
+</ul></li>
+<li class="expanded dropdown"><a href="/publications-and-resources" class="disabled dropdown-toggle" data-target="#" data-toggle="dropdown">PUBLICATIONS</a><ul class="dropdown-menu"><li class="first expanded"><a href="/publications" class="glazed-megamenu__heading">About Publications</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/publications/the_journal_of_cystic_fibrosis">The Journal of Cystic Fibrosis</a></li>
+<li class="leaf"><a href="/society-details/newsletters">ECFS Newsletter</a></li>
+<li class="leaf"><a href="/content/ecfs-book">ECFS Book</a></li>
+<li class="last leaf"><a href="/content/ers-monograph-cystic-fibrosis">ERS Monograph</a></li>
+</ul></li>
+<li class="last expanded"><a href="/publications/resources-all" class="glazed-megamenu__heading">Resources</a><ul class="glazed-megamenu"><li class="first leaf"><a href="/publications/resources">Search All Resources</a></li>
+<li class="leaf"><a href="/publications/cf-research-news">CF Research News</a></li>
+<li class="leaf"><a href="/publications/consensus-reports">Consensus Reports</a></li>
+<li class="leaf"><a href="/publications/ecfs-guidelines">ECFS Guidelines</a></li>
+<li class="leaf"><a href="/publications/free-access-articles">Free Access Articles</a></li>
+<li class="last leaf"><a href="/publications/cf-literature">CF Literature</a></li>
+</ul></li>
+</ul></li>
+<li class="leaf"><a href="/membership-subscription">MEMBERSHIP</a></li>
+<li class="last leaf"><a href="/user/login?current=node/83">LOG IN</a></li>
+</ul>
+</section>
+  </div>
+                      </nav>
+            </div></div>  </div>
+</header>
+
+<div class="wrap-containers <? print $wrap_containers_class; ?>">
+  
+  
+  <!-- This section added MER 20161213 to compensate for drag/drop pages which have Page Title hidden as option. It offsets the content area to start below top heading. -->
+    <div class="hidden-page-title page-title-full-width-container glazed-no-margin" id="page-title-full-width-container">
+  </div>
+    <!-- End of MER 20161213 -->
+  
+  
+    
+  <div class="main-container clearfix">
+    <div>
+                          
+                  
+      <section>
+        <a id="main-content"></a>
+                                                            <div class="region region-content">
+    <section id="block-system-main" class="block block-system clearfix">
+
+      
+  <article id="node-83" class="node node-cb-drag-drop-page clearfix" about="/welcome-ecfs" typeof="sioc:Item foaf:Document">
+    <header>
+            <span property="dc:title" content="Welcome to the ECFS" class="rdf-meta element-hidden"></span><span property="sioc:num_replies" content="0" datatype="xsd:integer" class="rdf-meta element-hidden"></span>  </header>
+    <div class="content">
+  
+  <div class="field-cb-body">
+    <div class="az-element az-container glazed" data-az-type="node|cb_drag_drop_page" data-az-name="83|cb_body" data-az-mode="dynamic">
+<div id="3732nlh5" class="az-element az-section" style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);" data-az-id="3732nlh5" data-azb="az_section" data-azat-fluid="yes" data-azat-style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);"><div class="az-ctnr container-fluid" data-azcnt="true"><div class="az-element az-cms-element" style="" data-az-id="arf6i4qy" data-azb="az_block-revslider-20"><div id="rs-wrapper-20"><div class="fullwidth-container">
+<div class="fullwidthbanner banner rs-banner">
+<ul>
+<li data-transition="random" data-randomtransition="0" data-slotamount="7" data-masterspeed="300" data-delay="9000" data-link="https://www.ecfs.eu/education/webinars" data-title="WEBINARS">
+<img src="https://www.ecfs.eu/sites/default/files/rs_media/webinarss_1540_315.jpg" data-kenburns="on" data-bgrepeat="no-repeat" data-bgfit="100" data-bgfitend="103" data-bgposition="center center" data-bgpositionend="center center" data-duration="9000" data-ease="Linear.easeNone">
+<div style="z-index:8; ;" class=" tp-resizeme tp-caption modern_big_redbg sft" data-end="8647" value="New layer" data-x="310" data-y="236" data-speed="300" data-start="500" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">More information</div>
+</li>
+<li data-transition="3dcurtain-vertical" data-randomtransition="0" data-slotamount="7" data-masterspeed="300" data-delay="9000" data-link="https://www.ecfs.eu/bsc2027" data-title="Basic Science Conference 2027">
+<img src="https://www.ecfs.eu/sites/default/files/BSC%20homepage%20carousel_0.png" data-kenburns="off" data-bgrepeat="no-repeat" data-bgfit="cover" data-bgposition="left top">
+<div style="z-index:6; width:555px; height:60px;" class=" tp-resizeme tp-caption very_large_text lft" data-end="8750" value="New layer" data-x="13" data-y="32" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">22nd ECFS Basic </div>
+<div style="z-index:7; ;" class=" tp-resizeme tp-caption very_large_text lft" data-end="8750" value="New layer" data-x="15" data-y="102" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">Science Conference</div>
+<div style="z-index:8; ;" class=" tp-resizeme tp-caption medium_bold_orange lft" data-end="8750" value="New layer" data-x="17" data-y="174" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">10-13 March 2027 | Monopoli, Italy</div>
+<div style="z-index:10; ;" class=" tp-resizeme tp-caption modern_big_redbg fade" data-end="8750" value="New layer" data-x="12" data-y="227" data-speed="300" data-start="2500" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">More information</div>
+</li>
+<li data-transition="random" data-randomtransition="0" data-slotamount="7" data-masterspeed="300" data-delay="9000" data-title="Welcome to the ECFS">
+<img src="https://www.ecfs.eu/sites/default/files/rs_media/banner-family-blue_0_0_0_0_0_0_1_0_0.png" data-kenburns="on" data-bgrepeat="no-repeat" data-bgfit="100" data-bgfitend="103" data-bgposition="center center" data-bgpositionend="center center" data-duration="9000" data-ease="Linear.easeNone">
+<div style="z-index:6;;" class=" tp-resizeme tp-caption lfl" data-end="8606" data-x="left" data-hoffset="10" data-y="center" data-voffset="0" data-speed="1500" data-start="700" data-easing="Power3.easeInOut" data-elementdelay="0.1" data-endspeed="300" data-endelementdelay="0.1" title="Slideshow Overlay Text"><img style=";" src="https://www.ecfs.eu/sites/default/files/rs_media/banner-text-main-1_0_0_0_0_0_0_0_1_0_0.png"></div>
+</li>
+<li data-transition="papercut" data-randomtransition="0" data-slotamount="7" data-masterspeed="300" data-delay="9000" data-title="Lille 2027">
+<img src="https://www.ecfs.eu/sites/default/files/ECFS%20Conference%20homepage%20carousel_0.png" data-kenburns="off" data-bgrepeat="no-repeat" data-bgfit="cover" data-bgposition="left top">
+<div style="z-index:6; ;" class=" tp-resizeme tp-caption very_large_text skewfromleft" data-end="7500" value="New layer" data-x="236" data-y="50" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">50th European Cystic</div>
+<div style="z-index:7; width:550px; height:60px;" class=" tp-resizeme tp-caption very_large_text skewfromleft" data-end="7500" value="New layer" data-x="236" data-y="114" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">Fibrosis Conference</div>
+<div style="z-index:8; ;" class=" tp-resizeme tp-caption medium_light_white skewfromleft" data-end="7500" value="New layer" data-x="242" data-y="188" data-speed="300" data-start="1000" data-easing="Power3.easeInOut" data-splitin="none" data-elementdelay="0.1" data-endspeed="300" data-splitout="none" data-endelementdelay="0.1" data-captionhidden="on">2-5 June | Lille, France</div>
+</li>
+</ul>
+<div class="tp-bannertimer"></div>
+  </div>
+</div> <!-- End --></div></div></div></div><div id="exioqmve" class="az-element az-section" style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);" data-az-id="exioqmve" data-azb="az_section" data-azat-style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);"><div class="az-ctnr container" data-azcnt="true"><div class="az-element az-template" style="" data-az-id="r61grx3m" data-azb="spacer-vertical-020"><div data-azcnt="true"><div class="spacer20"></div></div></div><div class="az-element az-row row  az-row--sm" style="" data-az-id="pl5h5zq9" data-azb="az_row" data-azat-device="sm" data-azat-an_start="appear" data-azat-an_in="fadeInDown" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="3gorgajo" data-azb="az_column" data-azat-width="1/4" data-azcnt="true"><div class="az-element az-template" style="" data-az-id="yj097hee" data-azb="hot-area-gold"><div data-azcnt="true"><div class="basic hot-area">
+							<div class="filter filter-gold"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/650x650px-new.png?fid=8480" style=""></div>
+
+							<h3 class="az-editable" style="">CONFERENCES</h3>
+							<a class="az-editable" href="/conferences" style="">Find out more &gt;</a></div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="y0ljlg2r" data-azb="az_column" data-azat-width=" 1/4 " data-azcnt="true"><div class="az-element az-template" style="" data-az-id="rw34ix1s" data-azb="hot-area-light"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-light"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/education_250_0.jpg?fid=6666" style=""></div>
+
+    <h3 class="az-editable" style="">EDUCATION</h3>
+    <a class="az-editable" href="education">Find out more &gt;</a>
+</div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="h7o1074c" data-azb="az_column" data-azat-width=" 1/4 " data-azcnt="true"><div class="az-element az-template" style="" data-az-id="lp4idoq0" data-azb="hot-area-blue"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-blue"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/_MAR6058-Aprimorado-NR.jpg?fid=8487" style=""></div>
+
+    <h3 class="az-editable" style="">MEMBERSHIP</h3>
+    <a class="az-editable" href="membership" style="">Find out more &gt;</a>
+</div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="83bvf4vu" data-azb="az_column" data-azat-width=" 1/4" data-azcnt="true"><div class="az-element az-template" style="" data-az-id="6yzzc2ip" data-azb="hot-area-dark"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-dark"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/photo-1552659490-e743fef42631.jpg?fid=8488" style=""></div>
+
+    <h3 class="az-editable" style="">MY ECFS</h3>
+    <a class="az-editable" href="myecfs">Find out more &gt;</a>
+</div></div></div></div></div><div class="az-element az-row row  az-row--sm" style="" data-az-id="lpzunhiy" data-azb="az_row" data-azat-device="sm" data-azat-an_start="appear" data-azat-an_in="fadeInUp" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="ipclzi5w" data-azb="az_column" data-azat-width="1/4" data-azcnt="true"><div class="az-element az-template" style="" data-az-id="jhbhsvt1" data-azb="hot-area-blue"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-blue"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/ECFS-CTN_logo_250.jpg?fid=7096" style=""></div>
+
+    <h3 class="az-editable">CLINICAL TRIALS NETWORK</h3>
+    <a class="az-editable" href="/ctn">Find out more &gt;</a>
+</div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="fel0puk4" data-azb="az_column" data-azat-width=" 1/4 " data-azcnt="true"><div class="az-element az-template" style="" data-az-id="ldewwjp2" data-azb="hot-area-dark"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-dark"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/Patient%20registry_250.jpg?fid=7181" style=""></div>
+
+    <h3 class="az-editable" style="">PATIENT REGISTRY</h3>
+    <a class="az-editable" href="https://pr.ecfs.eu/" style="">Find out more &gt;</a>
+</div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="imccfdxn" data-azb="az_column" data-azat-width=" 1/4 " data-azcnt="true"><div class="az-element az-template" style="" data-az-id="tr6z7wgk" data-azb="hot-area-gold"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-gold"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/photo-1624727828489-a1e03b79bba8.jpg?fid=8485" style=""></div>
+
+    <h3 class="az-editable" style="">SPECIAL INTEREST GROUPS</h3>
+    <a class="az-editable" href="https://www.ecfs.eu/care/allied-health-professionals" style="">Find out more &gt;</a>
+</div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="we39pead" data-azb="az_column" data-azat-width=" 1/4" data-azcnt="true"><div class="az-element az-template" style="" data-az-id="78n4wqfz" data-azb="hot-area-light"><div data-azcnt="true"><div class="basic hot-area">
+  <div class="filter filter-light"><img class="img-responsive" alt="" src="https://www.ecfs.eu/sites/default/files/photo-1517048676732-d65bc937f952.jpg?fid=8489" style=""></div>
+
+    <h3 class="az-editable" style="">ECFS WORKING GROUPS</h3>
+    <a class="az-editable" href="/ecfs-working-groups/ecfs-working-groups" style="">Find out more &gt;</a>
+</div></div></div></div></div></div></div><div id="9z9sysfl" class="az-element az-section" style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);" data-az-id="9z9sysfl" data-azb="az_section" data-azat-style="background-image: url(https://www.ecfs.eu/sites/default/files/home-page-furniture/background-pattern-crosses-smaller-light.png?fid=1099);"><div class="az-ctnr container" data-azcnt="true"><div class="az-element az-ctnr az-jumbotron jumbotron" style="background-color:#ffffff;" data-az-id="o5qnu20m" data-azb="az_jumbotron" data-azat-style="background-color:#ffffff;" data-azcnt="true"><div class="az-element az-text" style="" data-az-id="o53rlq3a" data-azb="az_text" data-azcnt="true"><h2 style="color: #FD8E0B;font-size:1.8em !important;font-weight: bold;">LATEST</h2></div><div class="az-element az-row row  az-row--sm" style="" data-az-id="oanw6j1f" data-azb="az_row" data-azat-device="sm" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="e0lu55op" data-azb="az_column" data-azat-width="1/3" data-azcnt="true"><div class="az-element az-image text-center" data-az-id="unj6ybce" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-news.png?fid=43" data-azat-width="100px" data-azat-height="" data-azat-alt="News" data-azat-title="News" data-azat-an_start="appear" data-azat-an_in="fadeInLeft" data-azat-el_class="text-center"><img src="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-news.png?fid=43" alt="News" title="News" style="width: 100px;"></div><div class="az-element az-template" style="" data-az-id="4wzlvqwx" data-azb="spacer-vertical-010"><div data-azcnt="true"><div class="spacer10"></div></div></div><div class="az-element az-text" style="" data-az-id="3a5rcg1u" data-azb="az_text" data-azcnt="true"><h4 style="text-align: center;">NEWS</h4></div><div class="az-element az-cms-element" style="" data-az-id="b32" data-azb="az_block-views-news-block_1"><div class="view view-news view-id-news view-display-id-block_1 view-dom-id-941bb0bc5b15c1c3c59acd13b5fa79c9">
+        
+  
+  
+      <div class="view-content">
+      <div class="item-list">    <ul class="news-top-items">          <li class="views-row views-row-1 views-row-odd views-row-first">  
+  <div class="conditional-title-link">        <div><a href="/news/cf-community-reviews-new-cf-trial-guideline">CF community reviews new CF trial guideline</a></div>  </div>  
+          
+  <div class="field-news-date news-date-field">
+    <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="2026-10-19T00:00:00+02:00">19/10/2026</span>  </div>
+  </li>
+          <li class="views-row views-row-2 views-row-even views-row-last">  
+  <div class="conditional-title-link">        <div><a href="/news/ecfs-twinning-project-call-3-open">ECFS Twinning Project Call #3 Open</a></div>  </div>  
+          
+  <div class="field-news-date news-date-field">
+    <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="2026-08-28T00:00:00+02:00">28/08/2026</span>  </div>
+  </li>
+      </ul></div>    </div>
+  
+  
+  
+  
+  
+  
+</div></div></div><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="l1c5991v" data-azb="az_column" data-azat-width=" 1/3 " data-azcnt="true"><div class="az-element az-image text-center" data-az-id="ifqf0wur" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-conferences.png?fid=44" data-azat-width="100px" data-azat-height="" data-azat-alt="Conferences" data-azat-title="Conferences" data-azat-el_class="text-center"><img src="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-conferences.png?fid=44" alt="Conferences" title="Conferences" style="width: 100px;"></div><div class="az-element az-template" style="" data-az-id="8uyyqfp7" data-azb="spacer-vertical-010"><div data-azcnt="true"><div class="spacer10"></div></div></div><div class="az-element az-text" style="" data-az-id="l2imad72" data-azb="az_text" data-azcnt="true"><h4 style="text-align: center;">CONFERENCES</h4><p style="text-align: center;"><a data-cke-saved-href="https://www.ecfs.eu/bsc2027" href="https://www.ecfs.eu/bsc2027">22nd&nbsp;ECFS Basic Science&nbsp;Conference</a>&nbsp;<br>10-13&nbsp;March 2027, Monopoli, Italy</p><p style="text-align: center;"><a data-cke-saved-href="http://www.ecfs.eu/lille2027" href="http://www.ecfs.eu/lille2027">50th European Cystic Fibosis&nbsp;Conference&nbsp;</a><br>2-5 June 2027, Lille, France</p></div></div><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="qaegzjkt" data-azb="az_column" data-azat-width=" 1/3" data-azcnt="true"><div class="az-element az-image text-center" data-az-id="18jbfsgf" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-publications.png?fid=45" data-azat-width="100px" data-azat-height="" data-azat-alt="Publications" data-azat-title="Publications" data-azat-an_start="appear" data-azat-an_in="fadeInRight" data-azat-el_class="text-center"><img src="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-publications.png?fid=45" alt="Publications" title="Publications" style="width: 100px;"></div><div class="az-element az-template" style="" data-az-id="bvyrkaqh" data-azb="spacer-vertical-010"><div data-azcnt="true"><div class="spacer10"></div></div></div><div class="az-element az-text" style="" data-az-id="za2ekb4z" data-azb="az_text" data-azcnt="true"><h4 style="text-align: center;">PUBLICATIONS</h4></div><div class="az-element az-cms-element" style="" data-az-id="b42" data-azb="az_block-views-publications-block_1"><div class="view view-publications view-id-publications view-display-id-block_1 view-dom-id-9af9dec6b14570305e68643a0cfd481b">
+        
+  
+  
+      <div class="view-content">
+      <div class="item-list">    <ul class="publications-top-items">          <li class="views-row views-row-1 views-row-odd views-row-first">  
+  <div class="conditional-title-link">        <div><a href="/resource-article/cf-research-news/persistence-large-p-aeruginosa-aggregates-despite-reduced-airway">Persistence of large P. aeruginosa aggregates despite reduced airway burden in people with cystic fibrosis on CFTR modulator therapy</a></div>  </div>  
+          
+  <div class="field-research-article-date">
+    <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="2026-09-26T00:00:00+02:00">26/09/2026</span>  </div>
+  </li>
+          <li class="views-row views-row-2 views-row-even">  
+  <div class="conditional-title-link">        <div><a href="/resource-article/cf-research-news/vitro-responsiveness-417-cftr-variants">In Vitro Responsiveness of 417 CFTR Variants to Vanzacaftor/Tezacaftor/Ivacaftor</a></div>  </div>  
+          
+  <div class="field-research-article-date">
+    <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="2026-09-26T00:00:00+02:00">26/09/2026</span>  </div>
+  </li>
+          <li class="views-row views-row-3 views-row-odd views-row-last">  
+  <div class="conditional-title-link">        <div><a href="/resource-article/cf-research-news/association-between-childhood-opportunity-index-and-healthcare">Association Between the Childhood Opportunity Index and Healthcare Utilization in Cystic Fibrosis</a></div>  </div>  
+          
+  <div class="field-research-article-date">
+    <span class="date-display-single" property="dc:date" datatype="xsd:dateTime" content="2026-09-26T00:00:00+02:00">26/09/2026</span>  </div>
+  </li>
+      </ul></div>    </div>
+  
+  
+  
+  
+  
+  
+</div></div></div></div><div class="az-element az-row row  az-row--sm" style="" data-az-id="h15x6pe9" data-azb="az_row" data-azat-device="sm" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="82wrjl6e" data-azb="az_column" data-azat-width="1/3" data-azcnt="true"><div class="az-element az-text see-all" style="" data-az-id="7niu97yn" data-azb="az_text" data-azat-el_class="see-all" data-azcnt="true"><a data-cke-saved-href="/news" href="/news">See all latest news</a></div></div><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="x4yppenk" data-azb="az_column" data-azat-width=" 1/3 " data-azcnt="true"><div class="az-element az-text see-all" style="" data-az-id="9y8djpfs" data-azb="az_text" data-azat-el_class="see-all" data-azcnt="true"><a data-cke-saved-href="conferences" href="conferences">See all conference information</a></div></div><div class="az-element az-ctnr az-column  col-sm-4" style="" data-az-id="78cevwqi" data-azb="az_column" data-azat-width=" 1/3" data-azcnt="true"><div class="az-element az-text see-all" style="" data-az-id="umlhc159" data-azb="az_text" data-azat-el_class="see-all" data-azcnt="true"><a data-cke-saved-href="/publications" href="/publications">See all publications</a></div></div></div><div class="az-element az-row row  az-row--sm" style="" data-az-id="fapsjb2z" data-azb="az_row" data-azat-device="sm" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-2" style="" data-az-id="jlj7t2y5" data-azb="az_column" data-azat-width="1/6" data-azcnt="true"></div><div class="az-element az-ctnr az-column  col-sm-8" style="" data-az-id="i1ys1x76" data-azb="az_column" data-azat-width=" 4/6 " data-azcnt="true"><div id="e4k6mfr6" class="az-element az-section" style="" data-az-id="e4k6mfr6" data-azb="az_section" data-azat-an_start="appear" data-azat-an_in="zoomIn"><div class="az-ctnr container" data-azcnt="true"><div class="az-element az-image text-center" data-az-id="4y6gwpls" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-learning.png?fid=47" data-azat-width="100px" data-azat-height="" data-azat-alt="Learning" data-azat-title="Learning" data-azat-an_start="appear" data-azat-an_in="fadeInRight" data-azat-el_class="text-center" data-azat-style="margin-bottom:10px;"><img src="https://www.ecfs.eu/sites/default/files/home-page-furniture/home-icon-learning.png?fid=47" alt="Learning" title="Learning" style="margin-bottom: 10px; width: 100px;"></div><div class="az-element az-text" style="" data-az-id="k8wy0xyz" data-azb="az_text" data-azcnt="true"><h4 style="text-align: center;">ECFS EDUCATION PLATFORM</h4></div><div class="az-element az-row row text-hover-grey-light text-boxed az-row--sm" style="border-radius:6px;" data-az-id="03ir1kly" data-azb="az_row" data-azat-device="sm" data-azat-el_class="text-hover-grey-light text-boxed" data-azat-style="border-radius:6px;" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-12" style="" data-az-id="oofd0myv" data-azb="az_column" data-azat-width="1/1" data-azcnt="true"><div class="az-element az-cms-element text-center" style="" data-az-id="s1tjihlt" data-azb="az_block-block-37" data-azat-el_class="text-center">Visit <a href="/education">ECFS Education</a> for more details on the ECFS Education Platform.
+</div></div></div></div></div><div class="az-element az-template" style="" data-az-id="jrwqe7c4" data-azb="spacer-vertical-010"><div data-azcnt="true"><div class="spacer10"></div></div></div></div><div class="az-element az-ctnr az-column  col-sm-2" style="" data-az-id="mhzh3gy5" data-azb="az_column" data-azat-width=" 1/6" data-azcnt="true"></div></div></div></div></div>
+
+
+
+</div>  </div>
+
+  <div class="field-glazed-content-design">
+      </div>
+  </div>
+    <footer>
+            <ul class="links list-inline"><li class="print_html first last"><a href="/print/83" title="Display a printer-friendly version of this page." class="print-page" rel="nofollow">Printer-friendly version</a></li>
+</ul>  </footer>
+    </article>
+
+</section>
+  </div>
+      </section>
+
+      
+      
+    </div>
+  </div>
+
+  </div>
+
+<!-- /#Sticky Footer -->
+<footer class="glazed-footer">
+  <div class="glazed-fluid footer-container">
+              <div class="region region-footer">
+    <section id="block-bean-ecfs-footer-block" class="block block-bean clearfix">
+
+      
+  <div class="entity entity-bean bean-cb-drag-drop-block clearfix" about="/block/ecfs-footer-block" typeof="">
+
+  <div class="content">
+    
+  <div class="field-cb-block-content">
+    <div class="az-element az-container glazed" data-az-type="bean|cb_drag_drop_block" data-az-name="4|field_cb_block_content" data-az-mode="static">
+<div id="6lghyzof" class="az-element az-section" style="margin-bottom:0px;" data-az-id="6lghyzof" data-azb="az_section" data-azat-style="margin-bottom:0px;"><div class="az-ctnr container" data-azcnt="true"><div class="az-element az-row row  az-row--sm" style="" data-az-id="mj720szp" data-azb="az_row" data-azat-device="sm" data-azcnt="true"><div class="az-element az-ctnr az-column  col-sm-9" style="margin-bottom:0px;" data-az-id="eg8nueld" data-azb="az_column" data-azat-width="3/4" data-azat-style="margin-bottom:0px;" data-azcnt="true"><div class="az-element az-html" style="padding-top:10px;" data-az-id="mpu6c766" data-azb="az_html" data-azat-style="padding-top:10px;" data-azcnt="true"><div class="footer-menu"><a href="/terms-conditions">Terms &amp; Conditions</a>&nbsp;<a href="/privacy-policy">Privacy policy</a>&nbsp;&nbsp;<a href="/accessibility">Accessibility</a>&nbsp;<a href="/sitemap">Sitemap</a>&nbsp;<a href="/contact">Contact</a>&nbsp;
+<div class="footer-copy">&copy; EUROPEAN CYSTIC FIBROSIS SOCIETY 2026. All rights reserved. <a class="ext" href="http://www.vidavia.com" target="_blank">Website by VidaVia<span class="ext"><span class="element-invisible"> (link is external)</span></span></a></div>
+</div></div><div class="az-element az-row row text-left az-row--sm" style="" data-az-id="fza31t6w" data-azb="az_row" data-azat-device="sm" data-azat-el_class="text-left" data-azcnt="true"><div class="az-element az-ctnr az-column text-left az-util-vertical-centering col-sm-3" style="" data-az-id="m46ztmii" data-azb="az_column" data-azat-width="1/4" data-azat-vertical_centering="yes" data-azat-el_class="text-left" data-azcnt="true"><div class="az-element az-image" data-az-id="sv5kqdtn" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/Facebook%20Logo.png?fid=8528" data-azat-width="50px" data-azat-height="50px" data-azat-link="https://www.facebook.com/EuropeanCysticFibrosisSociety/" data-azat-link_target="_blank"><a href="https://www.facebook.com/EuropeanCysticFibrosisSociety/" target="_blank"><img src="https://www.ecfs.eu/sites/default/files/Facebook%20Logo.png?fid=8528" alt="" title="" style="width: 50px; height: 50px;"></a></div></div><div class="az-element az-ctnr az-column  az-util-vertical-centering col-sm-3" style="" data-az-id="jklq2zer" data-azb="az_column" data-azat-width=" 1/4 " data-azat-vertical_centering="yes" data-azcnt="true"><div class="az-element az-image" data-az-id="ua9yslwi" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/LinkedIn%20Logo.png?fid=8527" data-azat-width="50px" data-azat-height="50px" data-azat-link="https://fr.linkedin.com/company/european-cystic-fibrosis-society" data-azat-link_target="_blank"><a href="https://fr.linkedin.com/company/european-cystic-fibrosis-society" target="_blank"><img src="https://www.ecfs.eu/sites/default/files/LinkedIn%20Logo.png?fid=8527" alt="" title="" style="width: 50px; height: 50px;"></a></div></div><div class="az-element az-ctnr az-column  az-util-vertical-centering col-sm-3" style="" data-az-id="0b7nvvid" data-azb="az_column" data-azat-width=" 1/4 " data-azat-vertical_centering="yes" data-azcnt="true"><div class="az-element az-image" data-az-id="pe0nt79p" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/Instagram%20Logo.png?fid=8530" data-azat-width="50px" data-azat-height="50px" data-azat-link="https://www.instagram.com/europeancysticfibrosissociety/" data-azat-link_target="_blank"><a href="https://www.instagram.com/europeancysticfibrosissociety/" target="_blank"><img src="https://www.ecfs.eu/sites/default/files/Instagram%20Logo.png?fid=8530" alt="" title="" style="width: 50px; height: 50px;"></a></div></div><div class="az-element az-ctnr az-column  col-sm-3" style="" data-az-id="6c3yvn93" data-azb="az_column" data-azat-width=" 1/4" data-azcnt="true"><div class="az-element az-image" data-az-id="cmmt9csq" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/YouTube%20Logo.png?fid=8531" data-azat-width="50px" data-azat-height="50px" data-azat-link="https://www.youtube.com/@EuropeanCFsociety" data-azat-link_target="_blank"><a href="https://www.youtube.com/@EuropeanCFsociety" target="_blank"><img src="https://www.ecfs.eu/sites/default/files/YouTube%20Logo.png?fid=8531" alt="" title="" style="width: 50px; height: 50px;"></a></div></div></div></div><div class="az-element az-ctnr az-column  col-sm-3 az-util-vertical-centering" style="" data-az-id="w4rnybor" data-azb="az_column" data-azat-width=" 1/4" data-azat-vertical_centering="yes" data-azcnt="true"><div class="az-element az-image" data-az-id="r98m4q4w" data-azb="az_image" data-azat-image="https://www.ecfs.eu/sites/default/files/logos-ecfs/261104_ECFS%20plain%20white%20logo-Color.png?fid=8533" data-azat-height=""><img src="https://www.ecfs.eu/sites/default/files/logos-ecfs/261104_ECFS%20plain%20white%20logo-Color.png?fid=8533" alt="" title="" style="width: 100%;"></div></div></div></div></div>
+</div>  </div>
+  </div>
+</div>
+
+</section>
+  </div>
+              </div>
+</footer>
+
+  <script>var eu_cookie_compliance_cookie_name = "cookie-agreed";</script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_Llgek5Zasqh0wiimoKH-uIdmSIEO0i9Cbi7UdXEdRgw.js"></script>
+<script src="https://www.ecfs.eu/sites/default/files/js/js_MRdvkC2u4oGsp5wVxBG1pGV5NrCPW3mssHxIn6G9tGE.js"></script>
+<div style="display:none">txdvioawpf01</div><div style="display:none">sfy39587stp17</div><script type="text/javascript">
+    //<![CDATA[
+
+    jQuery(document).ready(function($)
+	{
+		$("div.sidebar-nav ul.nav li.dropdown").find("a:first").append(' <b class="caret">');
+
+		/* The following is a direct copy of the behavioural script from previous live site - this needs to be checked/pruned. */
+
+		//Add a 'Home' item to the CF Research News left nav menu
+		//$( ".section-cf-research-news .region-sidebar-first" ).prepend( "<h2>Test</h2>" );
+		$("#block-views-cf-research-news-block").prepend("<h2 class='main-block-title'>CF Research News</h2><h2 class='block-title'><a href='/publications/cf-research-news'>Home</a></h2>");
+		$("#block-views-035f2a86f7f62564ecf778a8577ad317").prepend("<h2 class='main-block-title'>Consensus Reports</h2><h2 class='block-title'><a href='/publications/consensus-reports'>Home</a></h2>");
+		$("#block-views-0798b82914362306f2ebad72ded68094").prepend("<h2 class='main-block-title'>Free Access Articles</h2><h2 class='block-title'><a href='/publications/free-access-articles'>Home</a></h2>");
+		$("#block-views-resources-ecfs-guidelines-block").prepend("<h2 class='main-block-title'>All Resources</h2><h2 class='block-title'><a href='/publications/ecfs-guidelines'>Home</a></h2>");
+		$("#block-views-resources-cf-literature-block").prepend("<h2 class='main-block-title'>All Resources</h2><h2 class='block-title'><a href='/publications/cf-literature'>Home</a></h2>");
+		$("#block-views-resources-all-block").prepend("<h2 class='main-block-title'>All Resources</h2><h2 class='block-title'><a href='/publications/resources'>Home</a></h2>");
+
+		//open pdfs in external links
+		$(".views-field-field-research-article-document span.file a").attr('target', '_blank');
+
+		// Allow any Resource Article to have automatic links on any reference fields that are URLs
+		$('.zzz-disable-zzz-views-field-field-research-article-refs div.field-content').each(function() {
+			// Get the content
+			var str = $(this).html();
+			// Set the regex string
+			// console.log(str);
+			/*
+			var regex = '/(https?:\/\/([-\w\.]+)+(:\d+)?(\/([\w\/_\.]*(\?\S+)?)?)?)/ig';
+			// Replace plain text links by hyperlinks
+			var replaced_text = str.replace(regex, "<a href='$1' target='_blank'>$1</a>");
+			// Echo link
+			$(this).html(replaced_text);
+			*/
+
+			var re = /(https?:\/\/(([-\w\.]+)+(:\d+)?(\/([\w/_\.]*(\?\S+)?)?)?))/g;
+			$(this).html(str.replace(re, "<a href=\"$1\" target='_blank' title=\"\">$1</a>"));
+		});
+
+		/* Resource Article Edit Screen - expand theme selector fully */
+		$(function() {
+			$("#edit-field-research-article-theme-und").css("height", parseInt($("#edit-field-research-article-theme-und option").length) * 20);
+		});
+
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-firstname-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-first-name').val($(this).val());
+		});
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-lastname-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-last-name').val($(this).val());
+		});
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-address-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-street1').val($(this).val());
+		});
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-postalcode-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-postal-code').val($(this).val());
+		});
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-city-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-city').val($(this).val());
+		});
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-phone-und-0-value').on('keyup', function() {
+			$('.page-user-register #edit-address-phone').val($(this).val());
+		});
+
+
+		$('.page-user-register #edit-profile-personal-information-field-profile-user-country-und').on('change', function() {
+			//$('.page-user-register #edit-address-country').val($(this).val());
+			//$('.page-user-register #edit-address-country option[value="Afghanistan"]')
+			$('.page-user-register #edit-address-country option:contains(' + $(this).val() + ')').prop('selected', true);
+			$('.page-user-register #edit-address-country').trigger('change');
+			console.log($(this).val());
+		});
+
+		//Give the root items of the Project page menus the href of the first item in that section
+		$('.region-sidebar-first.conf-menu > ul.menu > li.expanded').each(function() {
+			//console.log($(this).find(">:nth-child(2) a").attr('href'));
+			//console.log($(this).find(">:nth-child(1)").attr('href'));
+			//console.log($(this));
+			//console.log($(this).find(">:nth-child(1)"));
+			$(this).find(">:nth-child(1)").attr('href', $(this).find(">:nth-child(2) a").attr('href'));
+		});
+
+		$('.page-user-register #edit-uc-addresses .fieldset-legend').html('Billing address')
+		/*
+		//Add a copy profile address to billing address
+		var $ctrl = $('<input/>').attr({ type: 'checkbox', name:'copyadd'});
+		var $lbl =  '<label style="display: inline">Copy profile address</label>';
+
+		//$ctrl.postpend($lbl);
+		$(".page-user-register #edit-uc-addresses").prepend($ctrl);
+		$ctrl.after($lbl);
+
+		$ctrl.click(function() {
+			if($ctrl.attr('checked')) {
+				$('#edit-address-first-name').val($('#edit-profile-personal-information-field-profile-firstname-und-0-value').val());
+				$('#edit-address-last-name').val($('#edit-profile-personal-information-field-profile-lastname-und-0-value').val());
+				$('#edit-address-company').val($('#edit-profile-personal-information-field-profile-institute-und-0-value').val());
+				$('#edit-address-street1').val($('#edit-profile-personal-information-field-profile-address-und-0-value').val());
+				$('#edit-address-city').val($('#edit-profile-personal-information-field-profile-city-und-0-value').val());
+				//$('#edit-address-country').val($('#edit-profile-personal-information-field-profile-user-country-und').val());
+				var selectedCountry = $('#edit-profile-personal-information-field-profile-user-country-und').val();
+				$("select option").filter(function() {
+					//may want to use $.trim in here
+					return $(this).text() == selectedCountry; 
+				}).attr('selected', true).change();
+				$('#edit-address-postal-code').val($('#edit-profile-personal-information-field-profile-postalcode-und-0-value').val());
+				$('#edit-address-phone').val($('#edit-profile-personal-information-field-profile-phone-und-0-value').val());
+			}else{
+				$('#edit-address-first-name').val('');
+				$('#edit-address-last-name').val('');
+				$('#edit-address-company').val('');
+				$('#edit-address-street1').val('');
+				$('#edit-address-city').val('');
+				
+				$('#edit-address-postal-code').val('');
+				$('#edit-address-phone').val('');
+			}
+		});
+		*/
+
+
+		//Add span to basic page's document download pane
+		$('.field-name-field-page-associated-documents').prepend('<span class="headerpic"><a href="/docshelp" class="qtip-tip" title="" rel="/docshelp.html"><img src="/sites/all/themes/zen_ecfs/images/help.png" border="0"></a></span>');
+		$('.field-name-field-project-documents').prepend('<span class="headerpic"><a href="/docshelp" class="qtip-tip" title="" rel="/docshelp.html"><img src="/sites/all/themes/zen_ecfs/images/help.png" border="0"></a></span>');
+		$('.field-name-field-conference-documents').prepend('<span class="headerpic"><a href="/docshelp" class="qtip-tip" title="" rel="/docshelp.html"><img src="/sites/all/themes/zen_ecfs/images/help.png" border="0"></a></span>');
+
+		$('a.qtip-tip').each(function() {
+			$(this).qtip({
+				content: {
+					text: function(event, api) {
+						$.ajax({
+								url: api.elements.target.attr('rel') // Use href attribute as URL
+							})
+							.then(function(content) {
+								// Set the tooltip content upon successful retrieval
+								api.set('content.text', content);
+							}, function(xhr, status, error) {
+								// Upon failure... set the tooltip content to error
+								api.set('content.text', status + ': ' + error);
+							});
+
+						return 'Loading...'; // Set some initial text
+					}
+				},
+				position: {
+					viewport: $(window)
+				},
+				style: 'qtip-wiki'
+			});
+		});
+
+		//Accordion for panel collapse areas (e.g. DNWG Working Group home page)
+		$('#collapseArea> div').hide();
+		$('#collapseArea> h3').click(function() {
+			if ($(this).hasClass('acc-open'))
+				$(this).removeClass('acc-open')
+			else {
+				$(this).addClass('acc-open');
+				//.siblings('h3.acc-open').removeClass('acc-open');
+			}
+			$(this).next('div').slideToggle('fast');
+			//.siblings('div:visible').slideUp('fast');
+		});
+
+		/* End of direct copy of script from previous live site. */
+
+		/* From original custom.js... */
+
+		var url = document.location + "";
+
+		var exercise_wg_link = jQuery('a[href="/ecfs_exercise_wg"]');
+		var dnwg_wg_link = jQuery('a[href="/ecfs_dnwg"]');
+
+
+		if (url.split('/').pop() == 'ecfs_exercise_wg') {
+			exercise_wg_link.click(function() {
+				exercise_wg_link.unbind();
+			});
+		} else {
+			exercise_wg_link.click(function() {
+				document.location = '/ecfs_exercise_wg';
+			});
+			dnwg_wg_link.click(function() {
+				document.location = '/ecfs_dnwg';
+			});
+		}
+
+		if (url.split('/').pop() == 'ecfs_dnwg') {
+			dnwg_wg_link.click(function() {
+				dnwg_wg_link.unbind();
+			});
+		} else {
+			exercise_wg_link.click(function() {
+				document.location = '/ecfs_exercise_wg';
+			});
+			dnwg_wg_link.click(function() {
+				document.location = '/ecfs_dnwg';
+			});
+		}
+
+		var checkoutKITPaymentOption = jQuery('input#edit-panes-payment-payment-method-kit-interface');
+		var checkoutKITPaymentOptionParent = checkoutKITPaymentOption.parent();
+		var checkoutKITPaymentOptionGrandParent = checkoutKITPaymentOptionParent.parent();
+		checkoutKITPaymentOptionGrandParent.hide();
+		// var checkoutKITPaymentOptionLabel = checkoutKITPaymentOptionParent.find('label');
+		// checkoutKITPaymentOptionLabel.hide();
+		// checkoutKITPaymentOption.hide();
+
+		/* End of original custom.js */
+
+		/* Election links */
+		var anonymousUser = $("body").hasClass("not-logged-in");
+		if (anonymousUser) {
+			$('.vote-online-here-button').hide();
+			$('.vote-log-in-link').show();
+		} else {
+			$('.vote-online-here-button').show();
+			$('.vote-log-in-link').hide();
+		}
+
+		$.initialise_jstree_projects = function() {
+			$('#jstree-projects').jstree({
+				'plugins': ['types'],
+				'types': {
+					"types": {
+						"wg": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/1.WorkingGroup.png"
+							}
+						},
+						"project": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/23b.MyProjects.png"
+							}
+						},
+						"folder": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/4.FolderOpen.png"
+							}
+						},
+						"file-docx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-doc": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-xlsx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-xls": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-ppt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-pptx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-txt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/36.text.png"
+							}
+						},
+						"file-pdf": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/34.pdf.png"
+							}
+						}
+					}
+				},
+				'core': {
+					'data': {
+						"url": "/collab-projectsandgroups",
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					},
+					'themes': {
+						'responsive': true
+					}
+				}
+			})
+			$("#jstree-projects").on("select_node.jstree",
+				function(evt, data) {
+					/* alert(data.node.text); */
+					/* alert("node_id: " +data.node.data.route);  */
+					$('#jstree-folders').jstree(true).settings.core.data.url = "/collab-" + data.node.data.class + "-folders?folderid=" + data.node.data.route;
+					$('#jstree-folders').jstree(true).refresh();
+					/* $('#jstree-files').parent().html('<div id="#jstree-files"></div>'); */
+				}
+			);
+
+			$("#jstree-projects").on('loaded.jstree', function() {
+				$("#jstree-projects").jstree('open_all');
+				var myTree = $("#jstree-folders").jstree(true);
+				$("#jstree-folders .jstree-leaf, .jstree-anchor").each(function() {
+					myTree.delete_node($(this).attr('id'));
+				});
+				var myTree = $("#jstree-files").jstree(true);
+				$("#jstree-files .jstree-leaf, .jstree-anchor").each(function() {
+					myTree.delete_node($(this).attr('id'));
+				});
+				$('#jstree-projects').jstree(true).refresh(); // force bind of refresh event
+			});
+			$("#jstree-projects").bind("refresh.jstree", function(e, data) {
+				$(this).jstree("open_all");
+
+				var myTree = $("#jstree-files").jstree(true);
+				$("#jstree-files .jstree-leaf, .jstree-anchor").each(function() {
+					myTree.delete_node($(this).attr('id'));
+				});
+
+				/* Update the folders list based on the first project node */
+				$('#jstree-projects li').each(function(index, value) {
+					var node = $("#jstree-projects").jstree().get_node(this.id);
+					var lvl = node.parents.length;
+					var idx = index;
+					/* console.log('node index = ' + idx + ' level = ' + lvl); */
+					if (lvl == 1) {
+						/* $('#jstree-folders').jstree(true).settings.core.data.url = "/collab-documents?parentType=" + node.data.class + "&parentid=" + node.data.folderId + "&folderid=" + node.data.folderId; */
+						$('#jstree-folders').jstree(true).settings.core.data.url = "/collab-" + node.data.class + "-folders?folderid=" + node.data.route;
+					}
+					$('#jstree-folders').jstree(true).refresh();
+					return false; // break the loop
+				});
+
+
+			})
+		}
+
+		$.initialise_jstree_folders = function() {
+			$('#jstree-folders').jstree({
+				'plugins': ['types'],
+				'types': {
+					"types": {
+						"wg": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/1.WorkingGroup.png"
+							}
+						},
+						"project": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/23b.MyProjects.png"
+							}
+						},
+						"folder": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/4.FolderOpen.png"
+							}
+						},
+						"file-docx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-doc": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-xlsx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-xls": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-ppt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-pptx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-txt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/36.text.png"
+							}
+						},
+						"file-pdf": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/34.pdf.png"
+							}
+						}
+					}
+				},
+				'core': {
+					'data': {
+						/* "url" : "/collab-projectsandgroups", */
+						"dataType": "json" // needed only if you do not supply JSON headers
+					},
+					'themes': {
+						'responsive': true,
+						'stripes': false
+					}
+				}
+			})
+
+			$("#jstree-folders").on('loaded.jstree', function() {
+				$("#jstree-folders").jstree('open_all');
+				var myTree = $("#jstree-files").jstree(true);
+				$("#jstree-files .jstree-leaf, .jstree-anchor").each(function() {
+					myTree.delete_node($(this).attr('id'));
+				});
+			});
+			$("#jstree-folders").bind("refresh.jstree", function(e, data) {
+				$(this).jstree("open_all");
+
+				/* Update the files list based on the first folder node */
+				$('#jstree-folders li').each(function(index, value) {
+					var node = $("#jstree-folders").jstree().get_node(this.id);
+					var lvl = node.parents.length;
+					var idx = index;
+					/* console.log('node index = ' + idx + ' level = ' + lvl); */
+					if (lvl == 1) {
+						$('#jstree-files').jstree(true).settings.core.data.url = "/collab-documents?parentType=" + node.data.class + "&parentid=" + node.data.folderId + "&folderid=" + node.data.folderId;
+					}
+					$('#jstree-files').jstree(true).refresh();
+					return false; // break the loop
+				});
+
+			});
+
+			$("#jstree-folders").on("select_node.jstree",
+				function(evt, data) {
+					/* alert(data.node.text); */
+					/* alert("node_id: " +data.node.data.route);  */
+
+					$('#jstree-folders li').each(function(index, value) {
+						var node = $("#jstree-folders").jstree().get_node(this.id);
+						var lvl = node.parents.length;
+						var idx = index;
+						/* console.log('node index = ' + idx + ' level = ' + lvl); */
+						if (lvl == 1) {
+							/* This is ok as a top node candidate (we should only have one of these in the folders tree */
+							/* alert(node.data.class + " : " + node.data.folderId + " : " + data.node.data.folderId);  */
+							$('#jstree-files').jstree(true).settings.core.data.url = "/collab-documents?parentType=" + node.data.class + "&parentid=" + node.data.folderId + "&folderid=" + data.node.data.folderId;
+						}
+						$('#jstree-files').jstree(true).refresh();
+						return false; // break the loop
+					});
+				}
+			);
+		}
+
+		$.initialise_jstree_files = function() {
+			$('#jstree-files').jstree({
+				'plugins': ["types"],
+				"types": {
+					"root": {
+						"icon": "glyphicon glyphicon-plus"
+					},
+					"child": {
+						"icon": "glyphicon glyphicon-leaf"
+					},
+					"file-docx": {
+						"icon": {
+							"icon": "https://www.ecfs.eu/sites/default/files/collab-icons/37.word.png"
+						}
+					},
+					"docx": {
+						"icon": {
+							"icon": "https://www.ecfs.eu/sites/default/files/collab-icons/37.word.png"
+						}
+					},
+					"default": {}
+
+				},
+				'core': {
+					'data': {
+						/* "url" : "/collab-projectsandgroups", */
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					},
+					'themes': {
+						'responsive': true,
+						'dots': false,
+						'stripes': false
+					}
+				}
+			})
+
+			$("#jstree-files").on("select_node.jstree",
+				function(evt, data) {
+					url = "/collab-download-document?docid=" + data.node.data.docId;
+					var win = window.open(url, 'downloadDoc');
+					if (win) {
+						//Browser has allowed it to be opened
+						win.focus();
+					} else {
+						//Browser has blocked it
+						alert('Please allow popups for this website');
+					}
+				}
+			);
+		}
+
+		$.copyTextToClipboard = function(textString) {
+			// Create a dummy input to copy the string array inside it
+			var dummy = document.createElement("input");
+			// Add it to the document
+			document.body.appendChild(dummy);
+			// Set its ID
+			dummy.setAttribute("id", "dummy_id");
+			dummy.setAttribute("type", "text");
+			// Output the array into it  
+			document.getElementById("dummy_id").value = textString;
+			// Select it
+			dummy.select();
+			// Copy its contents
+			document.execCommand("copy");
+			// Remove it as its not needed anymore
+			document.body.removeChild(dummy);
+		}
+
+		if (top.location.pathname === '/test-collab-integration') {
+			$('#jstree-projects').jstree({
+				'core': {
+					'data': {
+						"url": "/collab-projectsandgroups",
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					}
+				}
+			})
+			$('#jstree-folders').jstree({
+				'core': {
+					'data': {
+						"url": "/collab-projectsandgroups",
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					}
+				}
+			})
+			$('#jstree-files').jstree({
+				'core': {
+					'data': {
+						"url": "/collab-projectsandgroups",
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					}
+				}
+			})
+		}
+
+		$("#jstree_projects_refresh").click(function() {
+			$('#jstree-projects').jstree(true).refresh();
+			var node = $("#jstree-projects");
+			$.copyTextToClipboard($('#jstree-projects').jstree(true).settings.core.data.url);
+		});
+		$("#jstree_folders_refresh").click(function() {
+			$('#jstree-folders').jstree(true).refresh();
+		});
+		$("#jstree_files_refresh").click(function() {
+			$('#jstree-files').jstree(true).refresh();
+		});
+
+		$("#jstree_projects_copy_embed").click(function() {
+			var url = $('#jstree-projects').jstree(true).settings.core.data.url;
+			var snippet = "<div class='jstree-projects-custom'";
+			snippet += " data-clb-url='" + url + "'";
+			if ($('#jstree-group-name').val().length > 0) {
+				var group_name = $('#jstree-group-name').val().trim();
+				snippet += " data-clb-grp='" + group_name + "'";
+			}
+			snippet += "></div>";
+			$.copyTextToClipboard(snippet);
+		});
+		$("#jstree_projects_public_copy_embed").click(function() {
+			var url = $('#jstree-projects').jstree(true).settings.core.data.url + "-public";
+			var snippet = "<div class='jstree-projects-custom'";
+			snippet += " data-clb-url='" + url + "'";
+			if ($('#jstree-group-name').val().length > 0) {
+				var group_name = $('#jstree-group-name').val().trim();
+				snippet += " data-clb-grp='" + group_name + "'";
+			}
+			snippet += "></div>";
+			$.copyTextToClipboard(snippet);
+		});
+		$("#jstree_projects_members_copy_embed").click(function() {
+			var url = $('#jstree-projects').jstree(true).settings.core.data.url + "-members";
+			var snippet = "<div class='jstree-projects-custom'";
+			snippet += " data-clb-url='" + url + "'";
+			if ($('#jstree-group-name').val().length > 0) {
+				var group_name = $('#jstree-group-name').val().trim();
+				snippet += " data-clb-grp='" + group_name + "'";
+			}
+			snippet += "></div>";
+			$.copyTextToClipboard(snippet);
+		});
+
+		$("#jstree_folders_copy_embed").click(function() {
+			var url = $('#jstree-folders').jstree(true).settings.core.data.url;
+			var snippet = "<div class='jstree-folders-custom'";
+			snippet += " data-clb-url='" + url + "'";
+			if ($('#jstree-group-name').val().length > 0) {
+				var group_name = $('#jstree-group-name').val().trim();
+				snippet += " data-clb-grp='" + group_name + "'";
+			}
+			snippet += "></div>";
+			$.copyTextToClipboard(snippet);
+		});
+		$("#jstree_files_copy_embed").click(function() {
+			var url = $('#jstree-files').jstree(true).settings.core.data.url;
+			var snippet = "<div class='jstree-files-custom'";
+			snippet += " data-clb-url='" + url + "'";
+			if ($('#jstree-group-name').val().length > 0) {
+				var group_name = $('#jstree-group-name').val().trim();
+				snippet += " data-clb-grp='" + group_name + "'";
+			}
+			snippet += "></div>";
+			$.copyTextToClipboard(snippet);
+		});
+
+		$('.jstree-projects-custom').each(function(index, item) {
+			$(item).html('<div class="jstree-projects-panel"></div>');
+		});
+		$('.jstree-folders-custom').each(function(index, item) {
+			$(item).html('<div class="jstree-folders-panel"></div>');
+		});
+		$('.jstree-files-custom').each(function(index, item) {
+			$(item).html('<div class="jstree-files-panel"></div>');
+		});
+
+		$.initialise_jstree_projects(); // this is defined above
+		$.initialise_jstree_folders(); // this is defined above
+		$.initialise_jstree_files(); // this is defined above
+
+		$('.jstree-projects-panel').each(function(index, item)
+		{
+			var url = $(item).parent().data('clb-url');
+			var grp = $(item).parent().data('clb-grp');
+			var projectsPanelSelector = "jstree-projects-custom[data-clb-grp=" + grp + "] div.jstree-projects-panel";
+			var foldersPanelSelector = "jstree-folders-custom[data-clb-grp=" + grp + "] div.jstree-folders-panel";
+			var filesPanelSelector = "jstree-files-custom[data-clb-grp=" + grp + "] div.jstree-files-panel";
+
+			$(item).jstree({
+				'plugins': ['types'],
+				'types': {
+					"types": {
+						"wg": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/1.WorkingGroup.png"
+							}
+						},
+						"project": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/23b.MyProjects.png"
+							}
+						},
+						"folder": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/4.FolderOpen.png"
+							}
+						},
+						"file-docx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-doc": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-xlsx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-xls": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-ppt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-pptx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-txt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/36.text.png"
+							}
+						},
+						"file-pdf": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/34.pdf.png"
+							}
+						}
+					}
+				},
+				'core': {
+					'data': {
+						"url": url,
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					},
+					'themes': {
+						'responsive': true
+					}
+				}
+			})
+
+			$(item).on("select_node.jstree",
+				function(evt, data) {
+                                         if (data.node.data)
+                                         {
+                                               if ($("." + foldersPanelSelector).jstree(true).settings)
+                                               {
+					          $("." + foldersPanelSelector).jstree(true).settings.core.data.url = "/collab-" + data.node.data.class + "-folders?folderid=" + data.node.data.route;
+                                               }
+					if ($("." + foldersPanelSelector).length)
+                                        {
+                                            $("." + foldersPanelSelector).jstree(true).refresh();
+                                        }
+                                        }
+				}
+			);
+
+			$(item).on('loaded.jstree', function() {
+				$("." + projectsPanelSelector).jstree('open_all');
+				var myTree = $("." + foldersPanelSelector).jstree(true);
+				if (myTree) {
+					$("." + foldersPanelSelector + " .jstree-leaf, .jstree-anchor").each(function() {
+						myTree.delete_node($(this).attr('id'));
+					});
+					var myTree = $("." + filesPanelSelector).jstree(true);
+					$("." + filesPanelSelector + " .jstree-leaf, .jstree-anchor").each(function() {
+						myTree.delete_node($(this).attr('id'));
+					});
+				}
+				$("." + projectsPanelSelector).jstree(true).refresh(); // force bind of refresh event
+			});
+			
+			$("." + projectsPanelSelector).bind("refresh.jstree", function(e, data) {
+				$(this).jstree("open_all");
+
+				var myTree = $("." + filesPanelSelector).jstree(true);
+				$("." + filesPanelSelector + " .jstree-leaf, .jstree-anchor").each(function() {
+					myTree.delete_node($(this).attr('id'));
+				});
+
+				/* Update the folders list based on the first project node */
+				$("." + projectsPanelSelector + " li").each(function(index, value) {
+					var node = $("." + projectsPanelSelector).jstree().get_node(this.id);
+                                        if (node.data)
+                                        {
+					var lvl = node.parents.length;
+					var idx = index;
+					if (lvl == 1) {
+                                                 if ($("." + foldersPanelSelector).length)
+                                                 {
+						    $("." + foldersPanelSelector).jstree(true).settings.core.data.url = "/collab-" + node.data.class + "-folders?folderid=" + node.data.route;
+                                                 }
+					}
+                                        }
+					$("." + foldersPanelSelector).jstree(true).refresh();
+					return false; // break the loop
+				});
+			})
+		});
+
+		$('.jstree-folders-panel').each(function(index, item)
+		{
+			var url = $(item).parent().data('clb-url');
+			var grp = $(item).parent().data('clb-grp');
+			var projectsPanelSelector = "jstree-projects-custom[data-clb-grp=" + grp + "] div.jstree-projects-panel";
+			var foldersPanelSelector = "jstree-folders-custom[data-clb-grp=" + grp + "] div.jstree-folders-panel";
+			var filesPanelSelector = "jstree-files-custom[data-clb-grp=" + grp + "] div.jstree-files-panel";
+
+			$(item).jstree({
+				'plugins': ['types'],
+				'types': {
+					"types": {
+						"wg": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/1.WorkingGroup.png"
+							}
+						},
+						"project": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/23b.MyProjects.png"
+							}
+						},
+						"folder": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/4.FolderOpen.png"
+							}
+						},
+						"file-docx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-doc": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/37.word.png"
+							}
+						},
+						"file-xlsx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-xls": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/33.excel.png"
+							}
+						},
+						"file-ppt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-pptx": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/35.powerpoint.png"
+							}
+						},
+						"file-txt": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/36.text.png"
+							}
+						},
+						"file-pdf": {
+							"icon": {
+								"image": "/sites/default/files/collab-icons/34.pdf.png"
+							}
+						}
+					}
+				},
+				'core': {
+					'data': {
+						"url" : url,
+						"dataType": "json" // needed only if you do not supply JSON headers
+					},
+					'themes': {
+						'responsive': true,
+						'stripes': false
+					}
+				}
+			})
+
+			$(item).on('loaded.jstree', function()
+			{
+				$("." + foldersPanelSelector).jstree('open_all');
+				var myTree = $("." + filesPanelSelector).jstree(true);
+				if (myTree)
+				{
+					$("." + filesPanelSelector + " .jstree-leaf, .jstree-anchor").each(function()
+					{
+						myTree.delete_node($(this).attr('id'));
+					});
+				}
+				$("." + foldersPanelSelector).jstree(true).refresh(); // force bind of refresh event
+			})
+			
+			$("." + foldersPanelSelector).bind("refresh.jstree", function(e, data)
+			{
+				$(this).jstree("open_all");
+
+				/* Update the files list based on the first folder node */
+				$("." + foldersPanelSelector + " li").each(function(index, value)
+				{
+					var node = $("." + foldersPanelSelector).jstree().get_node(this.id);
+                                        if (node.data)
+                                        {
+					var lvl = node.parents.length;
+					var idx = index;
+					if (lvl == 1)
+					{
+						if ($("." + filesPanelSelector).length)
+                                                {
+                                                        $("." + filesPanelSelector).jstree(true).settings.core.data.url = "/collab-documents?parentType=" + node.data.class + "&parentid=" + node.data.folderId + "&folderid=" + node.data.folderId;
+                                               }
+					}
+					if ($("." + filesPanelSelector).length)
+                                        {
+                                            $("." + filesPanelSelector).jstree(true).refresh();
+                                        }
+                                        }
+					return false; // break the loop
+				});
+			});
+
+			$(item).on("select_node.jstree", function(evt, data)
+			{
+				/* alert(data.node.text); */
+				/* alert("node_id: " +data.node.data.route);  */
+
+				$("." + foldersPanelSelector + " li").each(function(index, value)
+				{
+					var node = $("." + foldersPanelSelector).jstree().get_node(this.id);
+                                        if (node.data)
+                                        {
+					var lvl = node.parents.length;
+					var idx = index;
+					if (lvl == 1)
+					{
+						/* This is ok as a top node candidate (we should only have one of these in the folders tree */
+                                                 if ($("." + filesPanelSelector))
+                                                 {
+                                                     if ($("." + filesPanelSelector).jstree(true).settings)
+                                                     {
+						        $("." + filesPanelSelector).jstree(true).settings.core.data.url = "/collab-documents?parentType=" + node.data.class + "&parentid=" + node.data.folderId + "&folderid=" + data.node.data.folderId;
+                                                      }
+                                                 }
+					}
+					if ($("." + filesPanelSelector).length)
+                                        {
+                                              $("." + filesPanelSelector).jstree(true).refresh();
+                                        }
+                                        }
+					return false; // break the loop
+				});
+			});
+		});
+
+		$('.jstree-files-panel').each(function(index, item)
+		{
+			var url = $(item).parent().data('clb-url');
+			var grp = $(item).parent().data('clb-grp');
+			var projectsPanelSelector = "jstree-projects-custom[data-clb-grp=" + grp + "] div.jstree-projects-panel";
+			var foldersPanelSelector = "jstree-folders-custom[data-clb-grp=" + grp + "] div.jstree-folders-panel";
+			var filesPanelSelector = "jstree-files-custom[data-clb-grp=" + grp + "] div.jstree-files-panel";
+
+			$(item).jstree({
+				'plugins': ["types"],
+				"types": {
+					"root": {
+						"icon": "glyphicon glyphicon-plus"
+					},
+					"child": {
+						"icon": "glyphicon glyphicon-leaf"
+					},
+					"file-docx": {
+						"icon": {
+							"icon": "https://www.ecfs.eu/sites/default/files/collab-icons/37.word.png"
+						}
+					},
+					"docx": {
+						"icon": {
+							"icon": "https://www.ecfs.eu/sites/default/files/collab-icons/37.word.png"
+						}
+					},
+					"default": {}
+
+				},
+				'core': {
+					'data': {
+						"url" : url,
+						"dataType": "json" // needed only if you do not supply JSON headers 
+					},
+					'themes': {
+						'responsive': true,
+						'dots': false,
+						'stripes': false
+					}
+				}
+			})
+
+			$("." + filesPanelSelector).on("select_node.jstree", function(evt, data)
+			{
+                                if (data.node.data)
+                                {
+				url = "/collab-download-document?docid=" + data.node.data.docId;
+				var win = window.open(url, 'downloadDoc');
+				if (win)
+				{
+					//Browser has allowed it to be opened
+					win.focus();
+				}
+				else
+				{
+					//Browser has blocked it
+					alert('Please allow popups for this website');
+				}
+                                }
+			});			
+		})
+
+
+
+	});
+	//]]>
+</script><div style="display:none">sfy39587stp16</div></body>
+</html>
+
+<!-- Page cached by Boost @ 2026-12-04 11:40:52, expires @ 2027-01-01 11:40:52, lifetime 4 weeks -->

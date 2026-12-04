@@ -1,0 +1,1001 @@
+[
+  {
+    "name": "affinity-proteomics",
+    "purpose": "Unified analysis pipeline for affinity-based proteomics platforms ,  Olink (PEA, NPX) and SomaLogic SomaScan (SOMAmer, RFU). Platform-aware QC, normalisation, differential abundance, volcano plots, heatmaps, and PCA.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/affinity-proteomics/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "analyze-fasta",
+    "purpose": "Analyze a single FASTA file (nucleotide or protein), compute sequence-level metrics (GC, ORFs, MW, pI, GRAVY, secondary-structure fractions) with Biopython, and write a Markdown report plus structured JSON for downstream chaining.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/analyze-fasta/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ancestry-risk-profiler",
+    "purpose": "Infers genetic super-population ancestry from a 23andMe/AncestryDNA file and computes ancestry-stratified odds ratios with an exploratory Ancestry Elevation Score (AES) showing where ancestry-specific GWAS effect sizes diverge from European reference estimates. The bundled demo panel requires user-supplied ancestry because high-Fst AIM coverage is below the automatic-inference floor.",
+    "version": "v1.4.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ancestry-risk-profiler/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "archaic-introgression",
+    "purpose": "Detect Neanderthal and Denisovan introgression segments from modern human genomes",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/archaic-introgression/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "arrayexpress-fetch",
+    "purpose": "Query metadata and download data from ArrayExpress, EMBL-EBI's functional genomics collection, now hosted inside BioStudies. Fetch study metadata by E-MTAB accession, list and classify files (IDF/SDRF MAGE-TAB, raw, processed), print the SDRF experimental design, download data by category, write a harmonised metadata.tsv, and build an nf-core/rnaseq or nf-core/scrnaseq samplesheet.csv from the SDRF.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/arrayexpress-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "article-data-fetcher",
+    "purpose": "Given an article DOI or PubMed ID, discover and download the genomics data files deposited by the authors (VCF, FASTA, H5AD, CSV, JSON, BAM, etc.) from public repositories such as GEO, ENA, Zenodo, Figshare, Dryad, and OSF.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/article-data-fetcher/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "bgpt-mcp",
+    "purpose": "Search scientific papers via the BGPT MCP server and retrieve structured experimental data ,  methods, results, conclusions, quality scores, and 25+ metadata fields per paper.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/bgpt-mcp/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "bigquery-public",
+    "purpose": "Run read-only SQL against BigQuery public datasets with local result capture, cost checks, and reproducibility outputs.",
+    "version": "v0.2.1",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/bigquery-public/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "bio-orchestrator",
+    "purpose": "Meta-agent that routes bioinformatics requests to specialised sub-skills. Handles file type detection, analysis planning, report generation, and reproducibility export.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/bio-orchestrator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "bioconductor-bridge",
+    "purpose": "Bioconductor package discovery, workflow guidance, setup inspection, and starter code generation grounded in official Bioconductor containers and BiocManager.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/bioconductor-bridge/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "bioqc-mcp",
+    "purpose": "Automated sequencing quality control and advanced visualization wrapping FastQC, MultiQC, and custom chart generation. Exposes an MCP stdio server for live AI integration alongside a ClawBio CLI runner.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/bioqc-mcp/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "biostudies-fetch",
+    "purpose": "Query metadata and download data from EMBL-EBI BioStudies, the database that describes biological studies and links their data across collections (ArrayExpress, BioImages, BioModels, EGA-linked studies and standalone submissions). Fetch study metadata by accession, list and download attached files, search across collections, and write a harmonised metadata.tsv.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/biostudies-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "busco-assessor",
+    "purpose": "Genome, transcriptome, and protein completeness assessment via BUSCO v6. Agentic lineage routing from organism description, all three BUSCO modes, auto-lineage support, and full demo mode without the BUSCO binary.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/busco-assessor/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "cell-detection",
+    "purpose": "Cell segmentation in fluorescence microscopy images. Supports Cellpose/cpsam (Cellpose 4.0) with additional backends planned. Produces segmentation masks, per-cell morphology metrics (area, diameter, centroid, eccentricity), overlay figures, and a report.md.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/cell-detection/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "celltype-specificity-profiler",
+    "purpose": "Given a gene and a single-cell atlas, compute how cell-type-specific its expression is ,  the tau specificity index, Sarle's expression bimodality coefficient, and the cell types that drive the signal; a pure analytic transform that chains downstream of scrna-embedding.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/celltype-specificity-profiler/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "claw-amplicon-qc",
+    "purpose": "16S/18S rRNA amplicon preprocessing ,  from raw paired-end FASTQ files through N removal and primer trimming, producing outputs ready for DADA2 quality filtering and denoising. Deliberately stops before quality-filtering decisions that require researcher judgment.",
+    "version": "v0.2.2",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/claw-amplicon-qc/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "claw-ancestry-pca",
+    "purpose": "Ancestry decomposition PCA against the Simons Genome Diversity Project",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/claw-ancestry-pca/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "claw-metagenomics",
+    "purpose": "Shotgun metagenomics profiling ,  taxonomy, resistome, and functional pathways",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/claw-metagenomics/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "claw-methylation-cycle",
+    "purpose": "Methylation cycle analysis ,  enzymatic activity profiles, Net Methylation Capacity, BH4 axis estimates, compound heterozygosity detection from SNP genotype data.",
+    "version": "v0.1.3",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/claw-methylation-cycle/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "claw-semantic-sim",
+    "purpose": "Semantic Similarity Index for disease research literature using PubMedBERT embeddings",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/claw-semantic-sim/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "clawpathy-autoresearch",
+    "purpose": "Eval-driven skill tuning. Given a task and an LLM-judge rubric, iteratively rewrites a SKILL.md until a downstream executor agent performs well against the judge. Low-code: all evaluation is LLM-as-judge, not deterministic Python.",
+    "version": "v1.0.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/clawpathy-autoresearch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "clinical-trial-finder",
+    "purpose": "Find clinical trials for a gene, variant, or condition from ClinicalTrials.gov + EUCTR, with FHIR R4 output",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/clinical-trial-finder/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "clinical-variant-prioritizer",
+    "purpose": "Screen a genotype set (array or WGS-derived) against OMIM-morbid, ACMG-SF and Hereditary-Cancer gene panels and prioritise carried variants by ClinVar significance, gnomAD frequency, inheritance model and zygosity, following the pathogenicity-screening method of Corpas et al. 2021 (Whole Genome Interpretation for a Family of Five).",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/clinical-variant-prioritizer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "clinical-variant-reporter",
+    "purpose": "Classify germline variants from VCF/BCF files according to the ACMG/AMP 2015 28-criteria evidence framework and generate clinical-grade interpretation reports with per-variant evidence audit trails and ACMG SF v3.2 secondary findings screening.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/clinical-variant-reporter/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "clinpgx",
+    "purpose": "Query the ClinPGx API for pharmacogenomic gene-drug data, clinical annotations, CPIC guidelines, and FDA drug labels",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/clinpgx/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "cnv-acmg-classifier",
+    "purpose": "Classify structural variants / copy-number variants (deletions and duplications) using the ClinGen / ACMG 2019 (Riggs et al. 2020) point framework and return a five-tier classification with a per-section evidence trail. Germline CNV interpretation, not SNV/indel.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/cnv-acmg-classifier/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "crispr-screen-triage",
+    "purpose": "Deterministic CRISPR screen hit ranking from local guide-level count tables",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/crispr-screen-triage/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "data-extractor",
+    "purpose": "Extract numerical data from scientific figure images using Claude vision + OpenCV calibration. Supports 26+ plot types including bar charts, scatter plots, forest plots, Kaplan-Meier curves, box plots, and more.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/data-extractor/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "de-summary",
+    "purpose": "Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready interpretation.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/de-summary/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "deepspot-m",
+    "purpose": "Transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. Scores a 224x224 tile and returns per-gene log1p-CPM values for any HGNC symbols you ask for, with a CSV, a report and a reproducibility bundle.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/deepspot-m/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "diff-visualizer",
+    "purpose": "Rich downstream visualisation and reporting for bulk RNA-seq differential expression and scRNA marker/contrast outputs.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/diff-visualizer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "dnasp",
+    "purpose": "Population genetics of pre-aligned DNA sequences or multi-sample VCFs using selected DnaSP 6 methods. Use for diversity, neutrality statistics, linkage disequilibrium, InDel polymorphism, divergence, MK, Ka/Ks and codon usage; not alignment, phasing or clinical interpretation.",
+    "version": "v0.6.1",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/dnasp/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "drug-photo",
+    "purpose": "Medication photo to personalised PGx dosage card via Claude vision ,  snap a pill, get genotype-informed guidance",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/drug-photo/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "drug-repurposing-screen",
+    "purpose": "Objective-driven pooled viability screen analysis: QC, hit calling, context-selectivity, biomarker sweep, and ranked repurposing candidates. Format-agnostic via schema.yaml + objective.yaml; includes offline demo.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/drug-repurposing-screen/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ena-fetch",
+    "purpose": "Query metadata and download sequencing data from the European Nucleotide Archive (ENA) via the Portal and Browser APIs. Works with ENA/SRA accessions (PRJEB/PRJNA studies, ERR/SRR/DRR runs, ERX/SRX experiments, SAMEA/SAMN samples), listing runs and FASTQ links, building custom file reports, running advanced metadata searches, and emitting a standardised metadata.tsv plus a pipeline-ready nf-core/rnaseq or nf-core/scrnaseq samplesheet.csv.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ena-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "eqtl-catalogue-region-fetch",
+    "purpose": "Fetch a region of cis-eQTL summary statistics from EBI eQTL Catalogue v7+\nvia tabix-on-FTP. Use when an agent needs eQTL beta / SE / p-value for\nevery variant in a window around a gene's TSS for one specific dataset\n(study \u00d7 tissue \u00d7 quantification method). Input: dataset_id, chromosome,\nstart, end, optional molecular_trait_id. Output: harmonised TSV slice.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/eqtl-catalogue-region-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "equity-scorer",
+    "purpose": "Compute HEIM diversity and equity metrics from VCF or ancestry data. Generates heterozygosity, FST, PCA plots, and a composite HEIM Equity Score with markdown reports.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/equity-scorer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "fastreer",
+    "purpose": "Phylogenetic distance matrices and trees from VCF or FASTA data using the fastreeR hybrid Java/Python toolkit (VCF2TREE, VCF2DIST, DIST2TREE, FASTA2DIST).",
+    "version": "v0.1.0",
+    "license": "GPL-3.0",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/fastreer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "fine-mapping",
+    "purpose": "Statistical fine-mapping of GWAS loci using SuSiE, SuSiE-inf, and Approximate Bayes Factors to identify credible sets and posterior inclusion probabilities (PIPs) for causal variant discovery. SuSiE-inf adds an infinitesimal polygenic component for improved calibration at well-powered loci.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/fine-mapping/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "flow-bio",
+    "purpose": "Flow.bio API bridge ,  authenticate, browse pipelines/samples/projects, search, upload data, launch pipeline executions, and check run status on any Flow instance.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/flow-bio/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "galaxy-bridge",
+    "purpose": "Galaxy tool discovery, intelligent guidance, and execution ,  8,000+ bioinformatics tools from usegalaxy.org with multi-signal scoring and workflow suggestions",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/galaxy-bridge/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "genome-compare",
+    "purpose": "Compare your genome to George Church (PGP-1) and estimate ancestry composition via IBS and EM admixture",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/genome-compare/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "genome-match",
+    "purpose": "Score genetic compatibility across all male-female pairings in a Genomebook generation",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/genome-match/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "geo-fetch",
+    "purpose": "Query metadata and download data from the NCBI Gene Expression Omnibus (GEO). Works with GEO accessions (GSE series, GSM samples, GPL platforms, GDS datasets) to search GEO DataSets, fetch series and sample metadata, list and download series matrix / SOFT / MINiML / supplementary files, fetch the SRA Run Selector files, and emit a standardised metadata.tsv plus a pipeline-ready nf-core/rnaseq or nf-core/scrnaseq samplesheet.csv.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/geo-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-annotation",
+    "purpose": "Predict gene and transcript structure (intervals, exons, strand) from a DNA sequence using the Genomic Intelligence DNA Annotation model, via the hosted /v1/tasks/annotation/predict API. Submitted asynchronously ,  the pipeline takes ~20 s for ~20 kbp.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-annotation/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-chromatin",
+    "purpose": "Predict chromatin state ,  histone marks, DNase, TF binding ,  across 919 tracks (DeepSEA-style) for DNA sequences, via the hosted Genomic Intelligence /v1/tasks/chromatin/predict API.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-chromatin/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-enhancer",
+    "purpose": "Predict enhancer activity in DNA sequences using the Genomic Intelligence G0 DeepSTARR model, via the hosted /v1/tasks/enhancer/predict API. Returns per-window activity scores.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-enhancer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-expression",
+    "purpose": "Predict tissue / cell-type expression (log TPM + TPM) from 9,198\u2013500,000 bp of DNA around a TSS, at least 4,599 bp each side (anything but exactly 9,198 bp needs --tss-index) using the Genomic Intelligence G0 Expression model, via the hosted /v1/tasks/expression/predict API. The model is conditioned on a free-text cell-type / assay description.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-expression/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-promoter",
+    "purpose": "Detect promoter regions in DNA sequences using the Genomic Intelligence G0 transformer (GENA-LM BERT Large), via the hosted /v1/tasks/promoter/predict API. Returns per-window promoter probabilities and called regions.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-promoter/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gi-splice",
+    "purpose": "Detect splice donor and acceptor sites in DNA sequences using the Genomic Intelligence G0 BigBird transformer, via the hosted /v1/tasks/splice/predict API. Returns per-position site probabilities and called sites.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gi-splice/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gwas-catalog-region-fetch",
+    "purpose": "Fetch a region of GWAS summary statistics from the NHGRI-EBI GWAS Catalog\nharmonised collection via tabix-on-FTP. Use when an agent needs GWAS beta /\nSE / p-value for every variant in a window for one specific study (GCST\naccession). Input: accession, chromosome, start, end. Output: harmonised\nTSV slice in canonical format.",
+    "version": "v0.2.1",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gwas-catalog-region-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gwas-lookup",
+    "purpose": "Federated variant lookup across 8 genomic databases ,  GWAS Catalog, Open Targets, PheWeb (UKB, FinnGen, BBJ), GTEx, and more.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gwas-lookup/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gwas-pipeline",
+    "purpose": "End-to-end GWAS automation wrapping PLINK2 for genotype QC and REGENIE for two-step whole-genome regression association testing. Produces Manhattan plots, QQ plots, clumped lead variants, and structured summary statistics.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gwas-pipeline/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gwas-prs",
+    "purpose": "Calculate polygenic population metrics from DTC genetic data using the PGS Catalog",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gwas-prs/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "gwas-sumstats-harmonize",
+    "purpose": "Harmonize GWAS summary statistics from any common format (GWAS-Catalog SSF, PLINK 1.9/2, REGENIE, METAL, BOLT, SAIGE) to one canonical table (SNP CHR BP EA NEA EAF BETA SE P N): column detection, BETA/SE/P derivation, QC with drop reasons, and allele alignment to a reference panel, run as a Snakemake workflow.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/gwas-sumstats-harmonize/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "hla-typing",
+    "purpose": "HLA allele typing from WGS/WES VCF data",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/hla-typing/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "igv-validator",
+    "purpose": "Read-level validation of variant calls from any VCF, tumor/normal or tumor-only: counts read support in the BAMs (SNVs, indels, SV breakpoints), compares it with the caller's reported counts, flags artifact patterns, takes one IGV screenshot per variant and writes a report.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/igv-validator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "illumina-bridge",
+    "purpose": "Import DRAGEN-exported Illumina result bundles into ClawBio for local tertiary analysis and downstream routing.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/illumina-bridge/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "just-prs-mcp",
+    "purpose": "Compute evidence-aware polygenic population metrics from a local VCF or WGS file through the validated just-prs engine and a pinned local just-prs MCP server.",
+    "version": "v0.1.1",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/just-prs-mcp/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "labstep",
+    "purpose": "Query and display Labstep electronic lab notebook data ,  experiments, protocols, resources, and inventory ,  via labstepPy.  Supports offline demo mode with synthetic biology data.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/labstep/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ld-1000g-region-compute",
+    "purpose": "Compute pairwise r\u00b2 between a lead variant and every variant in a window\nusing the 1000 Genomes Phase 3 GRCh38 reference panel, ancestry-stratified.\nUse when an agent needs LD coloring for a regional plot or LD pruning\naround a candidate causal variant. Single client (on-demand region fetch\nfrom EBI 1000G FTP); no multi-GB cold-start.",
+    "version": "v0.1.1",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ld-1000g-region-compute/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "lit-synthesizer",
+    "purpose": "Search PubMed and bioRxiv for bioinformatics literature, synthesise results into a structured report, and build a citation graph ,  all locally, with a reproducibility bundle.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/lit-synthesizer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "locuscompare-region-render",
+    "purpose": "Render a 4-panel regional LocusCompare diagnostic for one (lead variant,\nexposure study, outcome study) tuple - overlays GWAS Manhattan, QTL Manhattan,\nGENCODE gene track, and cross-trait scatter colored by LD r\u00b2. Use when an\nagent needs visual confirmation that two GWAS / QTL signals share the same\ncausal variant (the Liu 2019 LocusCompare convention). Inputs: lead variant +\ntwo pre-fetched harmonised sumstats slices (or eQTL Catalogue / GWAS Catalog\nidentifiers for bundled fetch). Output: PNG + JSON manifest.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/locuscompare-region-render/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "marker-dominance-mapper",
+    "purpose": "Deterministic marker-dominance region mapping from local spot-count CSVs",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/marker-dominance-mapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "mendelian-randomisation",
+    "purpose": "Two-sample Mendelian Randomisation from GWAS summary statistics with IVW, MR-Egger, weighted median/mode, and full sensitivity analysis (Cochran Q, Egger intercept, Steiger, F-statistic, leave-one-out).",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/mendelian-randomisation/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "methylation-clock",
+    "purpose": "Compute epigenetic age from DNA methylation arrays using PyAging clocks from GEO accessions or local files.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/methylation-clock/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "multiqc-reporter",
+    "purpose": "Aggregates QC reports from any bioinformatics tool outputs (FastQC, fastp, STAR, Picard, samtools, etc.) into a single MultiQC HTML report plus a ClawBio markdown summary with per-sample QC metrics.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/multiqc-reporter/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ncbi-datasets",
+    "purpose": "Download genomes, genes, virus sequences, and taxonomy data from NCBI using the datasets and dataformat CLI tools.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ncbi-datasets/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "nfcore-rnaseq-wrapper",
+    "purpose": "Wrapper skill for running nf-core/rnaseq bulk RNA-seq preprocessing from FASTQ or BAM inputs with strict preflight, reproducibility outputs, and downstream handoff to ClawBio bulk RNA-seq DE skills.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/nfcore-rnaseq-wrapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "nfcore-rnastructurome-wrapper",
+    "purpose": "Wrapper skill for running nf-core/rnastructurome ,  chemical-probing RNA structure analysis (SHAPE/DMS, RT-stop/MaP readout) from FASTQ to per-base reactivity, secondary-structure predictions, and 2D diagrams.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/nfcore-rnastructurome-wrapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "nfcore-sarek-wrapper",
+    "purpose": "ClawBio wrapper around nf-core/sarek 3.8.1 covering mapping through annotation for germline, tumor-only, and somatic paired analyses.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/nfcore-sarek-wrapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "nfcore-scrnaseq-wrapper",
+    "purpose": "Wrapper skill for running nf-core/scrnaseq 4.1.0 upstream single-cell RNA-seq preprocessing from FASTQ with strict preflight, reproducibility outputs, and downstream handoff to ClawBio scRNA skills.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/nfcore-scrnaseq-wrapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "nutrigx",
+    "purpose": "Personalised nutrition report from consumer genetic data (23andMe, AncestryDNA, VCF) ,  interrogates nutritionally-relevant SNPs and generates actionable dietary guidance, all computed locally.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/nutrigx/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "omics-target-evidence-mapper",
+    "purpose": "Aggregate public target-level evidence across omics and translational sources for research triage.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/omics-target-evidence-mapper/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "organ-aging-studio",
+    "purpose": "Interactive Goeminne proteomic aging clock with organ filters and per-protein contribution breakdown (protein NPX \u00d7 coefficient). Agent- and demo-friendly.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/organ-aging-studio/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "pathway-enricher",
+    "purpose": "Gene-set pathway enrichment analysis using Enrichr ,  queries KEGG, GO (BP/MF/CC), Reactome and WikiPathways. Produces ranked pathway tables, bubble charts, and a reproducible Markdown report.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/pathway-enricher/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "pharmgx-reporter",
+    "purpose": "Pharmacogenomic report from DTC genetic data (23andMe/AncestryDNA) ,  12 genes, 31 SNPs, 51 drugs",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/pharmgx-reporter/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "phylogenetics-builder",
+    "purpose": "End-to-end ML phylogenetic tree inference ,  MSA, trimming, ModelFinder, IQ-TREE2/RAxML-NG.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/phylogenetics-builder/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "polars-bio",
+    "purpose": "Fast genomic interval operations (overlap, nearest, merge, coverage, cluster, complement, subtract, count-overlaps), multi-format bioinformatics I/O, DataFusion SQL, and pileup on Polars DataFrames via polars-bio. A scalable bioframe/bedtools alternative.",
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/polars-bio/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "pride-fetch",
+    "purpose": "Query metadata and download data from the PRIDE Archive, EMBL-EBI's proteomics identifications database, via the PRIDE Archive REST API v3. Works with PRIDE/ProteomeXchange accessions (PXD, PRD) to fetch project metadata, list and download files (RAW, mzIdentML, mzML, mzTab, MGF, SDRF), search projects, emit a standardised metadata.tsv, write a quantms-ready minimal SDRF sample sheet, and generate a bash + SLURM download script.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/pride-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "profile-report",
+    "purpose": "Unified personal genomic profile report ,  reads a PatientProfile JSON and synthesizes all skill results into a single \"Your Genomic Profile\" document.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/profile-report/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "proteomics-clock",
+    "purpose": "Compute organ-specific biological age from Olink proteomic data using Goeminne et al. (2025) elastic net aging clocks.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/proteomics-clock/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "proteomics-de",
+    "purpose": "Differential expression analysis for label-free quantitative (LFQ) intensity data with standard MaxQuant and DIA-NN output. Workflow includes preprocessing, imputation, and statistical testing.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/proteomics-de/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "protocols-io",
+    "purpose": "Search, browse, and retrieve scientific protocols from protocols.io via REST API. Client token authentication for private protocols. Use when user mentions protocols.io, lab protocols, DOI lookup, protocol search, protocol steps, or scientific methods.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/protocols-io/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "prs-abstain",
+    "purpose": "Gates polygenic population metric percentiles on trait applicability, score integrity and ancestry transferability, withholding the percentile when it would be uninterpretable and attributing the error to individual SNPs.",
+    "version": "v0.4.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/prs-abstain/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "prs-applicability-gate",
+    "purpose": "Deterministic gate for ONE already-computed polygenic score result and ONE person: returns SUPPORTED (raw score, standardised score and reference percentile may be shown), RAW_ONLY (raw score only) or ABSTAIN (nothing), with reason codes, a full rule trace and what would change the result. Never produces absolute risk.",
+    "version": "v2.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/prs-applicability-gate/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "pubmed-summariser",
+    "purpose": "Search PubMed, preserve complete abstracts and sections, and produce research briefings with abstract openings or optional OpenAI/Ollama summaries.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/pubmed-summariser/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "rare-disease-rnaseq",
+    "purpose": "Blood RNA-seq expression-outlier detection for rare-disease diagnostics. Cases scored against a control reference panel; outliers ranked and filtered by a haploinsufficient disease-gene panel.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/rare-disease-rnaseq/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "rare-high-impact-variants",
+    "purpose": "Count rare, high-impact loss-of-function variants carried in a VCF, annotated with molecular consequence and population allele frequency",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/rare-high-impact-variants/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "recombinator",
+    "purpose": "Produce offspring genomes from parent pairs via meiotic recombination, mutation, and clinical evaluation",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/recombinator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "repro-enforcer",
+    "purpose": "Export any bioinformatics analysis as a reproducible bundle with Conda environment, Singularity container definition, and Nextflow pipeline.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/repro-enforcer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "rnaseq-de",
+    "purpose": "Differential expression analysis for bulk RNA-seq and pseudo-bulk count matrices with QC, PCA, and contrast testing.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/rnaseq-de/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "sample-qc-triage",
+    "purpose": "Deterministic multi-sample QC triage for identity, sex, contamination, and batch-shift outliers",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/sample-qc-triage/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "scrna-embedding",
+    "purpose": "Local scVI/scANVI-based single-cell latent embedding and batch-aware integration from raw-count .h5ad or 10x Matrix Market input, with stable integrated AnnData export for downstream latent analysis.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/scrna-embedding/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "scrna-embedding-audit",
+    "purpose": "Score one or more single-cell embeddings stored in an h5ad (obsm) against cell-type labels and batch with scIB-style metrics, compute a PCA baseline from the same cells' raw counts in the same run, and state per metric whether each embedding scored higher, lower or not separably from that baseline.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/scrna-embedding-audit/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "scrna-orchestrator",
+    "purpose": "Local Scanpy pipeline for single-cell RNA-seq QC, optional doublet detection, clustering, marker discovery, optional CellTypist annotation, optional latent downstream mode from integrated.h5ad/X_scvi, and optional dataset-level plus within-cluster contrastive marker analysis from raw-count .h5ad or 10x Matrix Market input.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/scrna-orchestrator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "seq-wrangler",
+    "purpose": "NGS read QC, alignment, and BAM processing pipeline. Wraps FastQC, BWA/Bowtie2/Minimap2, SAMtools, and MultiQC for automated read-to-BAM workflows.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/seq-wrangler/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "seqtk-downsample",
+    "purpose": "Randomly downsample FASTQ files to N reads or a fraction with `seqtk sample`, single-end or paired-end, fixed seed (default 12345), gzip in and out.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/seqtk-downsample/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "skill-builder",
+    "purpose": "Scaffold a new ClawBio skill from a spec file (JSON/YAML) or interactively ,  generates SKILL.md, Python skeleton, tests, and updates catalog.json",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/skill-builder/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "snp-phewas",
+    "purpose": "Variant PheWAS across three curated biobanks, Pan-UK Biobank, FinnGen R12 and the Million Veteran Program: one variant in, beta / SE / p / allele frequency for every outcome each biobank tested (nulls included), on one effect allele, every untested or unreadable outcome kept as a row with a reason, outcomes harmonized across the biobanks, and a replication verdict per shared outcome for every biobank pair and across all three.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/snp-phewas/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "spatial-transcriptomics",
+    "purpose": "Analyse 10x Visium spatial transcriptomics: SpaceRanger outs or spatial h5ad in, then QC, Leiden clustering, Wilcoxon markers, Moran's I, neighbourhood enrichment and co-occurrence in one local report.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/spatial-transcriptomics/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "struct-predictor",
+    "purpose": "Protein structure prediction with Boltz-2 (default) or OpenFold3. Accepts YAML inputs (single protein or multi-chain complex), runs the chosen backend offline, extracts per-residue pLDDT and PAE confidence, and writes a markdown report with figures.",
+    "version": "v0.3.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/struct-predictor/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "target-validation-scorer",
+    "purpose": "Evidence-grounded target validation scoring with GO/NO-GO decisions for drug discovery campaigns",
+    "version": "v1.0.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/target-validation-scorer/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "turingdb-graph",
+    "purpose": "Build, query, and analyse biomedical knowledge graphs in TuringDB, a columnar graph database with git-like versioning.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/turingdb-graph/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ukb-navigator",
+    "purpose": "Semantic search across UK Biobank's 12,000+ data fields and publications ,  find the right variables for your research question.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ukb-navigator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "ukb-ppp-region-fetch",
+    "purpose": "Fetch a regional slice of plasma pQTL summary statistics from the UK\nBiobank Pharma Proteomics Project (UKB-PPP; Sun 2023 Nature) for a\nspecific (protein, ancestry) measurement. Use when an agent needs\nper-variant beta / SE / p-value around a coloc-lead variant for\ndownstream colocalisation, Mendelian randomisation, or regional\nplotting against a pQTL exposure. The canonical use case is the\ncis-window around the protein's coding gene TSS, but UKB-PPP releases\nfull-genome summary stats per protein so any GRCh38 window (including\ntrans loci) is supported when the user supplies an explicit\n(chromosome, start_bp, end_bp). Input: protein_label (HGNC or\nUniProt), ancestry, chromosome, start_bp, end_bp. Output: harmonised\nTSV slice + manifest + human-readable report.",
+    "version": "v0.1.2",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/ukb-ppp-region-fetch/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "variant-annotation",
+    "purpose": "Annotate VCF variants with Ensembl VEP REST, ClinVar significance, gnomAD/population frequency context, and prioritized variant ranking.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/variant-annotation/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "vcf-annotator",
+    "purpose": "Annotate VCF variants with Ensembl VEP, ClinVar, and gnomAD. Ranks variants by impact (HIGH/MODERATE/LOW/MODIFIER) and generates a reproducible report.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/vcf-annotator/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "wes-clinical-report-en",
+    "purpose": "Generates professional clinical PDF reports in English from WES (Whole Exome Sequencing) data with clinical interpretation summary, pharmacogenomic alerts, and follow-up guidance.",
+    "version": "v1.0.0",
+    "license": "PROPRIETARY",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/wes-clinical-report-en/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "wgs-prs",
+    "purpose": "End-to-end WGS to polygenic population metric pipeline. Takes paired-end FASTQ files (or a pre-existing VCF) through nf-core/sarek for variant calling, applies VCF QC (normalisation, hard filtering, Ti/Tv and Het/Hom checks), then computes polygenic population metrics via the PGS Catalog. Fills the FASTQ to VCF gap upstream of the gwas-prs skill.",
+    "version": "v0.2.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/wgs-prs/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "name": "xena-tcga-gene-query",
+    "purpose": "Query TCGA tumor biology through the ucscxenatoolspy API. Supports tumor-vs-normal differential expression, gene-gene correlation, survival association, and cancer catalogue browsing across 30+ TCGA cancer types.",
+    "version": "v0.1.0",
+    "license": "MIT",
+    "status": "unknown",
+    "url": "https://github.com/ClawBio/ClawBio/blob/main/skills/xena-tcga-gene-query/SKILL.md",
+    "fetchedAt": "2026-12-04"
+  }
+]

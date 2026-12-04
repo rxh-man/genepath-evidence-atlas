@@ -1,0 +1,10 @@
+{
+  "id": "ENSG00000001626",
+  "display_name": "CFTR",
+  "description": "CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884]",
+  "assembly_name": "GRCh38",
+  "start": 117287120,
+  "end": 117715971,
+  "strand": 1,
+  "seq_region_name": "7"
+}

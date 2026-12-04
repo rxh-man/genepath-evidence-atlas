@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as CasesRouteImport } from './routes/cases'
+import { Route as ClinicianRouteImport } from './routes/clinician'
+import { Route as DownloadsRouteImport } from './routes/downloads'
+import { Route as EvidenceRouteImport } from './routes/evidence'
+import { Route as EvidenceDataRouteImport } from './routes/evidence-data'
+import { Route as FamilyRouteImport } from './routes/family'
+import { Route as PitchRouteImport } from './routes/pitch'
+import { Route as RunRouteImport } from './routes/run'
+import { Route as SkillsRouteImport } from './routes/skills'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesRoute = CasesRouteImport.update({
+  id: '/cases',
+  path: '/cases',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClinicianRoute = ClinicianRouteImport.update({
+  id: '/clinician',
+  path: '/clinician',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DownloadsRoute = DownloadsRouteImport.update({
+  id: '/downloads',
+  path: '/downloads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EvidenceRoute = EvidenceRouteImport.update({
+  id: '/evidence',
+  path: '/evidence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EvidenceDataRoute = EvidenceDataRouteImport.update({
+  id: '/evidence-data',
+  path: '/evidence-data',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FamilyRoute = FamilyRouteImport.update({
+  id: '/family',
+  path: '/family',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PitchRoute = PitchRouteImport.update({
+  id: '/pitch',
+  path: '/pitch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RunRoute = RunRouteImport.update({
+  id: '/run',
+  path: '/run',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SkillsRoute = SkillsRouteImport.update({
+  id: '/skills',
+  path: '/skills',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cases': typeof CasesRoute
+  '/clinician': typeof ClinicianRoute
+  '/downloads': typeof DownloadsRoute
+  '/evidence': typeof EvidenceRoute
+  '/evidence-data': typeof EvidenceDataRoute
+  '/family': typeof FamilyRoute
+  '/pitch': typeof PitchRoute
+  '/run': typeof RunRoute
+  '/skills': typeof SkillsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cases': typeof CasesRoute
+  '/clinician': typeof ClinicianRoute
+  '/downloads': typeof DownloadsRoute
+  '/evidence': typeof EvidenceRoute
+  '/evidence-data': typeof EvidenceDataRoute
+  '/family': typeof FamilyRoute
+  '/pitch': typeof PitchRoute
+  '/run': typeof RunRoute
+  '/skills': typeof SkillsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cases': typeof CasesRoute
+  '/clinician': typeof ClinicianRoute
+  '/downloads': typeof DownloadsRoute
+  '/evidence': typeof EvidenceRoute
+  '/evidence-data': typeof EvidenceDataRoute
+  '/family': typeof FamilyRoute
+  '/pitch': typeof PitchRoute
+  '/run': typeof RunRoute
+  '/skills': typeof SkillsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/cases'
+    | '/clinician'
+    | '/downloads'
+    | '/evidence'
+    | '/evidence-data'
+    | '/family'
+    | '/pitch'
+    | '/run'
+    | '/skills'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/cases'
+    | '/clinician'
+    | '/downloads'
+    | '/evidence'
+    | '/evidence-data'
+    | '/family'
+    | '/pitch'
+    | '/run'
+    | '/skills'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/cases'
+    | '/clinician'
+    | '/downloads'
+    | '/evidence'
+    | '/evidence-data'
+    | '/family'
+    | '/pitch'
+    | '/run'
+    | '/skills'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  CasesRoute: typeof CasesRoute
+  ClinicianRoute: typeof ClinicianRoute
+  DownloadsRoute: typeof DownloadsRoute
+  EvidenceRoute: typeof EvidenceRoute
+  EvidenceDataRoute: typeof EvidenceDataRoute
+  FamilyRoute: typeof FamilyRoute
+  PitchRoute: typeof PitchRoute
+  RunRoute: typeof RunRoute
+  SkillsRoute: typeof SkillsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases': {
+      id: '/cases'
+      path: '/cases'
+      fullPath: '/cases'
+      preLoaderRoute: typeof CasesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinician': {
+      id: '/clinician'
+      path: '/clinician'
+      fullPath: '/clinician'
+      preLoaderRoute: typeof ClinicianRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/downloads': {
+      id: '/downloads'
+      path: '/downloads'
+      fullPath: '/downloads'
+      preLoaderRoute: typeof DownloadsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/evidence': {
+      id: '/evidence'
+      path: '/evidence'
+      fullPath: '/evidence'
+      preLoaderRoute: typeof EvidenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/evidence-data': {
+      id: '/evidence-data'
+      path: '/evidence-data'
+      fullPath: '/evidence-data'
+      preLoaderRoute: typeof EvidenceDataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/family': {
+      id: '/family'
+      path: '/family'
+      fullPath: '/family'
+      preLoaderRoute: typeof FamilyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pitch': {
+      id: '/pitch'
+      path: '/pitch'
+      fullPath: '/pitch'
+      preLoaderRoute: typeof PitchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/run': {
+      id: '/run'
+      path: '/run'
+      fullPath: '/run'
+      preLoaderRoute: typeof RunRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/skills': {
+      id: '/skills'
+      path: '/skills'
+      fullPath: '/skills'
+      preLoaderRoute: typeof SkillsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  CasesRoute: CasesRoute,
+  ClinicianRoute: ClinicianRoute,
+  DownloadsRoute: DownloadsRoute,
+  EvidenceRoute: EvidenceRoute,
+  EvidenceDataRoute: EvidenceDataRoute,
+  FamilyRoute: FamilyRoute,
+  PitchRoute: PitchRoute,
+  RunRoute: RunRoute,
+  SkillsRoute: SkillsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

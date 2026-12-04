@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-gb">
+
+<head>
+  <title>Disclaimer</title>
+
+<!--[if lte IE 7]><link rel="stylesheet" type="text/css" media="all" href="/minified/14380e72ef64323c05c33a81b9b95008.ie7.css"/><![endif]--><!--[if gt IE 7]><link rel="stylesheet" type="text/css" media="all" href="/minified/14380e72ef64323c05c33a81b9b95008.css"/><![endif]--><!--[if !IE]><!--><link rel="stylesheet" type="text/css" media="all" href="/minified/14380e72ef64323c05c33a81b9b95008.css"/><!--<![endif]--><!--[if lte IE 7]><link rel="stylesheet" type="text/css" media="all" href="/minified/44ad7c4e0030f9594c1b0c5435095e74.image.ie7.css"/><![endif]--><!--[if gt IE 7]><link rel="stylesheet" type="text/css" media="all" href="/minified/44ad7c4e0030f9594c1b0c5435095e74.image.css"/><![endif]--><!--[if !IE]><!--><link rel="stylesheet" type="text/css" media="all" href="/minified/44ad7c4e0030f9594c1b0c5435095e74.image.css"/><!--<![endif]-->
+  <link href="/i/ensembl-favicon.png" type="image/png" rel="icon" />
+  <link type="image/png" href="/apple-touch-icon.png" rel="apple-touch-icon" />
+  <link rel="search" type="application/opensearchdescription+xml" title="Ensembl (All)" href="//jun2026.archive.ensembl.org:8080/opensearch/all.xml" />
+
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes" />
+<script>var prefetch = ['/minified/2e4f7ca56c202e7962eb39da1c277fe4.jpg','/minified/845a3b0dab1b3e5c3879fa40ee256146.png','/minified/9d5b18b11f69285dbf2e9bd823b33467.png','/minified/ad3da9af4e68bcb9a3bb85ee283dcb14.png','/minified/b129d24a168b6e5adf3ffca58d0400a7.png','/minified/fb2d4110d25fdf98d9eba2798bea31e3.png','/minified/223a0101c031deda0220ac768160dad1.png'];</script>
+</head>
+<body data-pace="2" id="ensembl-webpage" class="static">
+
+  <div id="min_width_container">
+    <div id="min_width_holder">
+    
+    <!-- Announcement Banner -->    
+        
+    <!-- /Announcement Banner -->
+
+      <div id="masthead" class="js_panel">
+        <input type="hidden" class="panel_type" value="Masthead" />
+        <div class="logo_holder"><a href="/"><div class="logo-header print_hide" title="Archive Ensembl Home">&nbsp;</div></a><img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png screen_hide_inline" style="width: 225px;height: 45px;background-position: -9px -325.125px;background-size: 1500px 875.25px" alt="Archive Ensembl Home" title="Archive Ensembl Home"/></div>
+        <div class="mh print_hide">
+          <div class="account_holder"></div>
+          <div class="tools_holder"><ul class="tools"><li><a class="constant" href="/Multi/Tools/Blast">BLAST/BLAT</a></li><li><a class="constant" href="/info/docs/tools/vep/">VEP</a></li><li><a class="constant" href="/info/docs/tools/index.html">Tools</a></li><li><a class="constant" href="/biomart/martview">BioMart</a></li><li><a class="constant" rel="nofollow" href="/info/data/">Downloads</a></li><li><a class="constant" rel="nofollow" href="/info/">Help &amp; Docs</a></li><li class="last"><a class="constant" target="_blank" href="https://www.ensembl.info">Blog</a></li></ul><div class="more"><a href="#">More <span class="arrow">&#9660;</span></a></div></div>
+          <div class="search_holder print_hide">
+    <div id="searchPanel" class="js_panel">
+      <input type="hidden" class="panel_type" value="SearchBox" />
+      <form action="/Multi/Psychic">
+        <div class="search print_hide">
+          <div class="sites button">
+            <img class="search_image no-sprite badge-16" src="/i/search/ensembl.gif" alt="" />
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png " style="height: 16px;background-position: -798px -47px;width: 7px;background-size: 1000px 778px" />
+            <input type="hidden" name="site" value="ensembl_all" />
+          </div>
+          <div>
+            <label class="hidden" for="se_q">Search terms</label>
+            <input class="query inactive" id="se_q" type="text" name="q" value="Search all species&hellip;" data-role="none" onkeydown="if (event.keyCode == 13) { $(this).closest('form').submit(); return false; }" />
+          </div>
+          <div class="button"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png " style="background-size: 1000px 778px;width: 16px;cursor: pointer;background-position: -292px -47px;height: 16px" alt="Search&nbsp;&raquo;" onClick="$(this).closest('form').submit()"/></div>
+        </div>
+        <div class="site_menu hidden">
+          <div class="ensembl_all"><img class="no-sprite" src="/i/search/ensembl.gif" class="badge-16" alt="Search all species"/>Search all species<input type="hidden" value="Search all species&hellip;" /></div>
+<div class="ensembl_genomes"><img class="no-sprite" src="/i/search/ensembl_genomes.gif" class="badge-16" alt="Search Ensembl genomes"/>Search Ensembl genomes<input type="hidden" value="Search Ensembl genomes&hellip;" /></div>
+<div class="vega"><img class="no-sprite" src="/i/search/vega.gif" class="badge-16" alt="Search Vega"/>Search Vega<input type="hidden" value="Search Vega&hellip;" /></div>
+<div class="ebi"><img class="no-sprite" src="/i/search/ebi.gif" class="badge-16" alt="Search EMBL-EBI"/>Search EMBL-EBI<input type="hidden" value="Search EMBL-EBI&hellip;" /></div>
+<div class="sanger"><img class="no-sprite" src="/i/search/sanger.gif" class="badge-16" alt="Search Sanger"/>Search Sanger<input type="hidden" value="Search Sanger&hellip;" /></div>
+
+        </div>
+      </form>
+    </div>
+  </div>
+        </div>
+  
+        
+        <div class="tabs_holder print_hide"><ul class="tabs"><li class=" short_tab" style="display:none"><a href="/info/website/" title="Using this website">Using</a></li><li class=" short_tab" style="display:none"><a href="/info/genome/" title="Annotation and prediction">Annotation</a></li><li class=" short_tab" style="display:none"><a href="/info/data/" title="Data access">Data</a></li><li class=" short_tab" style="display:none"><a href="/info/docs/" title="API &amp; software">API</a></li><li class=" active short_tab" style="display:none"><a href="/info/about/" title="About us">About</a></li><li class=" long_tab" style="display:block"><a href="/info/website/">Using this website</a></li><li class=" long_tab" style="display:block"><a href="/info/genome/">Annotation and prediction</a></li><li class=" long_tab" style="display:block"><a href="/info/data/">Data access</a></li><li class=" long_tab" style="display:block"><a href="/info/docs/">API &amp; software</a></li><li class=" active long_tab" style="display:block"><a href="/info/about/">About us</a></li></ul></div>
+        
+      </div>
+
+      <div id="main_holder">
+      
+      <div id="page_nav_wrapper">
+        <div id="page_nav" class="nav print_hide js_panel floating">
+          
+    <input type="hidden" class="panel_type" value="LocalContext" />
+    <div class="header">In this section</div>
+    <ul class="local_context">
+      <li class="top_level"><img src="/i/leaf.gif" class="toggle browser_agreement.html" alt=""><a href="browser_agreement.html"><b>Browser Genome Release Agreement</b></a></li><li class="top_level"><img src="/i/leaf.gif" class="toggle disclaimer.html" alt=""><a href="disclaimer.html"><b>Disclaimer</b></a></li><li class="top_level"><img src="/i/leaf.gif" class="toggle image_reuse.html" alt=""><a href="image_reuse.html"><b>Ensembl Image Reuse</b></a></li><li class="top_level"><img src="/i/leaf.gif" class="toggle logo_policy.html" alt=""><a href="logo_policy.html"><b>Ensembl name and logo policy</b></a></li><li class="top_level"><img src="/i/leaf.gif" class="toggle mirror_policy.html" alt=""><a href="mirror_policy.html"><b>Mirror policy</b></a></li><li class="last"><img src="/i/leaf.gif" class="toggle code_licence.html" alt=""><a href="code_licence.html"><b>Software Licence</b></a></li>
+    </ul>
+    
+    
+    
+      <div class="js_panel" style="margin:16px 0 0 8px">
+        <input type="hidden" class="panel_type" value="SearchBox" />
+        <form class="clear search-form" action="/Multi/Psychic" method="get"><fieldset><input type="hidden" value="ensembl" name="site" /><input type="hidden" value="Documentation" name="facet_feature_type" /><div class="ff-multi form-field"><div class="ff-right ff-inline"><input name="q" size="20" value="Search documentation&#8230;" type="text" class="optional inactive query input _string ftext" id="q" /><input value="Go" type="submit" class="fbutton" id="y1PZqJGG_1" /></div></div></fieldset></form>
+      </div>
+    
+  
+          
+          
+          <p class="invisible">.</p>
+        </div>
+      </div>
+    
+
+      <div id="main">
+          <ul class="breadcrumbs print_hide"><li><a class="home" href="//jun2026.archive.ensembl.org:8080">Home</a></li><li><a href="/info/">Help &amp; Documentation</a></li><li><a href="/info/about/" title="About this Ensembl Mirror">About this Ensembl Mirror</a></li><li><a href="/info/about/legal/" title="Legal">Legal</a></li><li class="last">Disclaimer</li></ul>
+          
+          <div id="content"><div id="static">
+
+<h1>Disclaimer</h1>
+
+<p>
+Ensembl imposes no restrictions on access to, or use of, the data provided 
+and the software used to analyse and present it.
+Ensembl data generated by members of the project are available without restriction.
+Ensembl code written by members of the project is provided under the
+<a href="code_licence.html">Apache 2.0 licence</a>.
+</p>
+
+<p>
+Some of the data and software included in the distribution
+may be subject to third-party constraints.
+Users of the data and software are solely responsible for
+establishing the nature of and complying with any such
+restrictions.
+</p>
+
+<p>
+The <a href="https://www.ebi.ac.uk/" rel="external">European Molecular Biology Laboratory's 
+European Bioinformatics Institute</a> (EMBL-EBI) provides this data and software in 
+good faith, but make no warranty, express or implied, nor assume any legal 
+liability or responsibility for any purpose for which they are used.
+</p>
+
+</div></div>
+      </div>
+  
+        <div id="footer">
+          <div class="column-wrapper">
+    <div class="column-two left">
+      <p>Ensembl release 116 - June 2026 &copy;
+        <span class="print_hide"><a href="http://www.ebi.ac.uk/" class="nowrap constant">EMBL-EBI</a></span>
+        <span class="screen_hide_inline">EMBL-EBI<br />http://jun2026.archive.ensembl.org</span>
+      </p>
+      
+    </div>
+    <div class="column-two right print_hide"><p>
+        <a class="modal_link" id="p_link" href="/Help/Permalink?url=http%3A%2F%2FJun2026.archive.ensembl.org">Permanent link</a>
+     - <a href="http://www.ensembl.org/info/about/legal/disclaimer.html">View in current Ensembl</a></p></div>
+            <p class="invisible">.</p>
+          </div>
+          <div class="column-wrapper"><hr /><div id="fat-footer">
+              <div class="column-four left">
+                <h3>About Us</h3>
+                <p><a href="/info/about" rel="nofollow">About us</a></p>
+                <p><a href="/info/about/contact/" rel="nofollow">Contact us</a></p>
+                <p><a href="/info/about/publications.html" rel="nofollow">Citing Ensembl</a></p>
+                <p><a href="https://www.ensembl.org/info/about/legal/privacy.html" rel="nofollow">Privacy policy</a></p>
+                <p><a href="https://www.ebi.ac.uk/long-term-data-preservation" rel="nofollow">Long-term data preservation</a></p>
+                <p><a href="/info/about/legal/" rel="nofollow">Disclaimer</a></p>
+              </div>
+  
+              <div class="column-four left">
+                <h3>Get help</h3>
+                <p><a href="/info/website/" rel="nofollow">Using this website</a></p>
+                <p><a href="/info/website/upload" rel="nofollow">Adding custom tracks</a></p>
+                <p><a href="/downloads.html" rel="nofollow">Downloading data</a></p>
+                <p><a href="/info/website/tutorials/" rel="nofollow">Video tutorials</a></p>
+                <p><a href="/info/docs/tools/vep/" rel="nofollow">Ensembl Variant Effect Predictor (VEP)</a></p>
+              </div>
+  
+              <div class="column-four left">
+                <h3>Our sister sites</h3>
+                <p><a href="http://bacteria.ensembl.org" rel="nofollow">Ensembl Bacteria</a></p>
+                <p><a href="http://fungi.ensembl.org" rel="nofollow">Ensembl Fungi</a></p>
+                <p><a href="http://plants.ensembl.org" rel="nofollow">Ensembl Plants</a></p>
+                <p><a href="http://protists.ensembl.org" rel="nofollow">Ensembl Protists</a></p>
+                <p><a href="http://metazoa.ensembl.org" rel="nofollow">Ensembl Metazoa</a></p>
+              </div>
+  
+              <div class="column-four left">
+                <h3>Follow us</h3>
+                <p><a class="media-icon" href="http://www.ensembl.info/" rel="nofollow">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png " style="background-size: 1000px 778px;width: 16px;background-position: -776px -47px;height: 16px" alt="[RSS logo]" title="Ensembl blog"/></a>
+                  <a href="http://www.ensembl.info/" rel="nofollow">Blog</a></p>
+                <p><a class="media-icon" href="http://www.twitter.com/Ensembl" rel="nofollow">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png " style="background-position: -346px -69px;height: 16px;width: 20px;background-size: 1000px 778px" alt="[twitter logo]" title="Follow us on Twitter!"/></a>
+                    <a href="http://www.twitter.com/ensembl" rel="nofollow">Twitter</a></p>
+                <p><a class="media-icon" href="http://www.facebook.com/Ensembl.org" rel="nofollow">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png " style="width: 16px;height: 16px;background-position: -600px -47px;background-size: 1000px 778px" alt="[Facebook logo]" title="Our Facebook page"/></a>
+                  <a href="http://www.facebook.com/Ensembl.org" rel="nofollow">Facebook</a></p>
+              </div>
+  </div>
+            <p class="invisible">.</p>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </div>
+  <form id="core_params" action="#" style="display:none">
+    <fieldset><input type="hidden" name="db" value="core" /></fieldset>
+  </form>
+  <input type="hidden" id="species_path" name="species_path" value="" />
+  <input type="hidden" id="gdpr_version" name="gdpr_version" value="" />
+  <input type="hidden" id="gdpr_policy_url" name="gdpr_policy_url" value="https://www.ensembl.org/info/about/legal/privacy.html" />
+  <input type="hidden" id="gdpr_terms_url" name="gdpr_terms_url" value="https://www.ebi.ac.uk/about/terms-of-use" />
+  <input type="hidden" id="gdpr_cookie_name" name="gdpr_cookie_name" value="" />
+  <input type="hidden" id="species_common_name" name="species_common_name" value="Human" />
+  <input type="hidden" id="ensembl_image_root" name="ensembl_image_root" value="/i/" />
+  <input type="hidden" id="max_region_length" name="max_region_length" value="1000100" />
+  <input type="hidden" id="ensembl_species_image" name="ensembl_species_image" value="/i/species/Homo_sapiens.png" />
+    
+  <div id="modal_bg"></div>
+  <div id="modal_panel" class="js_panel">
+    <input type="hidden" class="panel_type" value="ModalContainer" />
+    <div class="modal_title">
+      <ul class="tabs">
+        <li><a class="modal_user_data" href="UserData/ManageData?time=1796384659">Personal Data</a></li>
+      </ul>
+      <div class="modal_caption"></div>
+      <div class="modal_close"></div>
+    </div>
+    <div id="modal_user_data" class="modal_content js_panel fixed_width" style="display:none"></div>
+    <div id="modal_default" class="modal_content js_panel fixed_width" style="display:none"></div>
+    <div class="modal_overlay"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="autosprite-src-default-png overlay_close" style="background-position: -573px -115px;height: 20px;width: 20px;background-size: 1000px 778px" alt="close" title="Cancel"/><div class="overlay_content"></div></div>
+    <div class="modal_overlay_bg"></div>
+  </div>
+  
+    
+    <script type="text/javascript" src="/minified/804f194bbcde58c354d5e6b1234b29fd.js"></script>
+<script type="text/javascript" src="/minified/01078443b29d66d38d851d91acd28bc1.js"></script>
+
+  
+</body>
+</html>

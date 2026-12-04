@@ -1,0 +1,7 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=CFTR+AND+G551D+AND+2024%5BDate+-+Publication%5D&retmode=json&retmax=0",
+  "query": "CFTR AND G551D AND 2024[Date - Publication]",
+  "fetchedAt": "2026-12-04",
+  "status": 200,
+  "version": "E-utilities response snapshot"
+}
