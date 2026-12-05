@@ -37,7 +37,7 @@ import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
 import { AgentTeam, TravellingReport, SourceVsAgent, FamilyReportButtons, PitchHonest } from "./addendum";
 import { SELECTION_RULE, LIBRARY_NOTE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
-import { HomeSteps, HowThisHappened } from "./story-addendum";
+import { HomeSteps, HowThisHappened, FamilyHelpful, RawLibraryFile } from "./story-addendum";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
 
@@ -537,6 +537,7 @@ export function FamilyPage() {
         <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>This story follows public <Glossary term="ClinVar" definition="A public archive of reports about genetic variants and their reported relationships to conditions.">ClinVar</Glossary> record {p.accession} for a <Glossary term="variant" definition="A difference in a genetic sequence.">variant</Glossary> in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{p.gene}</Glossary> gene. It is not a test result for a person.</p></div></section>
         <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={sourceIds}>ClinVar reports <Glossary term="source classification" definition="The wording submitted to the public record, kept separate from GENEPATH's independent check.">{p.sourceClassification}</Glossary> for {p.accession}.</Claim><p>The <Glossary term="condition" definition="A health-related name supplied in the public record, not a finding about a person.">condition</Glossary> field is <Glossary term={p.condition} definition="The condition wording exactly as supplied in this ClinVar record.">{p.condition}</Glossary>. This wording does not say what the change means for a particular person.</p></div></section>
         <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
+        <FamilyHelpful gene={p.gene} />
         <CareSection family />
         <HowThisHappened />
         <FamilyReportButtons />
@@ -796,6 +797,7 @@ export function PublicDataPage() {
         {p && (
           <>
             <RecordFacts />
+            <RawLibraryFile />
             <div className="notice">
               A source classification is not a new clinical conclusion. No frequencies, patient
               symptom terms or read counts are invented.

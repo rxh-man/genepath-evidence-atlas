@@ -2958,3 +2958,11 @@
 .how-people { display: grid; gap: .75rem; list-style: decimal inside; }
 .how-people ul, .how-facts { list-style: disc inside; }
 @media (prefers-reduced-motion: reduce) { .reading-strip .base { transition: none; } }
+.ask-fab { animation: fab-pulse 2.4s ease-in-out infinite; }
+.talk-bubble { position: absolute; right: .5rem; bottom: calc(100% + .5rem); padding: .3rem .6rem; border-radius: .75rem; background: var(--card); color: var(--foreground); border: 1px solid var(--border); font-size: .8rem; white-space: nowrap; animation: talk-bob 2.4s ease-in-out infinite; }
+@keyframes fab-pulse { 50% { box-shadow: 0 0 0 10px color-mix(in oklab, var(--primary) 20%, transparent); } }
+@keyframes talk-bob { 0%, 100% { opacity: 0; transform: translateY(4px); } 20%, 80% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ask-fab, .talk-bubble { animation: none; } .talk-bubble { opacity: 1; } }
+.raw-library, .family-helpful ul, .family-helpful ol { display: grid; gap: .5rem; }
+.raw-library { padding: 1rem; border: 1px solid var(--border); border-radius: 1rem; margin-block: 1rem; }
+.family-helpful ol { list-style: decimal inside; }

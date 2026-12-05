@@ -16,10 +16,10 @@ export function AskDrawer() {
   useEffect(() => { if (open && !items) fetch("/data/cf_knowledge.json").then((r) => r.json()).then(setItems).catch(() => setItems([])); }, [open, items]);
   const ask = (t: string) => { if (!t.trim() || !items) return; const r = routeQuestion(t, items, "all", "all"); setLog((l) => [...l, { q: r.kind === "personal" ? "(hidden)" : t, r }]); setQ(""); };
   return <>
-    {!open && <button type="button" className="ask-fab" onClick={() => setOpen(true)}><MessageCircle className="size-4" />Ask GENEPATH</button>}
-    {open && <aside className="ask-drawer" aria-label="Ask GENEPATH">
-      <div className="ask-drawer-head"><strong>Ask GENEPATH</strong><button type="button" aria-label="Close Ask GENEPATH" onClick={() => setOpen(false)}><X className="size-4" /></button></div>
-      <p className="data-note">{CHAT_NOTE}</p>
+    {!open && <button type="button" className="ask-fab" onClick={() => setOpen(true)}><span className="talk-bubble" aria-hidden>Talk to me</span><MessageCircle className="size-4" />GENEPATH Conversational AI</button>}
+    {open && <aside className="ask-drawer" aria-label="GENEPATH Conversational AI">
+      <div className="ask-drawer-head"><strong>GENEPATH Conversational AI</strong><button type="button" aria-label="Close GENEPATH Conversational AI" onClick={() => setOpen(false)}><X className="size-4" /></button></div>
+      <p className="data-note">{CHAT_NOTE} Answers are retrieved from verified sources; no text is generated.</p>
       <div className="ask-prebuilt">{suggestionsFor(path).map((t) => <Button key={t} size="sm" variant="outline" onClick={() => ask(t)}>{t}</Button>)}</div>
       <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <a key={it.id} className="pill" href={it.source_url} target="_blank" rel="noreferrer">{it.source_name}, {it.source_year} · Verified</a>)}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); ask(q); }}><label htmlFor="ask-drawer-input" className="sr-only">Your question</label><input id="ask-drawer-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Type a general question" autoComplete="off" /><Button type="submit" disabled={!items}>Ask</Button></form>
@@ -73,4 +73,26 @@ export function HowThisHappened() {
     <p>The words were written from these facts. Nothing was added that is not in a source.</p>
     <Link to="/evidence" className="data-note">See the evidence <ArrowRight className="inline size-3" /></Link>
   </section>;
+}
+
+export function RawLibraryFile() {
+  return <div className="raw-library">
+    <h3>See the full public data file</h3>
+    <p>{lib.records} ClinVar records for CFTR, PAH, SMN1 and DMD (GRCh38), release {lib.release}, accessed {lib.accessed}.</p>
+    <div className="hero-buttons"><Button asChild variant="outline"><a href="/data/clinvar_library.csv" download>Download the {lib.records} records (CSV)</a></Button><Button asChild variant="outline"><a href="https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz" target="_blank" rel="noreferrer">Original ClinVar raw file</a></Button></div>
+    <p className="data-note">The CSV keeps the original fields for these four genes. The original file covers every gene and is very large. ClinVar is public domain (US NCBI).</p>
+  </div>;
+}
+
+export function FamilyHelpful({ gene }: { gene: string }) {
+  const [items, setItems] = useState<Knowledge[]>([]);
+  useEffect(() => { if (gene === "CFTR") fetch("/data/cf_knowledge.json").then((r) => r.json()).then((k: Knowledge[]) => setItems(k.filter((i) => i.status === "Verified"))).catch(() => setItems([])); }, [gene]);
+  const pick = (w: RegExp) => items.find((i) => w.test(i.text));
+  const facts = [["What the gene does", pick(/provides instructions/)], ["What the condition is", pick(/inherited disease/)], ["Why breathing can be affected", pick(/clog the airways/)], ["Why digestion can be affected", pick(/digestive problems/)]] as const;
+  return <section className="family-section family-helpful"><span className="rank-number">★</span><div>
+    <h2>Helpful to know</h2>
+    {gene === "CFTR" ? <ul>{facts.map(([t, f]) => f && <li key={t}><b>{t}:</b> {f.text} <a className="pill" href={f.source_url} target="_blank" rel="noreferrer">{f.source_name}, {f.source_year} · Verified</a></li>)}</ul> : <p>General facts for {gene} have not been verified yet, so none are shown.</p>}
+    <h3>What you can do next</h3>
+    <ol><li>Write down what is unclear, in your own words.</li><li>Bring this page and the question list to the care team.</li><li>Ask the care team what this record means for your child. It is not a clinical result.</li><li>Use the GENEPATH Conversational AI button for general questions with sources.</li></ol>
+  </div></section>;
 }

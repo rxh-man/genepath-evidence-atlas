@@ -152,7 +152,7 @@ export function AskPage() {
   const ask = (text: string) => { if (!text.trim() || !items) return; const r = routeQuestion(text, items, age, stage); setLog((l) => [...l, { q: r.kind === "personal" ? "(hidden)" : text, r }]); setQ(""); if (r.kind === "answer") { setBeam(true); setTimeout(() => setBeam(false), 1200); } };
   const prebuilt = cfQuestions.slice(0, 4).map((x) => x.text);
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">Parent assistant</div><h1>Ask a general CF question.</h1><p>Answers come from the verified sources listed. This is not medical advice.</p></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">GENEPATH Conversational AI</div><h1>Ask a general CF question.</h1><p>Answers come from the verified sources listed. This is not medical advice.</p></div></div>
     <div className="container page-content">
       <div className="notice">Nothing is stored: no cookies, no saved chat. Please do not share a child's name, birth date, results or medical details.</div>
       <div className="ask-pickers"><label>Age <select value={age} onChange={(e) => setAge(e.target.value)}>{["all", "newborn", "infant", "child", "teen", "adult"].map((a) => <option key={a}>{a}</option>)}</select></label><label>Treatment stage <select value={stage} onChange={(e) => setStage(e.target.value)}>{["all", "starting", "planning", "ongoing"].map((a) => <option key={a}>{a}</option>)}</select></label></div>
