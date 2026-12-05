@@ -10,7 +10,7 @@
 
 ## Unavailable or pending
 
-- Neither qualifying F508del nor G551D appears in the saved CFTR search output. No second CF record was invented. Case A2 is a provisional label awaiting the user's choice.
+- Neither qualifying F508del nor G551D appears in the saved CFTR search output. No second CF record was invented. The confirmed label is Second CF case.
 - Original medicine files, allele lists, medicine labels, source years, Qatar access and public feeds have not been verified or connected.
 - The served library is a processed subset of saved search output, not every ClinVar record or every saved search hit.
 - The protein notation describes an unchanged letter; it does not by itself explain or establish ClinVar's classification.
