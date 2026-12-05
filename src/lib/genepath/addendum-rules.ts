@@ -1,0 +1,57 @@
+export const OWLS = [
+  { id: "mariam", name: "Mariam", prop: "ribbon", skill: "GENEPATH case builder", version: "0.1.0", licence: "MIT", role: "Builds the case from the chosen sample." },
+  { id: "nour", name: "Nour", prop: "lens", skill: "variant-annotation", version: "0.1.0", licence: "MIT", role: "Reads the variant and its position." },
+  { id: "layla", name: "Layla", prop: "pen", skill: "clinical-variant-reporter", version: "0.1.0", licence: "MIT", role: "Applies the evidence rules and shows what was withheld." },
+  { id: "omar", name: "Omar", prop: "pill", skill: "clinpgx", version: "0.1.0", licence: "MIT", role: "Looks up medicine facts; each of the three facts is its own row." },
+  { id: "huda", name: "Huda", prop: "papers", skill: "pubmed-summariser", version: "0.2.0", licence: "MIT", role: "Gathers gene-level literature; labels it \"not variant-matched\"." },
+  { id: "yusuf", name: "Yusuf", prop: "clipboard", skill: "GENEPATH checker", version: "0.1.0", licence: "MIT", role: "Checks the wording against the rules." },
+  { id: "zain", name: "Zain", prop: "quill", skill: "GENEPATH writer", version: "0.1.0", licence: "MIT", role: "Writes the family explanation after release." },
+] as const;
+export type OwlStatus = "Engine executed" | "Recorded cache read" | "Not run" | "Withheld";
+export function owlLine(o: (typeof OWLS)[number]) {
+  return `${o.name} is software step ${o.skill}, version ${o.version}, ${o.licence}.`;
+}
+export function owlStatus(id: string, engineRan: boolean, released: boolean): OwlStatus {
+  if (id === "nour") return "Not run";
+  if (id === "layla") return engineRan ? "Engine executed" : "Withheld";
+  if (id === "omar") return "Recorded cache read";
+  if (id === "zain") return released ? "Engine executed" : "Withheld";
+  return "Engine executed";
+}
+export const OWL_REASON: Record<string, string> = {
+  nour: "does not run on Windows yet; GENEPATH parsed saved source fields instead.",
+  omar: "read from the recorded ClinPGx cache, not a new run.",
+  huda: "gene-level searches only, not variant-matched.",
+};
+export const GATES = ["Variant present in the record?", "Gene matches the question?", "Ready for the family?"] as const;
+export const MATCH_SENTENCE = "The match score measures similarity to known records. It is not the chance of having a condition.";
+export const SHUFFLE_MS = 1500;
+export function sampleLabel(index: number, total: number, accession: string) {
+  return `Simulated sample ${index + 1} of ${total} · accession ${accession} · public ClinVar`;
+}
+export const NO_SECOND_CF = "No second CF case in this library. The rule was checked and returned no match.";
+
+export type Knowledge = { id: string; topic: string; age_band: string; treatment_stage: string; text: string; source_name: string; source_url: string; source_year: string; accessed: string; licence: string; status: string };
+export function itemStatus(item: Knowledge) {
+  return item.status === "Verified" && item.licence && item.source_url ? "Verified" : "Awaiting source";
+}
+export const PERSONAL_REPLY = "Please do not share personal or medical details here. This tool answers general questions only.";
+export const CARE_TEAM_REPLY = "This needs your care team. Here is what to ask them.";
+export const NO_ANSWER = "I do not have a verified answer for that. Here is a question for your care team.";
+const personal = /\b(my (son|daughter|child|baby)('s)? (name|is called)|named [A-Z]|born on|date of birth|\bdob\b|\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}|(his|her|their|my child's|our) (test )?results?|sweat (chloride )?(was|of) \d|mmol)/i;
+const careTeam = /\b(dose|dosing|dosage|mg\b|how much|which (medicine|treatment|drug)|should (he|she|we|my)|will (he|she|my)|predict|prognosis|life expectancy|start (him|her) on)\b/i;
+export type AskResult = { kind: "personal" | "care-team" | "answer" | "none"; text: string; items: Knowledge[]; question?: string };
+export function routeQuestion(q: string, items: Knowledge[], age: string, stage: string): AskResult {
+  if (personal.test(q)) return { kind: "personal", text: PERSONAL_REPLY, items: [] };
+  const words = q.toLowerCase().match(/[a-z]{4,}/g) ?? [];
+  const fits = (i: Knowledge) => (age === "all" || i.age_band === age || i.age_band === "all") && (stage === "all" || i.treatment_stage === stage || i.treatment_stage === "all");
+  const hits = items.filter((i) => fits(i) && words.some((w) => i.text.toLowerCase().includes(w) || i.topic.toLowerCase().includes(w)));
+  const question = hits[0]?.text ?? "What does this mean for our family, and who can explain it?";
+  if (careTeam.test(q)) return { kind: "care-team", text: CARE_TEAM_REPLY, items: [], question: "Can you explain the options and what they would mean for our child?" };
+  const verified = hits.filter((i) => itemStatus(i) === "Verified");
+  if (verified.length) return { kind: "answer", text: verified.map((i) => i.text).join(" "), items: verified };
+  return { kind: "none", text: NO_ANSWER, items: [], question: hits.find((i) => itemStatus(i) !== "Verified")?.text ?? question };
+}
+export const PDF_SECTIONS = ["Cover", "What was looked at", "How it was checked", "Clinician review record", "Verified and not verified", "Accuracy and limits", "Questions for the care team", "Glossary", "Disclaimer"] as const;
+export const ACCURACY = "Accuracy of this matching has not been measured on held-out data.";
+export const DISCLAIMER = "This report explains public records. It does not diagnose, recommend treatment or replace the care team.";

@@ -8,6 +8,7 @@ import { useProfile } from "./profile-context";
 import { FamilyHelpSection, Glossary } from "./family-help";
 import { Claim, JourneyNav, ResearchBriefing } from "./story-shared";
 import { FactButton } from "./evidence-drawer";
+import { SHUFFLE_MS, sampleLabel } from "@/lib/genepath/addendum-rules";
 import libraryData from "@/lib/genepath/input-library.json";
 
 const libraryAccessions = libraryData.candidates.map((candidate) => candidate.accession);
@@ -153,10 +154,20 @@ export function UploadPage() {
     }
   }
 
+  const [draws, setDraws] = useState(0);
+  const [shuffleLabel, setShuffleLabel] = useState<string | null>(null);
+  const labelFor = (i: number) => sampleLabel(i, simulatedInputs.length, simulatedInputs[i]?.sourceAccessions[0] ?? "");
   function drawSimulated() {
     setError(null); setProcessed(null); setBusy(true);
+    const pick = Math.floor(Math.random() * simulatedInputs.length);
+    const finish = () => { setShuffleLabel(labelFor(pick)); setDraws((d) => d + 1); runSimulated(pick); };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
+    const t = window.setInterval(() => setShuffleLabel(labelFor(Math.floor(Math.random() * simulatedInputs.length))), 80);
+    window.setTimeout(() => { window.clearInterval(t); finish(); }, SHUFFLE_MS);
+  }
+  function runSimulated(pick: number) {
     try {
-      const input = simulatedInputs[Math.floor(Math.random() * simulatedInputs.length)];
+      const input = simulatedInputs[pick];
       if (!input) throw new Error("No simulated input is available. Processing stopped.");
       start(input.vcf, `${input.id}.vcf`, { id: input.id, label: input.label, sourceAccessions: [...input.sourceAccessions] });
     } catch (cause) {
@@ -169,8 +180,8 @@ export function UploadPage() {
     <div className="container page-content">
       <div className="notice">Built from public genetic records. No patient data is used. Files chosen on this page stay in browser memory and disappear when the page is closed or refreshed.</div>
       <div className="input-options">
-        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
-        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Pick a simulated input at random</h2><p>Draw from {simulatedInputs.length} inputs generated only from complete fields in the public library. The source accession is always shown.</p><Button onClick={drawSimulated} disabled={busy}><Shuffle />Draw a simulated input</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
+        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Checked in this browser and never sent to a server. Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
+        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Pick a simulated sample</h2><p>Draw from {simulatedInputs.length} inputs generated only from complete fields in the public library. The source accession is always shown.</p>{shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Pick another" : "Pick a simulated sample"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
       {error && <div className="input-error" role="alert"><h2>The check failed and the run stopped.</h2><p>{error}</p><p>No match or story was started. Choose a valid VCF or draw a simulated input.</p></div>}

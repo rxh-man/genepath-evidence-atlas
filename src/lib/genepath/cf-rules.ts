@@ -1,4 +1,4 @@
-export const SELECTION_RULE = "Case A is the first ClinVar CFTR record in the saved search order. The Second CF case follows the second, declared CF rule set below. Cases B, C and D are the first ClinVar record for PAH, SMN1 and DMD in the saved search order. The library holds 100+ public ClinVar records; the four cases are a fixed selection from it.";
+export const SELECTION_RULE = "Cases A, B, C and D are the first CFTR, PAH, SMN1 and DMD records in saved ClinVar search order, chosen from a library of 101 public records.";
 export const LIBRARY_NOTE = "The full library is the saved ClinVar search output. Each record shows its accession number.";
 export const SECOND_CF_RULE = "Second CF case, chosen by this rule: the first CFTR record in the saved search order with a pathogenic or likely pathogenic classification and a known protein change, from the list F508del, then G551D. Shown only as a public-record example.";
 export const REVIEW_CHECKS = ["Classification checked", "Three medicine facts checked", "Family wording checked for forbidden terms", "Ready to release"] as const;

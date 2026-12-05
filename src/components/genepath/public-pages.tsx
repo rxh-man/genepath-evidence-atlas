@@ -35,6 +35,7 @@ import { FamilyHelpSection, Glossary } from "./family-help";
 import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
+import { AgentTeam, TravellingReport, SourceVsAgent, FamilyReportButtons, PitchHonest } from "./addendum";
 import { SELECTION_RULE, LIBRARY_NOTE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
@@ -170,7 +171,7 @@ export function HomePage() {
           <h1>
             <span className="hero-brand">GENEPATH</span>Genetic results arrive
             <br />
-            as codes. <em>Families need clarity.</em>
+            as codes.
           </h1>
           <p className="hero-description">
             Families wait, search online and find conflicting answers. Clinical teams have little
@@ -191,6 +192,8 @@ export function HomePage() {
               </Link>
             </Button>
           </div>
+          <Link to="/cf" className="cf-home-card"><strong>Cystic fibrosis, first case</strong><span>Plain-language CF hub, tests, life stages and questions</span></Link>
+          <p className="selection-rule">{SELECTION_RULE}</p>
           <div className="hero-assurance">
             <span>
               <Check />
@@ -396,7 +399,7 @@ export function WalkthroughPage() {
   return <>
     <Heading title="From record to review." description="Follow the recorded handoffs for this public sample, then review the evidence before opening its family explanation." />
     <div className="container page-content">
-      {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow />
+      {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow /><AgentTeam /><TravellingReport />
         <p className="selection-rule">{SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p>
         <details className="recorded-console-details"><summary>Full recorded console</summary><Replay /></details>
         <ReviewNext />
@@ -497,8 +500,9 @@ export function ClinicianPage() {
       {!p ? <Loading /> : <>
         <JourneyNav /><ProfileNotice />
         <div className="review-overview"><div><div className="eyebrow">Selected public record</div><h2>{p.gene} · {p.accession}</h2><p>{p.condition}</p></div><Tag warning>{p.outcome}</Tag></div>
+        <div className="notice">Internal hospital tool. Designed for the hospital's own server. This prototype uses public records only. In the hospital version, this file stays inside the hospital network.</div>
         <RecordFacts />
-        <section className="clinical-review-section"><h2>What the source says</h2>
+        <section className="clinical-review-section"><h2>What the source says</h2><SourceVsAgent />
           <Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={["clinvar-" + p.caseId]} />
           <Claim text={`The condition field in ${p.accession} is ${p.condition}.`} sourceIds={["clinvar-" + p.caseId]} />
           <p>A source classification is not a new clinical conclusion about a person.</p>
@@ -508,7 +512,7 @@ export function ClinicianPage() {
           <ul>{p.limitations.map((limit) => <li key={limit}>{limit}</li>)}</ul>
           <Button variant="outline" asChild><Link to="/evidence">Inspect the evidence<ArrowUpRight /></Link></Button>
         </section>
-        <CareSection />
+        <p className="data-note">Questions the family may ask, shown after release</p>
         <section className="review-release"><div><div className="eyebrow">Simulated review for this public-record example</div><h2>{unlocked ? "Profile review recorded." : "The family explanation is locked."}</h2><p>This only releases a constructed public-record explanation. It is not approval of a real person's test or care plan.</p></div>
           <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset sign-off" onClick={revoke}><RotateCcw /></Button></> : <Button onClick={() => setDialog(true)}><FileCheck2 />Review and release</Button>}</div>
         </section>
@@ -533,6 +537,7 @@ export function FamilyPage() {
         <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={sourceIds}>ClinVar reports <Glossary term="source classification" definition="The wording submitted to the public record, kept separate from GENEPATH's independent check.">{p.sourceClassification}</Glossary> for {p.accession}.</Claim><p>The <Glossary term="condition" definition="A health-related name supplied in the public record, not a finding about a person.">condition</Glossary> field is <Glossary term={p.condition} definition="The condition wording exactly as supplied in this ClinVar record.">{p.condition}</Glossary>. This wording does not say what the change means for a particular person.</p></div></section>
         <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
         <CareSection family />
+        <FamilyReportButtons />
         {p.gene === "CFTR" && <Button asChild variant="outline"><Link to="/cf-checklist">Build a family question list<ArrowRight /></Link></Button>}
         <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>
       </div>}
@@ -606,7 +611,7 @@ export function AgentsPage() {
         description="Recorded roles, real tool timings and file handoffs for the selected public record. Sign-off is a human review, not an agent."
       />
       <div className="container page-content">
-        <CaseSelector />
+        <CaseSelector /><AgentTeam />
         <CfDecoder />
         {!p ? (
           <Loading />
@@ -956,6 +961,7 @@ export function AboutPage() {
             </section>
           ))}
         </div>
+        <PitchHonest />
         <section className="pitch-section">
           <h2>Evidence before conclusions.</h2>
           <p>
@@ -996,6 +1002,8 @@ export function SkillsPage() {
           <a href="https://clawbio.ai/skills.html#clinical-variant-reporter" target="_blank" rel="noreferrer"><strong>clinical-variant-reporter</strong><span>Version 0.1.0 · command acmg · MIT</span><p>The pinned classification engine ran for saved public records with explicit positions and bases. Incomplete independent evidence remains withheld.</p></a>
           <a href="https://clawbio.ai/skills.html#pubmed-summariser" target="_blank" rel="noreferrer"><strong>pubmed-summariser</strong><span>Version 0.2.0 · MIT</span><p>Four measured gene-level PubMed searches ran with abstract-opening summaries and no AI model. The results are not variant-matched evidence.</p></a>
         </div><div className="unavailable-steps"><h3>Steps not shown as skill executions</h3><ul><li>variant-annotation: does not run on Windows yet. Its CLI was not executed; GENEPATH parsed saved source fields.</li><li>Medicine steps in the 100 sample runs are recorded ClinPGx cache reads, not new skill executions.</li><li>Pathway relationships, HPO symptom terms and source-linked care guidance remain unavailable without verified records.</li></ul></div></section>
+        <section className="care-section"><h2>Skill connections</h2><p>input file → pipeline → skill command → JSON output → checker → story. Each skill is called as a command, and its output is read back as JSON.</p></section>
+        <section className="care-section"><h2>Not open source</h2><ul>{catalogue.filter((s) => s.license === "PROPRIETARY").map((s) => <li key={s.name}>{s.name} · {s.license}</li>)}</ul></section>
         <p className="data-note mb-5">
           MIT-licensed catalogue, fetched 2026-12-04. variant-annotation: does not run on Windows yet.
           Its CLI was not executed. Catalogue entries alone do not establish tool performance.
@@ -1021,6 +1029,7 @@ export function SkillsPage() {
             </thead>
             <tbody>
               {catalogue
+                .filter((s) => s.license !== "PROPRIETARY")
                 .filter((s) =>
                   (s.name + " " + s.purpose).toLowerCase().includes(query.toLowerCase()),
                 )
@@ -1036,7 +1045,7 @@ export function SkillsPage() {
                       {s.purpose.replace(/demo/gi, "public-record example").replace(/synthetic/gi, "constructed")}
                     </td>
                     <td>
-                      {s.license} · {s.fetchedAt}
+                      {s.license} · {s.fetchedAt}{/dosage/i.test(s.purpose) && <strong className="block">Excluded from GENEPATH: gives dosing guidance</strong>}
                     </td>
                   </tr>
                 ))}
@@ -1056,7 +1065,7 @@ export function DownloadsPage() {
         description="The selected sample's independent result file, containing source fields, agent logs and exact-claim evidence."
       />
       <div className="container page-content">
-        <CaseSelector />
+        <CaseSelector /><p className="selection-rule">{SELECTION_RULE}</p>
         {p && (
           <>
             <ProfileNotice />

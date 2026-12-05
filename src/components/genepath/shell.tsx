@@ -27,6 +27,9 @@ const mainLinks = [
   { to: "/family" as const, label: "Family view" },
 ];
 const moreLinks = [
+  { to: "/cf" as const, label: "CF knowledge hub", icon: BookOpen },
+  { to: "/ask" as const, label: "Parent assistant", icon: BookOpen },
+  { to: "/architecture" as const, label: "Architecture", icon: Network },
   { to: "/cf-checklist" as const, label: "CF family questions", icon: BookOpen },
   { to: "/agents" as const, label: "Agents", icon: Workflow },
   { to: "/sources" as const, label: "Sources, Qatar first", icon: Database },
