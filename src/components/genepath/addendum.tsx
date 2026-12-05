@@ -225,5 +225,5 @@ export function FamilyReportButtons() {
     { title: "Disclaimer", lines: [DISCLAIMER] },
   ];
   const download = () => { const blob = new Blob([buildPdf(sections, `Report version 1 - ${date} - Research prototype`)], { type: "application/pdf" }); const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `genepath-family-report-${p.accession}.pdf`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
-  return <div className="family-evidence-link"><Button onClick={download}><Download />Download family report (PDF)</Button><Button variant="outline" onClick={() => window.print()}><Printer />Print this page</Button></div>;
+  return <div className="family-evidence-link"><Button onClick={download}><Download />Download family report (PDF)</Button><Button variant="outline" onClick={() => window.print()}><Printer />Print this page</Button><Button asChild variant="outline"><Link to="/report">Open the full report with charts</Link></Button></div>;
 }

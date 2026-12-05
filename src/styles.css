@@ -2966,3 +2966,34 @@
 .raw-library, .family-helpful ul, .family-helpful ol { display: grid; gap: .5rem; }
 .raw-library { padding: 1rem; border: 1px solid var(--border); border-radius: 1rem; margin-block: 1rem; }
 .family-helpful ol { list-style: decimal inside; }
+
+/* Library charts and printable report */
+:root { --chart-p: oklch(0.55 0.15 25); --chart-u: oklch(0.78 0.13 85); --chart-c: oklch(0.6 0.12 300); --chart-b: var(--primary); --chart-o: oklch(0.75 0.01 250); }
+.chart { display: grid; gap: .5rem; margin-block: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--card); }
+.chart figcaption { font-weight: 600; }
+.chart-label { font-size: 12px; fill: var(--foreground); }
+.chart-axis { stroke: var(--border); }
+.chart-mark { stroke: var(--foreground); stroke-dasharray: 4 3; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: .75rem; font-size: .8rem; }
+.chart-legend i { display: inline-block; width: .7rem; height: .7rem; margin-right: .3rem; border-radius: 2px; }
+.report-actions { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.report-sheet { max-width: 52rem; margin-inline: auto; background: var(--card); border: 1px solid var(--border); border-radius: 1.5rem; overflow: hidden; }
+.report-sheet > section, .report-foot { padding: 1rem 2rem; }
+.report-sheet h2 { color: var(--primary); text-transform: uppercase; font-weight: 700; margin-bottom: .4rem; }
+.report-head { padding: 2rem; border-bottom: 6px solid var(--primary); border-bottom-right-radius: 3rem; }
+.report-head h1 { color: var(--primary); font-size: 2rem; font-weight: 800; margin-bottom: 1rem; }
+.report-head dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .3rem 1rem; font-size: .9rem; }
+.report-head dl div { display: grid; grid-template-columns: 7rem 1fr; }
+.report-head dt { color: var(--primary); font-weight: 600; }
+.report-result { display: grid; grid-template-columns: auto 1fr; margin: 1.5rem 2rem; border: 3px solid var(--primary); }
+.report-result span { background: var(--primary); color: var(--primary-foreground); padding: .8rem 1rem; font-weight: 700; }
+.report-result strong { padding: .8rem 1rem; color: var(--primary); font-size: 1.3rem; text-align: center; }
+.report-sheet ul { list-style: disc inside; display: grid; gap: .3rem; }
+.report-foot { font-size: .8rem; color: var(--muted-foreground); border-top: 1px solid var(--border); }
+@media print {
+  .no-print, .ask-fab, .ask-drawer, .site-header, .track-strip, .site-footer { display: none !important; }
+  .report-sheet { border: 0; border-radius: 0; max-width: none; }
+  .report-sheet, .report-result span, .chart { print-color-adjust: exact; }
+  .chart { break-inside: avoid; }
+  @page { size: A4; margin: 12mm; }
+}

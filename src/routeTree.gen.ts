@@ -23,6 +23,7 @@ import { Route as EvidenceRouteImport } from './routes/evidence'
 import { Route as EvidenceDataRouteImport } from './routes/evidence-data'
 import { Route as FamilyRouteImport } from './routes/family'
 import { Route as PitchRouteImport } from './routes/pitch'
+import { Route as ReportRouteImport } from './routes/report'
 import { Route as RunRouteImport } from './routes/run'
 import { Route as SamplesRouteImport } from './routes/samples'
 import { Route as SkillsRouteImport } from './routes/skills'
@@ -101,6 +102,11 @@ const PitchRoute = PitchRouteImport.update({
   path: '/pitch',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReportRoute = ReportRouteImport.update({
+  id: '/report',
+  path: '/report',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RunRoute = RunRouteImport.update({
   id: '/run',
   path: '/run',
@@ -152,6 +158,7 @@ export interface FileRoutesByFullPath {
   '/evidence-data': typeof EvidenceDataRoute
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
+  '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
@@ -175,6 +182,7 @@ export interface FileRoutesByTo {
   '/evidence-data': typeof EvidenceDataRoute
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
+  '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
@@ -199,6 +207,7 @@ export interface FileRoutesById {
   '/evidence-data': typeof EvidenceDataRoute
   '/family': typeof FamilyRoute
   '/pitch': typeof PitchRoute
+  '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
   '/skills': typeof SkillsRoute
@@ -224,6 +233,7 @@ export interface FileRouteTypes {
     | '/evidence-data'
     | '/family'
     | '/pitch'
+    | '/report'
     | '/run'
     | '/samples'
     | '/skills'
@@ -247,6 +257,7 @@ export interface FileRouteTypes {
     | '/evidence-data'
     | '/family'
     | '/pitch'
+    | '/report'
     | '/run'
     | '/samples'
     | '/skills'
@@ -270,6 +281,7 @@ export interface FileRouteTypes {
     | '/evidence-data'
     | '/family'
     | '/pitch'
+    | '/report'
     | '/run'
     | '/samples'
     | '/skills'
@@ -294,6 +306,7 @@ export interface RootRouteChildren {
   EvidenceDataRoute: typeof EvidenceDataRoute
   FamilyRoute: typeof FamilyRoute
   PitchRoute: typeof PitchRoute
+  ReportRoute: typeof ReportRoute
   RunRoute: typeof RunRoute
   SamplesRoute: typeof SamplesRoute
   SkillsRoute: typeof SkillsRoute
@@ -403,6 +416,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PitchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/report': {
+      id: '/report'
+      path: '/report'
+      fullPath: '/report'
+      preLoaderRoute: typeof ReportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/run': {
       id: '/run'
       path: '/run'
@@ -470,6 +490,7 @@ const rootRouteChildren: RootRouteChildren = {
   EvidenceDataRoute: EvidenceDataRoute,
   FamilyRoute: FamilyRoute,
   PitchRoute: PitchRoute,
+  ReportRoute: ReportRoute,
   RunRoute: RunRoute,
   SamplesRoute: SamplesRoute,
   SkillsRoute: SkillsRoute,

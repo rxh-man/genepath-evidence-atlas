@@ -38,3 +38,22 @@ old = [i for i in json.loads(kp.read_text()) if not i["id"].startswith("mlp-")]
 for i in old: i.setdefault("stage", i.get("treatment_stage", "all"))
 kp.write_text(json.dumps(items + old, indent=1))
 print(out["records"], usable, len(items), len(old))
+
+# Chart summaries: class groups per gene and position bins (GRCh38) for the report charts.
+def group(c):
+    c = c.lower()
+    if "conflicting" in c: return "Conflicting"
+    if "pathogenic" in c: return "Pathogenic or likely"
+    if "benign" in c: return "Benign or likely"
+    if "uncertain" in c: return "Uncertain"
+    return "Other"
+charts = {"release": release, "groups": ["Pathogenic or likely", "Uncertain", "Conflicting", "Benign or likely", "Other"], "genes": {}}
+for g in ["CFTR", "PAH", "SMN1", "DMD"]:
+    rs = [r for r in rows.values() if r["GeneSymbol"] == g]
+    pos = [int(r["PositionVCF"]) for r in rs if r["PositionVCF"] not in ("", "-1", "na")]
+    lo, hi = min(pos), max(pos); n = 60; bins = [Counter() for _ in range(n)]
+    for r in rs:
+        if r["PositionVCF"] in ("", "-1", "na"): continue
+        bins[min(n - 1, (int(r["PositionVCF"]) - lo) * n // max(1, hi - lo))][group(r["ClinicalSignificance"])] += 1
+    charts["genes"][g] = {"chromosome": rs[0]["Chromosome"], "start": lo, "end": hi, "counts": dict(Counter(group(r["ClinicalSignificance"]) for r in rs)), "bins": [dict(b) for b in bins]}
+Path("src/lib/genepath/library-charts.json").write_text(json.dumps(charts))

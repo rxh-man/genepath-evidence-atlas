@@ -38,6 +38,7 @@ import index from "@/lib/genepath/profiles/index.json";
 import { AgentTeam, TravellingReport, SourceVsAgent, FamilyReportButtons, PitchHonest } from "./addendum";
 import { SELECTION_RULE, LIBRARY_NOTE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
 import { HomeSteps, HowThisHappened, FamilyHelpful, RawLibraryFile } from "./story-addendum";
+import { ClassBars, PositionPlot } from "./report-template";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
 
@@ -798,6 +799,8 @@ export function PublicDataPage() {
           <>
             <RecordFacts />
             <RawLibraryFile />
+            <ClassBars />
+            <PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} />
             <div className="notice">
               A source classification is not a new clinical conclusion. No frequencies, patient
               symptom terms or read counts are invented.
