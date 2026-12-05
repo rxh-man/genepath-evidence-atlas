@@ -1,3 +1,4 @@
+import { ClawBio } from "./clawbio-logo";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import {
@@ -120,7 +121,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 <Link to="/sources">Sources</Link>
                 <Link to="/pitch">The pitch</Link>
                 <Link to="/evidence-data">Public data</Link>
-                <Link to="/skills">ClawBio skills</Link>
+                <Link to="/skills"><ClawBio /> skills</Link>
                 <Link to="/about">The hospital path</Link>
                 <Link to="/downloads">Downloads</Link>
               </nav>
@@ -132,7 +133,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                   Built from public genetic records. No patient data is used. Each case is a profile
                   constructed from public variant records, not a real patient.{" "}
                   <Link className="footer-credit" to="/skills">
-                    Powered in part by ClawBio · MIT licensed{" "}
+                    Powered in part by <ClawBio /> · MIT licensed{" "}
                     <ArrowUpRight className="inline size-2.5" />
                   </Link>
                 </p>

@@ -1,3 +1,4 @@
+import { ClawBio } from "./clawbio-logo";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Dna, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -44,7 +45,7 @@ export function AgentFlow() {
             <span className="station-number">{String(i + 1).padStart(2, "0")}</span>
             <strong>{logged?.name ?? id}</strong>
             <span className="skill-chip">{skill?.name ?? `GENEPATH ${id === "sign-off" ? "human review" : id}`}</span>
-            <span className="skill-meta">{skill ? `ClawBio ${skill.version} · MIT · ${skill.use}` : ""}</span>
+            <span className="skill-meta">{skill ? <><ClawBio /> {skill.version} · MIT · {skill.use}</> : ""}</span>
             <span className="skill-status">{id === "annotation" ? "does not run on Windows yet" : id === "sign-off" && unlocked ? "Constructed review recorded" : logged?.status ?? "Not available"}</span>
           </Button>;
         })}
@@ -52,7 +53,7 @@ export function AgentFlow() {
       </div>
     </div>
     <div className="flow-scrubber"><ArrowLeft className="size-3" /><input type="range" min="0" max="9" value={step} onChange={(event) => change(Number(event.target.value))} aria-label="Scrub recorded agent stations" /><ArrowRight className="size-3" /></div>
-    <p className="data-note">ClawBio skills used: clinical-variant-reporter (executed for this record), clinpgx (recorded output read from cache), pubmed-summariser 0.2.0 (executed once for four gene-level searches, outside this handoff chain). variant-annotation is assigned to annotation but does not run on Windows yet.</p>
+    <p className="data-note"><ClawBio /> skills used: clinical-variant-reporter (executed for this record), clinpgx (recorded output read from cache), pubmed-summariser 0.2.0 (executed once for four gene-level searches, outside this handoff chain). variant-annotation is assigned to annotation but does not run on Windows yet.</p>
     {agent && <div className="station-detail">
       <div className="station-detail-head"><h3>{agent.name}</h3><span className="pill">{agent.human && unlocked ? "Constructed review recorded" : agent.status}</span><span className="data-note">{agent.durationMs} ms · measured {agent.human ? "gate preparation" : "execution"}</span></div>
       <div className="station-skill-list">{agent.tools.filter((t) => !t.url).map((tool) => tool.url ? <a key={tool.name} href={tool.url} target="_blank" rel="noreferrer"><strong>{tool.name}</strong><span>{tool.version} · MIT · Open ClawBio skill page</span></a> : <p key={tool.name}><strong>{tool.name}</strong><span>{tool.version}</span></p>)}{CLAWBIO[agent.id] && <a href={CLAWBIO[agent.id]?.url} target="_blank" rel="noreferrer"><strong>ClawBio {CLAWBIO[agent.id]?.name}</strong><span>{CLAWBIO[agent.id]?.version} · MIT · {CLAWBIO[agent.id]?.use}</span></a>}</div>

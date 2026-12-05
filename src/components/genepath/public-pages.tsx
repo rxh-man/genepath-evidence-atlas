@@ -1,3 +1,4 @@
+import { ClawBio } from "./clawbio-logo";
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import {
@@ -237,7 +238,7 @@ export function HomePage() {
             Qatar Foundation
           </Link>
           <Link className="source-brand claw" to="/skills">
-            ClawBio ↗
+            <ClawBio /> ↗
           </Link>
         </div>
       </section>

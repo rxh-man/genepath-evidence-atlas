@@ -1,3 +1,4 @@
+import { ClawBio } from "./clawbio-logo";
 import { Link, useRouterState } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, Check, LockKeyhole } from "lucide-react";
@@ -72,9 +73,9 @@ export function ResearchBriefing({ gene }: { gene: string }) {
   if (!run) return <p className="notice">No recorded research-source run is available for {gene}.</p>;
   return <section className="research-run" aria-label={`Recorded research sources for ${gene}`}>
     <div className="eyebrow">Recorded research-source step · not live</div>
-    <h3>Research sources found by ClawBio</h3>
+    <h3>Research sources found by <ClawBio /></h3>
     <a className="research-skill" href={run.url} target="_blank" rel="noreferrer">
-      <strong>{run.skill}</strong><span>Version {run.version} · MIT · Open ClawBio skill page</span>
+      <strong>{run.skill}</strong><span>Version {run.version} · MIT · Open <ClawBio /> skill page</span>
     </a>
     <p className="data-note">Query: {run.query} · {run.summaryMethod} · measured {run.durationMs} ms · {run.recordedAt}</p>
     <p>{run.scope} Abstract-opening summaries were generated, but they are not used here as medical claims.</p>
