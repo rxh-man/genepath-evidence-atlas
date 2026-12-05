@@ -68,3 +68,7 @@ Run date: 2026-12-05. Website unchanged. Public-reference and artificial inputs 
 - This report: docs/open_genomics_report.md and public/downloads/open-genomics-report.md
 
 Public data downloads remain local to this checkout. They are not served by the app or copied into user-facing reports. Research output is not a real patient result or a clinical finding.
+
+## Raw-file storage limitation
+
+Raw downloads were verified, then moved to temporary sandbox storage to prevent automatic staging while the platform-managed ignore rules remain blocked. Only MANIFEST.json remains under data/public. Temporary storage is not a persistent deliverable; rerun the fetcher with --refresh after permanent exclusion is configured.

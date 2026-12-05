@@ -57,3 +57,6 @@ bunx vitest run --maxWorkers=2
 The Windows/Linux workflow is in `.github/workflows/local-research-tests.yml`. Linux tests passed locally; Windows CI has not been executed here. Three old checker tests now use a small explicit fixture instead of expecting a deleted legacy download.
 
 ClawBio source code is unmodified. New skills are MIT; the standard HGVS parser has its own upstream licence. New skills are repository files, not activated personal/workspace skills. Contribution descriptions are drafts only; no upstream pull request or push was performed.
+## Raw-file storage limitation
+
+Raw downloads were verified, then moved to temporary sandbox storage to prevent automatic staging while the platform-managed ignore rules remain blocked. Only MANIFEST.json remains under data/public. Temporary storage is not a persistent deliverable; rerun the fetcher with --refresh after permanent exclusion is configured.
