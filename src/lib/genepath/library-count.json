@@ -1,0 +1,26 @@
+{
+ "source": "ClinVar variant_summary.txt.gz",
+ "release": "2026-11-30",
+ "accessed": "2026-12-05",
+ "assembly": "GRCh38",
+ "records": 18900,
+ "usable": 18583,
+ "byGene": {
+  "PAH": 1731,
+  "CFTR": 6291,
+  "SMN1": 172,
+  "DMD": 10706
+ },
+ "excluded": [
+  {
+   "reason": "No GRCh38 VCF position or alleles (large or structural change)",
+   "count": 317
+  }
+ ],
+ "firstAccessions": {
+  "CFTR": "VCV000007105",
+  "PAH": "VCV000000576",
+  "SMN1": "VCV000009164",
+  "DMD": "VCV000011207"
+ }
+}

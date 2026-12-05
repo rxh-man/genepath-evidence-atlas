@@ -2941,3 +2941,20 @@
   .owl-eyes, .owl-head, .owl-agent.is-working .owl-head, .sequencer-strip span, .codon-row span, .vector-move, .ask-sources.beam::after { animation: none; }
   .travel-card { transition: none; }
 }
+
+/* Ask GENEPATH drawer and story-first home */
+.ask-fab { position: fixed; right: 1rem; bottom: 1rem; z-index: 60; display: inline-flex; gap: .5rem; align-items: center; padding: .7rem 1rem; border-radius: 999px; background: var(--primary); color: var(--primary-foreground); box-shadow: 0 8px 24px color-mix(in oklab, var(--foreground) 25%, transparent); font-weight: 600; }
+.ask-drawer { position: fixed; right: 1rem; bottom: 1rem; z-index: 60; width: min(24rem, calc(100vw - 2rem)); max-height: 75vh; overflow: auto; display: grid; gap: .75rem; padding: 1rem; border-radius: 1rem; background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); box-shadow: 0 12px 40px color-mix(in oklab, var(--foreground) 25%, transparent); }
+.ask-drawer-head { display: flex; justify-content: space-between; align-items: center; }
+.home-steps { padding-block: 4rem; display: grid; gap: 1rem; }
+.home-steps ol { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+.home-steps li { display: grid; gap: .4rem; padding: 1rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--card); }
+.step-pic { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 999px; background: color-mix(in oklab, var(--primary) 15%, transparent); color: var(--primary); }
+.library-line { font-weight: 600; }
+.reading-strip { display: flex; flex-wrap: wrap; gap: .2rem; font-family: ui-monospace, monospace; }
+.reading-strip .base { padding: .2rem .35rem; border-radius: .3rem; background: var(--muted); transition: background .3s; }
+.reading-strip .base.on { background: var(--accent); color: var(--accent-foreground); }
+.how-happened { margin-top: 2rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: 1rem; display: grid; gap: .75rem; }
+.how-people { display: grid; gap: .75rem; list-style: decimal inside; }
+.how-people ul, .how-facts { list-style: disc inside; }
+@media (prefers-reduced-motion: reduce) { .reading-strip .base { transition: none; } }

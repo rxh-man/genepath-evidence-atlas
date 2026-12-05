@@ -1,5 +1,411 @@
 [
  {
+  "id": "mlp-01",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The CFTR gene provides instructions for making a protein called the CF transmembrane conductance regulator (CFTR).",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-02",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "This protein functions as a channel across the membrane of cells that produce mucus, sweat, saliva, tears, and digestive enzymes.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-03",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The channel transports negatively charged particles called chloride ions into and out of cells.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-04",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The transport of chloride ions helps control the movement of water in tissues, which is necessary for the production of thin, freely flowing mucus.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-05",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Mucus is a slippery substance that lubricates and protects the lining of the airways, digestive system, reproductive system, and other organs and tissues.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-06",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The CFTR protein also regulates the function of other channels, such as those that transport positively charged particles called sodium ions across cell membranes.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-07",
+  "topic": "genetics",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "These channels are necessary for the normal function of organs such as the lungs and pancreas.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/gene/cftr",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-08",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Cystic fibrosis is an inherited disease characterized by the buildup of thick, sticky mucus that can damage many of the body's organs.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-09",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The disorder's most common signs and symptoms include progressive damage to the respiratory system and chronic digestive system problems.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-10",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The features of the disorder and their severity varies among affected individuals.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-11",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Mucus is a slippery substance that lubricates and protects the linings of the airways, digestive system, reproductive system, and other organs and tissues.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-12",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "In people with cystic fibrosis, the body produces mucus that is abnormally thick and sticky.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-13",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "This abnormal mucus can clog the airways, leading to severe problems with breathing and bacterial infections in the lungs.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-14",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "These infections cause chronic coughing, wheezing, and inflammation.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-15",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Over time, mucus buildup and infections result in permanent lung damage, including the formation of scar tissue (fibrosis) and cysts in the lungs.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-16",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Most people with cystic fibrosis also have digestive problems.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-17",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Some affected babies have meconium ileus, a blockage of the intestine that occurs shortly after birth.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-18",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Other digestive problems result from a buildup of thick, sticky mucus in the pancreas.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-19",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "The pancreas is an organ that produces insulin (a hormone that helps control blood glucose levels).",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-20",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "It also makes enzymes that help digest food.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-21",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "In people with cystic fibrosis, mucus often damages the pancreas, impairing its ability to produce insulin and digestive enzymes.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-22",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Problems with digestion can lead to diarrhea, malnutrition, poor growth, and weight loss.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-23",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "In adolescence or adulthood, a shortage of insulin can cause a form of diabetes known as cystic fibrosis-related diabetes mellitus (CFRDM).",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-24",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Cystic fibrosis used to be considered a fatal disease of childhood.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-25",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "With improved treatments and better ways to manage the disease, many people with cystic fibrosis now live well into adulthood.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-26",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Adults with cystic fibrosis experience health problems affecting the respiratory, digestive, and reproductive systems.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-27",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Most men with cystic fibrosis have congenital bilateral absence of the vas deferens (CBAVD), a condition in which the tubes that carry sperm (the vas deferens) are blocked by mucus and do not develop properly.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-28",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Men with CBAVD are unable to father children (infertile) unless they undergo fertility treatment.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
+  "id": "mlp-29",
+  "topic": "condition",
+  "stage": "all",
+  "age_band": "all",
+  "treatment_stage": "all",
+  "text": "Women with cystic fibrosis may experience complications in pregnancy.",
+  "source_name": "MedlinePlus Genetics",
+  "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+  "source_year": "2025",
+  "accessed": "2026-12-05",
+  "licence": "Public domain (US NLM)",
+  "status": "Verified"
+ },
+ {
   "id": "cf-01",
   "topic": "genetics",
   "age_band": "all",
@@ -10,7 +416,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-02",
@@ -23,7 +430,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-03",
@@ -36,7 +444,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-04",
@@ -49,7 +458,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "starting"
  },
  {
   "id": "cf-05",
@@ -62,7 +472,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "starting"
  },
  {
   "id": "cf-06",
@@ -75,7 +486,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "starting"
  },
  {
   "id": "cf-07",
@@ -88,7 +500,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-08",
@@ -101,7 +514,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-09",
@@ -114,7 +528,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-10",
@@ -127,7 +542,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-11",
@@ -140,7 +556,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "all"
  },
  {
   "id": "cf-12",
@@ -153,7 +570,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "planning"
  },
  {
   "id": "cf-13",
@@ -166,7 +584,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "planning"
  },
  {
   "id": "cf-14",
@@ -179,7 +598,8 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "ongoing"
  },
  {
   "id": "cf-15",
@@ -192,6 +612,7 @@
   "source_year": "",
   "accessed": "2026-12-06",
   "licence": "",
-  "status": "Awaiting source"
+  "status": "Awaiting source",
+  "stage": "ongoing"
  }
 ]

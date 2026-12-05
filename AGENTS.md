@@ -50,3 +50,4 @@ use the editor.
 - Require all four review checks before creating the accession-bound, timestamped in-memory release; CF question choices are transient and source-pending facts cannot inherit verification from review.
 - Mount the bundled 3D schematic only in client-rendered story routes with lazy imports and a vector still fallback, so WebGL never enters SSR and reduced motion has no rotating scene.
 - Owl agents, gates, parent-question routing and PDF sections live in src/lib/genepath/addendum-rules.ts; owl status comes from recorded run data, and /ask answers only from Verified items in public/data/cf_knowledge.json, so unsourced items stay questions.
+- The Ask GENEPATH drawer lives in the site shell (in-memory only) and the home library count comes from scripts/build_library_and_knowledge.py output; never hand-edit counts.

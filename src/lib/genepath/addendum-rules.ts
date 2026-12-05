@@ -37,18 +37,20 @@ export function itemStatus(item: Knowledge) {
 }
 export const PERSONAL_REPLY = "Please do not share personal or medical details here. This tool answers general questions only.";
 export const CARE_TEAM_REPLY = "This needs your care team. Here is what to ask them.";
-export const NO_ANSWER = "I do not have a verified answer for that. Here is a question for your care team.";
+export const NO_ANSWER = "I do not have a verified answer. Here is a question for your care team.";
 const personal = /\b(my (son|daughter|child|baby)('s)? (name|is called)|named [A-Z]|born on|date of birth|\bdob\b|\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}|(his|her|their|my child's|our) (test )?results?|sweat (chloride )?(was|of) \d|mmol)/i;
 const careTeam = /\b(dose|dosing|dosage|mg\b|how much|which (medicine|treatment|drug)|should (he|she|we|my)|will (he|she|my)|predict|prognosis|life expectancy|start (him|her) on)\b/i;
 export type AskResult = { kind: "personal" | "care-team" | "answer" | "none"; text: string; items: Knowledge[]; question?: string };
 export function routeQuestion(q: string, items: Knowledge[], age: string, stage: string): AskResult {
   if (personal.test(q)) return { kind: "personal", text: PERSONAL_REPLY, items: [] };
-  const words = q.toLowerCase().match(/[a-z]{4,}/g) ?? [];
+  const stop = new Set(["what","does","that","this","with","from","have","about","when","which","there","their","they","happen","mean"]);
+  const words = (q.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !stop.has(w));
+  const score = (i: Knowledge) => words.filter((w) => i.text.toLowerCase().includes(w)).length;
   const fits = (i: Knowledge) => (age === "all" || i.age_band === age || i.age_band === "all") && (stage === "all" || i.treatment_stage === stage || i.treatment_stage === "all");
   const hits = items.filter((i) => fits(i) && words.some((w) => i.text.toLowerCase().includes(w) || i.topic.toLowerCase().includes(w)));
   const question = hits[0]?.text ?? "What does this mean for our family, and who can explain it?";
   if (careTeam.test(q)) return { kind: "care-team", text: CARE_TEAM_REPLY, items: [], question: "Can you explain the options and what they would mean for our child?" };
-  const verified = hits.filter((i) => itemStatus(i) === "Verified");
+  const verified = hits.filter((i) => itemStatus(i) === "Verified").sort((a, b) => score(b) - score(a)).slice(0, 2);
   if (verified.length) return { kind: "answer", text: verified.map((i) => i.text).join(" "), items: verified };
   return { kind: "none", text: NO_ANSWER, items: [], question: hits.find((i) => itemStatus(i) !== "Verified")?.text ?? question };
 }

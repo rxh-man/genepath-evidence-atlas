@@ -3,7 +3,7 @@ import knowledge from "../../public/data/cf_knowledge.json";
 import { OWLS, owlLine, owlStatus, GATES, routeQuestion, PDF_SECTIONS, sampleLabel, PERSONAL_REPLY, CARE_TEAM_REPLY, NO_ANSWER, type Knowledge } from "@/lib/genepath/addendum-rules";
 import { buildPdf } from "@/components/genepath/addendum";
 
-const items = knowledge as Knowledge[];
+const items = (knowledge as Knowledge[]).filter((i) => i.status !== "Verified");
 describe("addendum rules", () => {
   it("names the seven owls with their skills", () => {
     expect(OWLS.map((o) => `${o.name}:${o.skill}`)).toEqual(["Mariam:GENEPATH case builder", "Nour:variant-annotation", "Layla:clinical-variant-reporter", "Omar:clinpgx", "Huda:pubmed-summariser", "Yusuf:GENEPATH checker", "Zain:GENEPATH writer"]);

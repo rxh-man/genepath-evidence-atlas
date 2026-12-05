@@ -1,3 +1,4 @@
+import { HowThisHappened } from "./story-addendum";
 import { useRef, useState, type ChangeEvent } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Dna, FileCheck2, FileUp, Search, Shuffle } from "lucide-react";
@@ -118,7 +119,7 @@ export function StoryPage() {
   return <>
     <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>A result can be hard to explain.</h1><p>Families need to know what a genetic change is, what public records actually say and which questions remain open.</p></div></div>
     <FamilyHelpSection />
-    <div className="container page-content">{profile && <JourneyNav />}<OrderedEvidenceStory /></div>
+    <div className="container page-content">{profile && <JourneyNav />}<OrderedEvidenceStory /><HowThisHappened /></div>
   </>;
 }
 

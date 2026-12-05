@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BrandMark } from "./visuals";
+import { AskDrawer } from "./story-addendum";
 import { EvidenceProvider } from "./evidence-drawer";
 import { ProfileProvider, useProfile } from "./profile-context";
 
@@ -102,6 +103,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
         </header>
         <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/upload">Start with an input<ArrowUpRight className="size-3" /></Link></div></div>
         <main>{children}</main>
+        <AskDrawer />
         <footer className="site-footer">
           <div className="container">
             <div className="footer-top">

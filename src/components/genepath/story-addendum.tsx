@@ -1,0 +1,76 @@
+import { useEffect, useRef, useState } from "react";
+import { Link, useRouterState } from "@tanstack/react-router";
+import { MessageCircle, X, FlaskConical, MapPin, Library, Stethoscope, BookHeart, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { useProfile } from "./profile-context";
+import { routeQuestion, OWLS, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
+import { suggestionsFor, libraryLine, CHAT_NOTE, HOME_STEPS } from "@/lib/genepath/story-rules";
+import lib from "@/lib/genepath/library-count.json";
+
+export function AskDrawer() {
+  const path = useRouterState({ select: (s) => s.location.pathname });
+  const [open, setOpen] = useState(false);
+  const [items, setItems] = useState<Knowledge[] | null>(null);
+  const [q, setQ] = useState("");
+  const [log, setLog] = useState<{ q: string; r: AskResult }[]>([]);
+  useEffect(() => { if (open && !items) fetch("/data/cf_knowledge.json").then((r) => r.json()).then(setItems).catch(() => setItems([])); }, [open, items]);
+  const ask = (t: string) => { if (!t.trim() || !items) return; const r = routeQuestion(t, items, "all", "all"); setLog((l) => [...l, { q: r.kind === "personal" ? "(hidden)" : t, r }]); setQ(""); };
+  return <>
+    {!open && <button type="button" className="ask-fab" onClick={() => setOpen(true)}><MessageCircle className="size-4" />Ask GENEPATH</button>}
+    {open && <aside className="ask-drawer" aria-label="Ask GENEPATH">
+      <div className="ask-drawer-head"><strong>Ask GENEPATH</strong><button type="button" aria-label="Close Ask GENEPATH" onClick={() => setOpen(false)}><X className="size-4" /></button></div>
+      <p className="data-note">{CHAT_NOTE}</p>
+      <div className="ask-prebuilt">{suggestionsFor(path).map((t) => <Button key={t} size="sm" variant="outline" onClick={() => ask(t)}>{t}</Button>)}</div>
+      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <a key={it.id} className="pill" href={it.source_url} target="_blank" rel="noreferrer">{it.source_name}, {it.source_year} · Verified</a>)}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
+      <form className="ask-form" onSubmit={(e) => { e.preventDefault(); ask(q); }}><label htmlFor="ask-drawer-input" className="sr-only">Your question</label><input id="ask-drawer-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Type a general question" autoComplete="off" /><Button type="submit" disabled={!items}>Ask</Button></form>
+    </aside>}
+  </>;
+}
+
+const ICONS = [FlaskConical, MapPin, Library, Stethoscope, BookHeart];
+function ReadingStrip() {
+  const letters = "ATGGCAGGTCTTGGATTCAGT";
+  const [i, setI] = useState(0);
+  const ref = useRef(false);
+  useEffect(() => { ref.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches; if (ref.current) return; const t = setInterval(() => setI((x) => (x + 3) % 21), 700); return () => clearInterval(t); }, []);
+  return <div className="reading-strip" aria-hidden>{letters.split("").map((c, k) => <span key={k} className={`base base-${c} ${k >= i && k < i + 3 ? "on" : ""}`}>{c}</span>)}</div>;
+}
+
+export function HomeSteps() {
+  return <section className="home-steps container">
+    <h2>One story in five steps</h2>
+    <ReadingStrip />
+    <p className="data-note">A reading window moves along the letters, three at a time.</p>
+    <ol>{HOME_STEPS.map(([t, d], k) => { const I = ICONS[k] ?? FlaskConical; return <li key={t}><span className="step-pic"><I /></span><span className="rank-number">0{k + 1}</span><strong>{t}</strong><p>{d}</p></li>; })}</ol>
+    <p className="library-line">{libraryLine(lib.records)}</p>
+    <p className="data-note">{lib.records} records, {lib.usable} usable for simulated samples. Excluded: {lib.excluded.map((e) => `${e.count} (${e.reason})`).join("; ")}. ClinVar release {lib.release}, accessed {lib.accessed}.</p>
+    <Link to="/cf" className="cf-home-card"><strong>Cystic fibrosis, first case</strong><span>Plain-language CF hub, tests, life stages and questions</span></Link>
+  </section>;
+}
+
+export function HowThisHappened() {
+  const { profile: p } = useProfile();
+  if (!p) return null;
+  const v = p.variants[0];
+  const facts: [string, string, string][] = [
+    ["Gene", p.gene, `ClinVar ${p.accession}, accessed ${v?.fetchedAt ?? p.createdAt}`],
+    ["Record", p.accession, `ClinVar, accessed ${v?.fetchedAt ?? p.createdAt}`],
+    ["Position", v ? `chromosome ${v.chromosome}, ${v.position} (${v.assembly})` : "not in the record", `ClinVar ${p.accession}`],
+    ["What the record says", p.sourceClassification, `ClinVar ${p.accession}, accessed ${v?.fetchedAt ?? p.createdAt}`],
+    ["Review status", p.reviewStatus, `ClinVar ${p.accession}`],
+    ["GENEPATH check", p.outcome, `GENEPATH run ${p.runId}`],
+  ];
+  return <section className="how-happened" aria-labelledby="how-happened">
+    <h2 id="how-happened">How this happened</h2>
+    <ol className="how-people">
+      <li><strong>The lab</strong><p>A lab reads the sample and writes a list of letters, as a lab report. Here the letters come from a public record, not a person.</p></li>
+      <li><strong>The software</strong><p>It finds the gene and the position, then checks public records. Each step is an owl:</p><ul>{OWLS.map((o) => <li key={o.id}><b>{o.name}</b>: {o.role}</li>)}</ul></li>
+      <li><strong>The clinician</strong><p>The clinician checks the gaps, presses three gates, and decides whether the family explanation can be shared.</p></li>
+      <li><strong>The family</strong><p>The family reads the story, asks questions and brings them to the care team. If something does not fit your child, tell the care team. They can check it again.</p></li>
+    </ol>
+    <h3>How this story was made</h3>
+    <ul className="how-facts">{facts.map(([k, val, s]) => <li key={k}><b>{k}:</b> {val} <span className="data-note">({s})</span></li>)}</ul>
+    <p>The words were written from these facts. Nothing was added that is not in a source.</p>
+    <Link to="/evidence" className="data-note">See the evidence <ArrowRight className="inline size-3" /></Link>
+  </section>;
+}
