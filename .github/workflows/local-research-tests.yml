@@ -1,0 +1,24 @@
+name: Local research skills
+on:
+  workflow_dispatch:
+  push:
+    paths: ['skills/**', 'scripts/**', '.github/workflows/local-research-tests.yml']
+jobs:
+  research:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/install_local_skills.py
+      - run: python scripts/generate_skill_examples.py
+      - run: python -m unittest discover -s skills/cftr-variant-decoder/tests
+      - run: python -m unittest discover -s skills/hpo-symptom-matcher/tests
+      - run: python -m unittest discover -s skills/medicine-fact-checker/tests
+      - run: python -m unittest discover -s scripts
+      - run: python scripts/run_local_pipeline.py --demo --output research-output
+      - run: python scripts/challenge.py research-output

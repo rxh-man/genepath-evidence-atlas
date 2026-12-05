@@ -1,0 +1,13 @@
+{
+  "dataKind": "SYNTHETIC",
+  "header": "SYNTHETIC artificial fixture. Not a person or a clinical finding.",
+  "phenotypeTerms": [
+    "HP:0000001",
+    "HP:0000002",
+    "HP:0000002"
+  ],
+  "recordTerms": [
+    "HP:0000002",
+    "HP:0000003"
+  ]
+}

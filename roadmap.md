@@ -1,5 +1,16 @@
 # GENEPATH
 
+## Local open-genomics workflow
+- [ ] Apply the requested raw-data ignore rules: platform-managed ignore file rejects agent edits; explicitly exclude raw files from this commit meanwhile.
+- [x] Audit the pinned ClawBio catalogue and document Windows support before creating skills.
+- [x] Add a terms-gated, resumable public-data fetcher, manifest and licence table; explicitly exclude raw downloads from this commit.
+- [x] Build only missing repository skills, generated synthetic examples and MIT contribution drafts.
+- [x] Add an independent challenge checker and run the synthetic pipeline with four output files.
+- [x] Run all repository tests and report source status, reuse, failures and platform limitations.
+- [ ] Retrieve GENCODE GTF and live ClinicalTrials.gov records after redistribution terms are established; current terms check is inconclusive.
+
+112 pinned skills catalogued. 27 permitted public files downloaded locally (781,794,014 bytes), with actual sizes and hashes checked. Three new MIT repository skills and reuse of the existing ClawBio engine and research parsers ran on generated artificial input. 79 repository tests passed: 38 website, 26 scripts, 15 new skills. The independent challenge passed. Linux was tested; Windows CI is configured but not executed. The platform-managed ignore-file edit is blocked, so raw files are explicitly removed from staging before this save. Original guideline publications, medicine labels and restricted sources remain withheld. See docs/open_genomics_report.md for source-by-source status. Website content and pinned vendor code are unchanged; no upstream pull request or push was made.
+
 ## CF family and review addendum
 - [x] Unify selection wording and expose the second CF rule without inventing a missing record.
 - [x] Add the stored CF variant decoder and separate unverified medicine facts.

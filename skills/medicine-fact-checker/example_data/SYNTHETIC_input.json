@@ -1,0 +1,8 @@
+{
+  "dataKind": "SYNTHETIC",
+  "header": "SYNTHETIC artificial fixture. Not a person or a clinical finding.",
+  "gene": "CFTR",
+  "allele": "SYNTHETIC_ALLELE",
+  "medicine": "SYNTHETIC_MEDICINE",
+  "facts": {}
+}

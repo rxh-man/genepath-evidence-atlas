@@ -4,7 +4,7 @@ from check_results import check
 
 class IndependentCheckTests(unittest.TestCase):
     def setUp(self):
-        self.result=json.loads((Path(__file__).resolve().parents[1]/'public/downloads/result.json').read_text())
+        self.result={'sources':[{'id':'fixture'}], 'variants':[{'id':'SYNTHETIC:1','claims':[{'kind':'public','text':'Source-bound fixture','sourceIds':['fixture']}], 'phase':'unknown','medicine':{'qatar':'NOT VERIFIED','facts':[{}, {}, {}]}}]}
     def test_public_claim_without_source_fails(self):
         self.result['variants'][0]['claims'].append({'kind':'public','text':'Unattributed assertion','sourceIds':[]})
         self.assertFalse(check(self.result)['passed'])

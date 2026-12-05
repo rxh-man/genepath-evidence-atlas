@@ -36,6 +36,7 @@ use the editor.
 - Keep the public-record prototype frontend-only with an in-memory, run-bound constructed review; no personal data is collected or persisted.
 - Generate one independent result file per public-record case with the offline Python pipeline; lazily load only the selected case and reset review state on changes to prevent mixed evidence.
 - Pin vendored ClawBio code and retain its MIT licence; distinguish classification-engine execution from the deferred annotation CLI so execution claims stay accurate.
+- Repository research skills run offline on labelled public or artificial fixtures; reuse external pinned parsers by hash instead of copying existing ClawBio code, and keep real public download snapshots out of served assets and git except their manifest.
 - Store raw fetched snapshots under data/raw and serve only processed public summaries; unverified usage terms withhold biomedical assertions.
 - Define visual styling and motion in src/styles.css with semantic tokens; reusable report controls use the existing design-system buttons.
 

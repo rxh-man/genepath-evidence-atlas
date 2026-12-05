@@ -1,0 +1,22 @@
+{
+  "dataKind": "SYNTHETIC",
+  "header": "SYNTHETIC artificial trial fixture, not a real study",
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000000",
+          "briefTitle": "SYNTHETIC trial record"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "SYNTHETIC condition"
+          ]
+        }
+      }
+    }
+  ]
+}

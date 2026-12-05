@@ -1,0 +1,143 @@
+{
+  "dataKind": "SYNTHETIC",
+  "header": "SYNTHETIC artificial research fixture. Not a real person or medical result.",
+  "executedAt": "2026-12-05T08:51:46.065653+00:00",
+  "networkCalls": 0,
+  "usesAI": false,
+  "results": {
+    "cftr-variant-decoder": {
+      "skill": "cftr-variant-decoder",
+      "storedName": "NM_000492.4(CFTR):c.3318T>C (p.Ile1106=)",
+      "gene": "CFTR",
+      "transcript": "NM_000492.4",
+      "change": "c.3318T>C",
+      "changeType": "sub",
+      "codingPosition": "3318",
+      "protein": "p.Ile1106=",
+      "proteinEffect": "identity",
+      "explanation": [
+        "CFTR is the gene name.",
+        "The transcript identifies the reference sequence version.",
+        "One sequence letter is replaced at the recorded coding position.",
+        "The notation describes an unchanged protein letter at this position."
+      ],
+      "limits": [
+        "Parsing a name does not validate the allele or source classification.",
+        "The unchanged-letter notation does not by itself establish a benign classification."
+      ]
+    },
+    "hpo-symptom-matcher": {
+      "skill": "hpo-symptom-matcher",
+      "matchedCount": 1,
+      "matchedTerms": [
+        "HP:0000002"
+      ],
+      "status": "Computed exact-ID count",
+      "formula": "Number of unique HPO IDs present in both supplied lists",
+      "boundary": "A count, never a probability. IDs are not asserted to be current ontology terms without a dated ontology check."
+    },
+    "medicine-fact-checker": {
+      "skill": "medicine-fact-checker",
+      "facts": {
+        "cpicPairCovered": {
+          "value": null,
+          "status": "Not yet verified",
+          "source": "Source to add",
+          "year": null,
+          "dateOpened": null,
+          "claimFound": false,
+          "sha256": null
+        },
+        "guidelineNamesAllele": {
+          "value": null,
+          "status": "Not yet verified",
+          "source": "Source to add",
+          "year": null,
+          "dateOpened": null,
+          "claimFound": false,
+          "sha256": null
+        },
+        "drugLabelListsVariant": {
+          "value": null,
+          "status": "Not yet verified",
+          "source": "Source to add",
+          "year": null,
+          "dateOpened": null,
+          "claimFound": false,
+          "sha256": null
+        }
+      },
+      "qatarAccess": "NOT VERIFIED",
+      "boundary": "Each fact is independent. Verification records exact source wording, not a care decision. Synthetic fixtures cannot produce Verified."
+    },
+    "classificationEngine": {
+      "skill": "clinical-variant-reporter",
+      "mode": "pure-Python engine only; annotation CLI not executed",
+      "engineOutcome": "Uncertain Significance",
+      "criteria": [
+        "PM2"
+      ],
+      "clinicalOutcome": "not assessed",
+      "limitation": "Artificial coordinates and absent clinical evidence do not establish a biomedical finding. Missing frequency is not proof of absence."
+    },
+    "publicUpdates": {
+      "skillReuse": [
+        "pubmed-summariser: opened XML parsed with its existing parser; no AI summary",
+        "clinical-trial-finder: existing normaliser executed on the opened file, not live retrieval"
+      ],
+      "items": [
+        {
+          "source": "PubMed",
+          "id": "00000000",
+          "title": "SYNTHETIC research record",
+          "publicationDate": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/00000000/",
+          "synthetic": true
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "id": "NCT00000000",
+          "title": "SYNTHETIC trial record",
+          "url": "https://clinicaltrials.gov/study/NCT00000000",
+          "synthetic": true
+        }
+      ],
+      "query": {
+        "pubmed": "\"cystic fibrosis\"[Title/Abstract] AND (\"2021/01/01\"[Date - Publication] : \"2026/12/05\"[Date - Publication])",
+        "trials": "cystic fibrosis"
+      },
+      "dateOpened": "2026-12-05T08:51:46.065631+00:00",
+      "pin": "bc233d45ab09613663dc57f10ba341e20bbbea56",
+      "unavailable": [],
+      "boundary": "Research list only. Artificial links are examples, not retrieved studies. No clinical claims or live feeds."
+    }
+  },
+  "executionLog": [
+    {
+      "skill": "cftr-variant-decoder",
+      "durationMs": 63.953,
+      "input": "skills/cftr-variant-decoder/example_data/SYNTHETIC_input.json",
+      "inputSha256": "bc3979bbd90ec15899df81e190a74c87d88a717f72108bf5a2d055691c85834f"
+    },
+    {
+      "skill": "hpo-symptom-matcher",
+      "durationMs": 0.844,
+      "input": "skills/hpo-symptom-matcher/example_data/SYNTHETIC_input.json",
+      "inputSha256": "535f94221f7a0daad682e47004a89813eac8cd6c4d219a1434716b1169484a2d"
+    },
+    {
+      "skill": "medicine-fact-checker",
+      "durationMs": 7.094,
+      "input": "skills/medicine-fact-checker/example_data/SYNTHETIC_input.json",
+      "inputSha256": "36aed9aa85311cc264cde80e8506ab62ec2b719e72b148c5adf174a4be56aad7"
+    },
+    {
+      "skill": "clinical-variant-reporter engine",
+      "durationMs": 0.061
+    },
+    {
+      "skill": "ClawBio research parsers",
+      "durationMs": 1.32
+    }
+  ]
+}

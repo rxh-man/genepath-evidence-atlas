@@ -1,0 +1,7 @@
+{
+  "pin": "bc233d45ab09613663dc57f10ba341e20bbbea56",
+  "trialParserFiles": {
+    "api.py": "83628b1cc04c279653c3932c563365ce88dc258ea672b435f94ab2ce27117d08",
+    "constants.py": "646549d288602f6e90b877567ba65f1989e8540120b92b4d57d3c5cdcc31fb6e"
+  }
+}
