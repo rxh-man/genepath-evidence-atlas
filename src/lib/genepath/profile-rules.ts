@@ -1,4 +1,4 @@
-export type ReviewApproval = { runId: string; reviewer: string };
+export type ReviewApproval = { runId: string; reviewer: string; reviewedAt?: string };
 export function familyReleased(approval: ReviewApproval | null, runId: string) {
   return approval?.runId === runId && approval.reviewer.trim().length > 0;
 }

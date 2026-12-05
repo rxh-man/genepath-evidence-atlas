@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AgentsRouteImport } from './routes/agents'
 import { Route as CasesRouteImport } from './routes/cases'
+import { Route as CfChecklistRouteImport } from './routes/cf-checklist'
 import { Route as ClinicianRouteImport } from './routes/clinician'
 import { Route as DownloadsRouteImport } from './routes/downloads'
 import { Route as EvidenceRouteImport } from './routes/evidence'
@@ -45,6 +46,11 @@ const AgentsRoute = AgentsRouteImport.update({
 const CasesRoute = CasesRouteImport.update({
   id: '/cases',
   path: '/cases',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CfChecklistRoute = CfChecklistRouteImport.update({
+  id: '/cf-checklist',
+  path: '/cf-checklist',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClinicianRoute = ClinicianRouteImport.update({
@@ -118,6 +124,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
+  '/cf-checklist': typeof CfChecklistRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
   '/evidence': typeof EvidenceRoute
@@ -137,6 +144,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
+  '/cf-checklist': typeof CfChecklistRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
   '/evidence': typeof EvidenceRoute
@@ -157,6 +165,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/agents': typeof AgentsRoute
   '/cases': typeof CasesRoute
+  '/cf-checklist': typeof CfChecklistRoute
   '/clinician': typeof ClinicianRoute
   '/downloads': typeof DownloadsRoute
   '/evidence': typeof EvidenceRoute
@@ -178,6 +187,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/agents'
     | '/cases'
+    | '/cf-checklist'
     | '/clinician'
     | '/downloads'
     | '/evidence'
@@ -197,6 +207,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/agents'
     | '/cases'
+    | '/cf-checklist'
     | '/clinician'
     | '/downloads'
     | '/evidence'
@@ -216,6 +227,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/agents'
     | '/cases'
+    | '/cf-checklist'
     | '/clinician'
     | '/downloads'
     | '/evidence'
@@ -236,6 +248,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AgentsRoute: typeof AgentsRoute
   CasesRoute: typeof CasesRoute
+  CfChecklistRoute: typeof CfChecklistRoute
   ClinicianRoute: typeof ClinicianRoute
   DownloadsRoute: typeof DownloadsRoute
   EvidenceRoute: typeof EvidenceRoute
@@ -279,6 +292,13 @@ declare module '@tanstack/react-router' {
       path: '/cases'
       fullPath: '/cases'
       preLoaderRoute: typeof CasesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cf-checklist': {
+      id: '/cf-checklist'
+      path: '/cf-checklist'
+      fullPath: '/cf-checklist'
+      preLoaderRoute: typeof CfChecklistRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinician': {
@@ -380,6 +400,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AgentsRoute: AgentsRoute,
   CasesRoute: CasesRoute,
+  CfChecklistRoute: CfChecklistRoute,
   ClinicianRoute: ClinicianRoute,
   DownloadsRoute: DownloadsRoute,
   EvidenceRoute: EvidenceRoute,

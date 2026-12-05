@@ -17,8 +17,8 @@ describe("Public sample story boundaries", () => {
     expect(stationIds).toEqual(["orchestrator", "input", "annotation", "classification", "medicine", "case", "ranking", "checker", "writer", "sign-off"]);
   });
   it("shows the actual generated count rather than padding the library", () => {
-    expect(library.count).toBe(100);
+    expect(library.count).toBe(101);
     expect(library.count).toBe(library.samples.length);
-    expect(new Set(library.samples.map((sample) => sample.accession)).size).toBe(100);
+    expect(new Set(library.samples.map((sample) => sample.accession)).size).toBe(101);
   });
 });

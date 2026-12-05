@@ -1,5 +1,14 @@
 # GENEPATH
 
+## CF family and review addendum
+- [x] Unify selection wording and expose the second CF rule without inventing a missing record.
+- [x] Add the stored CF variant decoder and separate unverified medicine facts.
+- [x] Add the transient CF checklist, question builder and source-pending explainers.
+- [x] Require four review checks, show the release date and connect the family flow.
+- [x] Check public-only inputs, wording, routes, tests and desktop/phone flows.
+
+The fixed DMD case now uses VCV005043371.1, the actual first saved record, with zero review stars preserved. The library retains the old record and has 101 accessions. The second CF case is unavailable because neither declared allele appears in the saved output. Its provisional label is Case A2, pending the user's choice. Medicine sources, source years, Qatar access and public feeds remain pending rather than invented. All 38 website tests and five library tests pass; desktop and phone checks cover the four-check gate, release date, selection reset, question filtering and copy confirmation. Changes are not published.
+
 - [x] Build reproducible synthetic input, public-source collection, processed results and independent claim check.
 - [x] Build all eleven pages with the proposed identity, evidence labels and motion controls.
 - [x] Implement fictional clinician sign-off, locked family view and fictional case network.

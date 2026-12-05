@@ -1,12 +1,12 @@
 {
   "caseId": "A",
-  "runId": "GP-A-2026-12-04",
+  "runId": "GP-VCV005039830.1-2026-12-05",
   "createdAt": "2026-12-04",
   "gene": "CFTR",
-  "condition": "Cystic fibrosis",
+  "condition": "not provided",
   "notice": "Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.",
   "disclaimer": "Research prototype, not a medical device.",
-  "selectionRule": "For each gene (CFTR, PAH, SMN1, DMD), take the first ClinVar API record in the returned search order that has a germline classification and at least one review star. Search: GENE[gene], default API order, checked sequentially. Do not choose by outcome.",
+  "selectionRule": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.",
   "selection": {
     "query": "CFTR[gene]",
     "checked": [
@@ -20,7 +20,7 @@
       }
     ],
     "accession": "VCV005039830.1",
-    "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=clinvar&id=5039830%2C5034490%2C5034488%2C5034487%2C5034486%2C5034485%2C5034484%2C5034483%2C5034481%2C5034480%2C5034479%2C5034478%2C5034477%2C5034476%2C5034475%2C5034474%2C5034473%2C5034471%2C5034470%2C5034469%2C5034468%2C5034467%2C5034466%2C5034465%2C5034464%2C5034462%2C5034461%2C5034460%2C5034459%2C5034458%2C5034457%2C5034456%2C5034455%2C5034454%2C5034453%2C5034451%2C5034450%2C5034449%2C5034448%2C5034447%2C5034446%2C5034445%2C5034443%2C5034442%2C5034441%2C5034440%2C5034439%2C5034438%2C5034437%2C5034435%2C5034434%2C5034433%2C5034432%2C5034431%2C5034430%2C5034429%2C5034428%2C5034427%2C5034426%2C5034425%2C5034424%2C5034423%2C5034421%2C5034420%2C5034419%2C5034418%2C5034416%2C5034415%2C5034414%2C5034412%2C5034411%2C5019177%2C5019151%2C5007684%2C5007147%2C5007146%2C5007145%2C5007143%2C5007142%2C5001893%2C5000904%2C5000532%2C4999731%2C4997653%2C4996288%2C4996258%2C4996160%2C4995952%2C4995184%2C4995009%2C4994638%2C4993576%2C4993265%2C4992853%2C4992204%2C4991680%2C4990932%2C4989746%2C4987538%2C4987372&retmode=json",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5039830/",
     "missing": null
   },
   "sourceClassification": "Likely benign",
@@ -79,17 +79,18 @@
       "sourceAuditFlags": [
         "UNSUPPORTED_FREQUENCY_CRITERION"
       ],
-      "agentReason": "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence."
+      "agentReason": "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged.",
+      "engineAuditPassed": true
     }
   ],
   "family": {
-    "looked": "We looked at a public CFTR gene record. A gene is a set of instructions in the body. This is a constructed profile, not a result for a real person.",
-    "found": "The public record reports Likely benign. Its review status is criteria provided, single submitter. The agents kept this source statement separate from their own outcome: not assessed.",
-    "unknown": "No patient test, read counts, symptoms or gene-copy information were supplied. These missing facts limit what can be concluded.",
+    "looked": "This story follows public ClinVar record VCV005039830.1 in the CFTR gene. It is not a test result for a person.",
+    "found": "ClinVar reports Likely benign. The condition field is not provided. These are statements from the public record, not findings about a family member.",
+    "unknown": "The agents did not make a clinical assessment. No patient genotype, symptoms, phase or verified population frequency was provided.",
     "questions": [
-      "Which evidence is still missing?",
-      "How does the public record relate to the actual test?",
-      "What does the clinical team need before sharing a result?"
+      "Which guidance applies to the actual clinical findings?",
+      "What information is needed before discussing monitoring?",
+      "Which public sources can the clinical team explain?"
     ]
   },
   "sources": [
@@ -495,7 +496,7 @@
       "license": "CC BY-SA 4.0 stated by ClawBio; original terms NOT VERIFIED",
       "licenseUrl": "https://www.clinpgx.org/page/dataUsagePolicy",
       "status": "fetched",
-      "note": "Actual CFTR and ivacaftor API queries executed. Original usage policy is JavaScript-only. Biomedical guidance is withheld.",
+      "note": "Recorded CFTR-only query cache. Allele-specific guidance and original reuse terms remain not verified.",
       "termsStatus": "fetched",
       "region": "International",
       "priority": 100,
@@ -644,21 +645,25 @@
       "verifiedAt": null,
       "verificationClaim": "ClinVar record VCV005039830.1 is the selected CFTR source record.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
+    },
+    {
+      "id": "gene-CFTR",
+      "name": "Ensembl CFTR",
+      "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json",
+      "fetchedAt": "2026-12-05",
+      "version": "ENSG00000001626",
+      "license": "NCBI public metadata policy; record assertions retained as source statements",
+      "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "status": "fetched",
+      "region": "International",
+      "opened": true,
+      "claimFound": false,
+      "verifiedAt": null,
+      "verificationClaim": "Ensembl gene metadata.",
+      "note": "Selected by the declared API-order rule, not by expected outcome."
     }
   ],
   "verifiedClaims": [
-    {
-      "text": "ClinVar record VCV005039830.1 is the selected CFTR source record.",
-      "sourceIds": [
-        "clinvar-A"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04",
-      "kind": "public record identity",
-      "record": "data/public-records/A/selected-record.json",
-      "reason": "Accession and gene were found in the opened ClinVar summary record."
-    },
     {
       "text": "ClinVar reports Likely benign for VCV005039830.1.",
       "sourceIds": [
@@ -668,8 +673,8 @@
       "claimFound": true,
       "verifiedAt": "2026-12-04",
       "kind": "public source assertion",
-      "record": "data/public-records/A/selected-record.json",
-      "reason": "Exact record fields found in the opened API response. This verifies the source statement, not a patient conclusion."
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
     },
     {
       "text": "Review status: criteria provided, single submitter; 1 review stars.",
@@ -680,8 +685,20 @@
       "claimFound": true,
       "verifiedAt": "2026-12-04",
       "kind": "public source assertion",
-      "record": "data/public-records/A/selected-record.json",
-      "reason": "Exact record fields found in the opened API response. This verifies the source statement, not a patient conclusion."
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "The condition field in VCV005039830.1 is not provided.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
     },
     {
       "text": "CFTR position 117611759; reference T; alternate C.",
@@ -692,16 +709,52 @@
       "claimFound": true,
       "verifiedAt": "2026-12-04",
       "kind": "public source assertion",
-      "record": "data/public-records/A/selected-record.json",
-      "reason": "Exact record fields found in the opened API response. This verifies the source statement, not a patient conclusion."
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "Ensembl describes CFTR: CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884].",
+      "sourceIds": [
+        "gene-CFTR"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-05",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-ensembl.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "CFTR is on chromosome 7, positions 117287120 to 117715971 (GRCh38).",
+      "sourceIds": [
+        "gene-CFTR"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-05",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-ensembl.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
+    },
+    {
+      "text": "ClinVar lists the molecular consequence for VCV005039830.1 as synonymous variant.",
+      "sourceIds": [
+        "clinvar-A"
+      ],
+      "opened": true,
+      "claimFound": true,
+      "verifiedAt": "2026-12-04",
+      "kind": "public source assertion",
+      "record": "data/raw/sample-library/CFTR-summary.json",
+      "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
     }
   ],
   "runLog": {
     "caseId": "A",
-    "runId": "GP-A-2026-12-04",
-    "recordedAt": "2026-12-04T12:10:55.032457+00:00",
-    "durationMs": 167.719,
-    "selectionDurationMs": 1807.586,
+    "runId": "GP-VCV005039830.1-2026-12-05",
+    "recordedAt": "2026-12-05T08:32:19.135863+00:00",
+    "durationMs": 3.258,
+    "selectionDurationMs": 0,
     "agents": [
       {
         "id": "orchestrator",
@@ -709,32 +762,32 @@
         "role": "Dispatch one selected public-record profile.",
         "tools": [
           {
-            "name": "Declared ClinVar selection rule",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH orchestrator",
+            "version": "4.0",
             "url": null
           }
         ],
         "received": [
-          "CFTR-search.json"
+          "CFTR-summary.json"
         ],
         "produced": [
-          "plan.json"
+          "orchestrator.json"
         ],
-        "durationMs": 0.016,
+        "durationMs": 0.338,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
         "decisions": [
-          "Case A uses the first qualifying CFTR record."
+          "Retain VCV005039830.1, first saved record for CFTR."
         ],
         "declined": [
-          "No outcome-based record selection."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "First classification + review star",
-            "decision": "Case A uses the first qualifying CFTR record.",
-            "reason": "1 records checked in API order."
+            "rule": "Public source and accession boundary",
+            "decision": "Retain VCV005039830.1, first saved record for CFTR.",
+            "reason": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter."
           }
         ]
       },
@@ -744,32 +797,32 @@
         "role": "Read source metadata, no patient file.",
         "tools": [
           {
-            "name": "ClinVar JSON parser",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH input",
+            "version": "4.0",
             "url": null
           }
         ],
         "received": [
-          "plan.json"
+          "orchestrator.json"
         ],
         "produced": [
           "input.json"
         ],
-        "durationMs": 0.007,
+        "durationMs": 0.239,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Parsed",
+        "status": "Recorded",
         "decisions": [
-          "Retain accession VCV005039830.1."
+          "Read VCV005039830.1, Likely benign, criteria provided, single submitter."
         ],
         "declined": [
-          "No patient genotype, read counts or symptoms assumed."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Public record identity",
-            "decision": "Retain accession VCV005039830.1.",
-            "reason": "Only opened ClinVar metadata is read."
+            "rule": "Public source and accession boundary",
+            "decision": "Read VCV005039830.1, Likely benign, criteria provided, single submitter.",
+            "reason": "Only public fields are read. No patient input is present."
           }
         ]
       },
@@ -779,14 +832,9 @@
         "role": "Read positions and alleles from the public record.",
         "tools": [
           {
-            "name": "ClinVar SPDI and GRCh38 parser",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH source-field parser",
+            "version": "4.0",
             "url": null
-          },
-          {
-            "name": "variant-annotation",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/variant-annotation/SKILL.md"
           }
         ],
         "received": [
@@ -795,21 +843,21 @@
         "produced": [
           "annotation.json"
         ],
-        "durationMs": 0.01,
+        "durationMs": 0.25,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Parsed",
+        "status": "Source fields parsed",
         "decisions": [
-          "Retained 1 variant entries from the record."
+          "Retain 1 actual source variant entries."
         ],
         "declined": [
-          "Full variant-annotation skill not executed; no frequency invented."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Source-only annotation",
-            "decision": "Retained 1 variant entries from the record.",
-            "reason": "Positions are read from canonical SPDI or explicit GRCh38 location. Missing bases stay missing."
+            "rule": "Public source and accession boundary",
+            "decision": "Retain 1 actual source variant entries.",
+            "reason": "variant-annotation does not run on Windows yet. Its CLI was not executed here; source SPDI fields were parsed, not annotated by that skill."
           }
         ]
       },
@@ -821,7 +869,9 @@
           {
             "name": "clinical-variant-reporter",
             "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinical-variant-reporter/SKILL.md"
+            "url": "https://clawbio.ai/skills.html#clinical-variant-reporter",
+            "command": "acmg",
+            "licence": "MIT"
           }
         ],
         "received": [
@@ -830,21 +880,21 @@
         "produced": [
           "classification.json"
         ],
-        "durationMs": 0.144,
+        "durationMs": 0.364,
         "human": false,
         "usesLanguageModel": false,
         "status": "Engine executed",
         "decisions": [
-          "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence."
+          "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged."
         ],
         "declined": [
-          "No patient conclusion, treatment or invented phenotype; unsupported frequency criteria are flagged."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Pinned ClawBio ACMG/AMP engine + audit",
-            "decision": "The engine triggered PM2 despite no verified population frequency. GENEPATH withheld assessment because missing frequency is not proof of absence. The actual ClawBio engine returned Uncertain Significance. Public ClinVar classification is shown separately. No independent clinical conclusion is asserted without complete evidence.",
-            "reason": "ClinVar alone is not the complete ACMG evidence set. No genotype or read support is assumed."
+            "rule": "Public source and accession boundary",
+            "decision": "The actual engine returned Uncertain Significance. Assessment is withheld: no complete independently verified clinical evidence set is supplied. PM2 was triggered without a verified population frequency and was flagged.",
+            "reason": "Pinned acmg classification engine executed where explicit bases permit it. Source assertions remain separate."
           }
         ]
       },
@@ -854,9 +904,9 @@
         "role": "Query public gene-medicine references.",
         "tools": [
           {
-            "name": "clinpgx",
-            "version": "0.1.0, pinned bc233d4",
-            "url": "https://github.com/ClawBio/ClawBio/blob/bc233d45ab09613663dc57f10ba341e20bbbea56/skills/clinpgx/SKILL.md"
+            "name": "GENEPATH recorded ClinPGx cache reader",
+            "version": "4.0",
+            "url": null
           }
         ],
         "received": [
@@ -865,21 +915,21 @@
         "produced": [
           "medicine.json"
         ],
-        "durationMs": 139.534,
+        "durationMs": 0.623,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Queried",
+        "status": "Recorded cache read",
         "decisions": [
-          "Retain three separate unverified medicine facts."
+          "The gene-only ClinPGx response is available; the three allele-specific medicine facts remain Not yet verified."
         ],
         "declined": [
-          "No allele guidance inferred from a gene-only query; Qatar access remains NOT VERIFIED."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "ClawBio clinpgx, gene-only query",
-            "decision": "Retain three separate unverified medicine facts.",
-            "reason": "Actual ClinPGx query ran; original terms and exact labels still need claim-level checks."
+            "rule": "Public source and accession boundary",
+            "decision": "The gene-only ClinPGx response is available; the three allele-specific medicine facts remain Not yet verified.",
+            "reason": "A measured read of a previously executed gene query, not a new clinpgx CLI execution. Qatar access is NOT VERIFIED."
           }
         ]
       },
@@ -889,8 +939,8 @@
         "role": "Construct a profile from a public variant, not a patient.",
         "tools": [
           {
-            "name": "Public profile builder",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH case",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -900,21 +950,21 @@
         "produced": [
           "case.json"
         ],
-        "durationMs": 0.006,
+        "durationMs": 0.138,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Constructed",
+        "status": "Recorded",
         "decisions": [
-          "Keep the declared gene and public accession together."
+          "Construct one public-record profile for VCV005039830.1."
         ],
         "declined": [
-          "No past patient case or symptom history invented."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Public metadata only",
-            "decision": "Keep the declared gene and public accession together.",
-            "reason": "A public variant record is not a patient record."
+            "rule": "Public source and accession boundary",
+            "decision": "Construct one public-record profile for VCV005039830.1.",
+            "reason": "No patient history, genotype or symptoms are invented."
           }
         ]
       },
@@ -924,33 +974,32 @@
         "role": "Order only the actual source entries and gaps.",
         "tools": [
           {
-            "name": "Gap-first record ordering",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH ranking",
+            "version": "4.0",
             "url": null
           }
         ],
         "received": [
-          "case.json",
-          "classification.json"
+          "case.json"
         ],
         "produced": [
           "ranking.json"
         ],
-        "durationMs": 0.005,
+        "durationMs": 0.156,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
         "decisions": [
-          "Retain the variant entries produced by this record."
+          "Retain source variant order; no patient match or clinical ranking is computed."
         ],
         "declined": [
-          "No symptom counts or fixed variant number imposed."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Gaps first, no invented matches",
-            "decision": "Retain the variant entries produced by this record.",
-            "reason": "No patient symptom file is present."
+            "rule": "Public source and accession boundary",
+            "decision": "Retain source variant order; no patient match or clinical ranking is computed.",
+            "reason": "No patient profile has been supplied."
           }
         ]
       },
@@ -960,8 +1009,8 @@
         "role": "Check the source linkage and profile boundaries.",
         "tools": [
           {
-            "name": "Independent source invariant checker",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH checker",
+            "version": "4.0",
             "url": null
           }
         ],
@@ -971,21 +1020,21 @@
         "produced": [
           "checker.json"
         ],
-        "durationMs": 25.786,
+        "durationMs": 0.204,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Checked",
+        "status": "Flagged",
         "decisions": [
-          "Independent result checks passed."
+          "Assessment withheld. UNSUPPORTED_FREQUENCY_CRITERION"
         ],
         "declined": [
-          "Source references alone do not prove medicine guidance."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Independent public-profile checker",
-            "decision": "Independent result checks passed.",
-            "reason": "Independent public-record source and missing-data checks. Not a biomedical accuracy assessment."
+            "rule": "Public source and accession boundary",
+            "decision": "Assessment withheld. UNSUPPORTED_FREQUENCY_CRITERION",
+            "reason": "Accession linkage, source-star mapping and unsupported frequency criteria checked independently of the source classification."
           }
         ]
       },
@@ -995,33 +1044,32 @@
         "role": "Build one case-specific explanation from public records.",
         "tools": [
           {
-            "name": "Fixed plain-language templates",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH writer",
+            "version": "4.0",
             "url": null
           }
         ],
         "received": [
-          "checker.json",
-          "ranking.json"
+          "checker.json"
         ],
         "produced": [
-          "reports.json"
+          "writer.json"
         ],
-        "durationMs": 0.006,
+        "durationMs": 0.128,
         "human": false,
         "usesLanguageModel": false,
-        "status": "Produced",
+        "status": "Recorded",
         "decisions": [
-          "Write clinician, family and evidence views for this case only."
+          "Prepare the eight chapters, clinician summary and family explanation from this accession only."
         ],
         "declined": [
-          "No language model and no invented patient story."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Case-bound report template",
-            "decision": "Write clinician, family and evidence views for this case only.",
-            "reason": "The shared selected-case result drives every view."
+            "rule": "Public source and accession boundary",
+            "decision": "Prepare the eight chapters, clinician summary and family explanation from this accession only.",
+            "reason": "Source classifications never become a new clinical conclusion."
           }
         ]
       },
@@ -1031,32 +1079,32 @@
         "role": "A human clinician reviews before family release.",
         "tools": [
           {
-            "name": "Case-bound session review gate",
-            "version": "GENEPATH 2.0",
+            "name": "GENEPATH sign-off",
+            "version": "4.0",
             "url": null
           }
         ],
         "received": [
-          "reports.json"
+          "writer.json"
         ],
         "produced": [
-          "signoff.json"
+          "sign-off.json"
         ],
-        "durationMs": 0.005,
+        "durationMs": 0.098,
         "human": true,
         "usesLanguageModel": false,
         "status": "Awaiting human review",
         "decisions": [
-          "Keep the family view locked for this specific run."
+          "Keep this run locked until a human records a constructed profile review."
         ],
         "declined": [
-          "No agent signs off; no real clinician identity collected."
+          "No patient-specific conclusion or invented evidence."
         ],
         "why": [
           {
-            "rule": "Human review only",
-            "decision": "Keep the family view locked for this specific run.",
-            "reason": "Recorded time is gate preparation, not a completed clinical review."
+            "rule": "Public source and accession boundary",
+            "decision": "Keep this run locked until a human records a constructed profile review.",
+            "reason": "Measured time is gate preparation, not a completed clinician review."
           }
         ]
       }
@@ -1065,279 +1113,202 @@
       {
         "agentId": "orchestrator",
         "event": "start",
-        "offsetMs": 0.1,
+        "offsetMs": 0.017,
         "message": "Orchestrator starts",
         "durationMs": null
       },
       {
         "agentId": "orchestrator",
-        "event": "tool",
-        "offsetMs": 0.111,
-        "message": "Loading Declared ClinVar selection rule \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "orchestrator",
         "event": "done",
-        "offsetMs": 0.12,
+        "offsetMs": 0.361,
         "message": "Orchestrator \u00b7 Recorded",
-        "durationMs": 0.016
+        "durationMs": 0.338
       },
       {
         "agentId": "input",
         "event": "start",
-        "offsetMs": 0.344,
+        "offsetMs": 0.363,
         "message": "Input starts",
         "durationMs": null
       },
       {
         "agentId": "input",
-        "event": "tool",
-        "offsetMs": 0.347,
-        "message": "Loading ClinVar JSON parser \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "input",
         "event": "done",
-        "offsetMs": 0.353,
-        "message": "Input \u00b7 Parsed",
-        "durationMs": 0.007
+        "offsetMs": 0.607,
+        "message": "Input \u00b7 Recorded",
+        "durationMs": 0.239
       },
       {
         "agentId": "annotation",
         "event": "start",
-        "offsetMs": 0.812,
+        "offsetMs": 0.737,
         "message": "Annotation starts",
         "durationMs": null
       },
       {
         "agentId": "annotation",
-        "event": "tool",
-        "offsetMs": 0.816,
-        "message": "Loading ClinVar SPDI and GRCh38 parser \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "annotation",
-        "event": "tool",
-        "offsetMs": 0.818,
-        "message": "Loading variant-annotation \u00b7 0.1.0, pinned bc233d4",
-        "durationMs": null
-      },
-      {
-        "agentId": "annotation",
         "event": "done",
-        "offsetMs": 0.823,
-        "message": "Annotation \u00b7 Parsed",
-        "durationMs": 0.01
+        "offsetMs": 0.99,
+        "message": "Annotation \u00b7 Source fields parsed",
+        "durationMs": 0.25
       },
       {
         "agentId": "classification",
         "event": "start",
-        "offsetMs": 0.968,
+        "offsetMs": 1.072,
         "message": "Classification starts",
         "durationMs": null
       },
       {
         "agentId": "classification",
-        "event": "tool",
-        "offsetMs": 0.971,
-        "message": "Loading clinical-variant-reporter \u00b7 0.1.0, pinned bc233d4",
-        "durationMs": null
-      },
-      {
-        "agentId": "classification",
         "event": "done",
-        "offsetMs": 1.114,
+        "offsetMs": 1.448,
         "message": "Classification \u00b7 Engine executed",
-        "durationMs": 0.144
+        "durationMs": 0.364
       },
       {
         "agentId": "medicine",
         "event": "start",
-        "offsetMs": 1.245,
+        "offsetMs": 1.565,
         "message": "Medicine starts",
         "durationMs": null
       },
       {
         "agentId": "medicine",
-        "event": "tool",
-        "offsetMs": 1.247,
-        "message": "Loading clinpgx \u00b7 0.1.0, pinned bc233d4",
-        "durationMs": null
-      },
-      {
-        "agentId": "medicine",
         "event": "done",
-        "offsetMs": 140.79,
-        "message": "Medicine \u00b7 Queried",
-        "durationMs": 139.534
+        "offsetMs": 2.195,
+        "message": "Medicine \u00b7 Recorded cache read",
+        "durationMs": 0.623
       },
       {
         "agentId": "case",
         "event": "start",
-        "offsetMs": 140.907,
+        "offsetMs": 2.259,
         "message": "Case starts",
         "durationMs": null
       },
       {
         "agentId": "case",
-        "event": "tool",
-        "offsetMs": 140.91,
-        "message": "Loading Public profile builder \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "case",
         "event": "done",
-        "offsetMs": 140.915,
-        "message": "Case \u00b7 Constructed",
-        "durationMs": 0.006
+        "offsetMs": 2.4,
+        "message": "Case \u00b7 Recorded",
+        "durationMs": 0.138
       },
       {
         "agentId": "ranking",
         "event": "start",
-        "offsetMs": 141.005,
+        "offsetMs": 2.438,
         "message": "Ranking starts",
         "durationMs": null
       },
       {
         "agentId": "ranking",
-        "event": "tool",
-        "offsetMs": 141.007,
-        "message": "Loading Gap-first record ordering \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "ranking",
         "event": "done",
-        "offsetMs": 141.012,
+        "offsetMs": 2.597,
         "message": "Ranking \u00b7 Recorded",
-        "durationMs": 0.005
+        "durationMs": 0.156
       },
       {
         "agentId": "checker",
         "event": "start",
-        "offsetMs": 141.092,
+        "offsetMs": 2.679,
         "message": "Checker starts",
         "durationMs": null
       },
       {
         "agentId": "checker",
-        "event": "tool",
-        "offsetMs": 141.094,
-        "message": "Loading Independent source invariant checker \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "checker",
         "event": "done",
-        "offsetMs": 166.886,
-        "message": "Checker \u00b7 Checked",
-        "durationMs": 25.786
+        "offsetMs": 2.886,
+        "message": "Checker \u00b7 Flagged",
+        "durationMs": 0.204
       },
       {
         "agentId": "writer",
         "event": "start",
-        "offsetMs": 167.122,
+        "offsetMs": 2.934,
         "message": "Writer starts",
         "durationMs": null
       },
       {
         "agentId": "writer",
-        "event": "tool",
-        "offsetMs": 167.125,
-        "message": "Loading Fixed plain-language templates \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "writer",
         "event": "done",
-        "offsetMs": 167.13,
-        "message": "Writer \u00b7 Produced",
-        "durationMs": 0.006
+        "offsetMs": 3.065,
+        "message": "Writer \u00b7 Recorded",
+        "durationMs": 0.128
       },
       {
         "agentId": "sign-off",
         "event": "start",
-        "offsetMs": 167.274,
+        "offsetMs": 3.107,
         "message": "Sign-off starts",
         "durationMs": null
       },
       {
         "agentId": "sign-off",
-        "event": "tool",
-        "offsetMs": 167.276,
-        "message": "Loading Case-bound session review gate \u00b7 GENEPATH 2.0",
-        "durationMs": null
-      },
-      {
-        "agentId": "sign-off",
         "event": "done",
-        "offsetMs": 167.28,
+        "offsetMs": 3.207,
         "message": "Sign-off \u00b7 Awaiting human review",
-        "durationMs": 0.005
+        "durationMs": 0.098
       }
     ],
     "handoffs": [
       {
         "from": "orchestrator",
         "to": "input",
-        "file": "plan.json",
-        "sha256": "0edb92d2a202767406b56e457b23e858f17efd4fe3a42546489d5064b3aeeb77"
+        "file": "orchestrator.json",
+        "sha256": "1fb3e22320d338e93f07b3fd705bacc22fc99654826a7e1b077dd8164e815bbb"
       },
       {
         "from": "input",
         "to": "annotation",
         "file": "input.json",
-        "sha256": "81b38006be3d619338bc9446f0f252dc5190925c4e3cd8c46246fe2961a1317e"
+        "sha256": "24b9dcd57b8be0d61cdbd0781ba94698fdda116b8cec4c85e862220df8425a27"
       },
       {
         "from": "annotation",
         "to": "classification",
         "file": "annotation.json",
-        "sha256": "d21214a5311f0c240e398475ecc4892c085cc1631420cad7735c82f44f49f865"
+        "sha256": "a88900b50fd916378825230b56ed8069d84a023dbc3d6369515c2aa7e79fdd29"
       },
       {
         "from": "classification",
         "to": "medicine",
         "file": "classification.json",
-        "sha256": "36724461d71f96434ad4adc9652585c8d6fe3ac977490501d7c5ba3539dec365"
+        "sha256": "34737058a2111f08f3e533de22dd4a45eaf1df5b7d1e53d26dfbf4b6778308be"
       },
       {
         "from": "medicine",
         "to": "case",
         "file": "medicine.json",
-        "sha256": "557e5428c3fdf00f081e4aa0ba27e27fdfdda37babe66088ca513fae715b7c9d"
+        "sha256": "9ee30c948adc52033559e57c33dadffc6627cb12af9fd3f59b0e95e64f336ce1"
       },
       {
         "from": "case",
         "to": "ranking",
         "file": "case.json",
-        "sha256": "775c0e9541744fbce33ff0842c76bc4e39e6ae4701246820bf9f32f873baa96b"
+        "sha256": "69f1fa52cbb586088420cd4706e91b455018ab1a14e8a7b2e898ece907998f54"
       },
       {
         "from": "ranking",
         "to": "checker",
         "file": "ranking.json",
-        "sha256": "d08e5df2700be7d3084df6742729c6aaafdcebad57224dc203416b22d1e7a050"
+        "sha256": "4fff2b7ad42b6262662f276263ce26f836a784df1e086deacde12628c6c44fe6"
       },
       {
         "from": "checker",
         "to": "writer",
         "file": "checker.json",
-        "sha256": "bc5558666810b4578fe03e2d73a2c27825a84ebd87e7f021021f8c88cf3616ba"
+        "sha256": "5096a5de9124fbf79c5dc68adb77d37d99f967d035ef70af005732fa27365ff0"
       },
       {
         "from": "writer",
         "to": "sign-off",
-        "file": "reports.json",
-        "sha256": "eb4ea2c518eb1616c1ca2360dbcd2c1da42950bdf1b7cd7418ac4e44c057b7bf"
+        "file": "writer.json",
+        "sha256": "32718d82c8539adac34059c675736581b1b400fd68bbfb72d51ef624ba8e02da"
       }
     ],
     "usesLanguageModel": false,
-    "timingNote": "Measured recorded durations. Public-reference caches may be used. Pending sign-off duration is preparation, not review time."
+    "timingNote": "Measured offline execution. Annotation CLI deferred; medicine timing is a recorded cache read. Human-review timing is gate preparation only."
   },
   "limitations": [
     "No patient genotype, read counts, symptom terms or phase information.",
@@ -1345,5 +1316,45 @@
     "Population frequencies, medicine allele lists and Qatar access are not verified.",
     "Full ClawBio variant-annotation CLI not executed."
   ],
-  "readingGrade": null
+  "readingGrade": null,
+  "story": {
+    "gene": {
+      "id": "ENSG00000001626",
+      "display_name": "CFTR",
+      "description": "CF transmembrane conductance regulator [Source:HGNC Symbol;Acc:HGNC:1884]",
+      "assembly_name": "GRCh38",
+      "start": 117287120,
+      "end": 117715971,
+      "strand": 1,
+      "seq_region_name": "7"
+    },
+    "care": {
+      "gene": "CFTR",
+      "items": [],
+      "status": "not available",
+      "reason": "No public care guideline with verified reuse terms and exact source claims has been supplied for this gene. No care plan is inferred from a ClinVar entry.",
+      "questions": [
+        "Which guidance applies to the actual clinical findings?",
+        "What information is needed before discussing monitoring?",
+        "Which public sources can the clinical team explain?"
+      ],
+      "fetchedAt": "2026-12-05"
+    },
+    "evidence": {
+      "gene": "CFTR",
+      "papers": [],
+      "status": "not available",
+      "reason": "No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.",
+      "fetchedAt": "2026-12-05"
+    },
+    "consequences": [
+      "synonymous variant"
+    ],
+    "proteinRegion": null,
+    "sequenceContext": null,
+    "hpo": {
+      "status": "not available",
+      "reason": "Gene-linked HPO terms with verified reuse terms are not available. No patient symptoms are supplied, so no match count is computed."
+    }
+  }
 }

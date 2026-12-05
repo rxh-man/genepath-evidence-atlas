@@ -1,12 +1,12 @@
 {
   "caseId": "C",
-  "runId": "GP-VCV005038473.1-2026-12-04",
+  "runId": "GP-VCV005038473.1-2026-12-05",
   "createdAt": "2026-12-04",
   "gene": "SMN1",
   "condition": "not provided",
   "notice": "Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.",
   "disclaimer": "Research prototype, not a medical device.",
-  "selectionRule": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records.",
+  "selectionRule": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.",
   "selection": {
     "query": "SMN1[gene]",
     "checked": [
@@ -650,7 +650,7 @@
       "id": "gene-SMN1",
       "name": "Ensembl SMN1",
       "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/SMN1?content-type=application/json",
-      "fetchedAt": "2026-12-04",
+      "fetchedAt": "2026-12-05",
       "version": "ENSG00000172062",
       "license": "NCBI public metadata policy; record assertions retained as source statements",
       "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
@@ -661,32 +661,6 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
-    },
-    {
-      "id": "pubmed-43028409",
-      "name": "PubMed PMID 43028409",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43028409/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:28.564804+00:00",
-      "version": "2026-10-28",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for SMN1: DBS Direct Elution and Multiplex Digital PCR for SMN1 and SMN2 Copy-Number and CFTR Variant Detection: Development and Validation of a Molecular Screening Workflow. (PMID 43028409).",
-      "opened": true,
-      "claimFound": true
-    },
-    {
-      "id": "pubmed-42776681",
-      "name": "PubMed PMID 42776681",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42776681/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:28.564804+00:00",
-      "version": "2026-08-31",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for SMN1: A Single-Tube Nested PCR Method for SMN1 Deletion Detection in Spinal Muscular Atrophy. (PMID 42776681).",
-      "opened": true,
-      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -745,7 +719,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/SMN1-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -757,7 +731,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/SMN1-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -773,37 +747,13 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/SMN1-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
-    },
-    {
-      "text": "PubMed query result for SMN1: DBS Direct Elution and Multiplex Digital PCR for SMN1 and SMN2 Copy-Number and CFTR Variant Detection: Development and Validation of a Molecular Screening Workflow. (PMID 43028409).",
-      "sourceIds": [
-        "pubmed-43028409"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:28.564804+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/SMN1/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
-    },
-    {
-      "text": "PubMed query result for SMN1: A Single-Tube Nested PCR Method for SMN1 Deletion Detection in Spinal Muscular Atrophy. (PMID 42776681).",
-      "sourceIds": [
-        "pubmed-42776681"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:28.564804+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/SMN1/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
     "caseId": "C",
-    "runId": "GP-VCV005038473.1-2026-12-04",
-    "recordedAt": "2026-12-04T19:41:56.682046+00:00",
-    "durationMs": 1.74,
+    "runId": "GP-VCV005038473.1-2026-12-05",
+    "recordedAt": "2026-12-05T08:32:19.164557+00:00",
+    "durationMs": 2.851,
     "selectionDurationMs": 0,
     "agents": [
       {
@@ -823,12 +773,12 @@
         "produced": [
           "orchestrator.json"
         ],
-        "durationMs": 0.175,
+        "durationMs": 0.247,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
         "decisions": [
-          "Retain VCV005038473.1, qualifying record 1 for SMN1."
+          "Retain VCV005038473.1, first saved record for SMN1."
         ],
         "declined": [
           "No patient-specific conclusion or invented evidence."
@@ -836,8 +786,8 @@
         "why": [
           {
             "rule": "Public source and accession boundary",
-            "decision": "Retain VCV005038473.1, qualifying record 1 for SMN1.",
-            "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+            "decision": "Retain VCV005038473.1, first saved record for SMN1.",
+            "reason": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter."
           }
         ]
       },
@@ -858,7 +808,7 @@
         "produced": [
           "input.json"
         ],
-        "durationMs": 0.105,
+        "durationMs": 0.237,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -893,7 +843,7 @@
         "produced": [
           "annotation.json"
         ],
-        "durationMs": 0.105,
+        "durationMs": 0.196,
         "human": false,
         "usesLanguageModel": false,
         "status": "Source fields parsed",
@@ -930,7 +880,7 @@
         "produced": [
           "classification.json"
         ],
-        "durationMs": 0.198,
+        "durationMs": 0.302,
         "human": false,
         "usesLanguageModel": false,
         "status": "Engine executed",
@@ -965,7 +915,7 @@
         "produced": [
           "medicine.json"
         ],
-        "durationMs": 0.177,
+        "durationMs": 0.322,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded cache read",
@@ -1000,7 +950,7 @@
         "produced": [
           "case.json"
         ],
-        "durationMs": 0.105,
+        "durationMs": 0.206,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1035,7 +985,7 @@
         "produced": [
           "ranking.json"
         ],
-        "durationMs": 0.101,
+        "durationMs": 0.207,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1070,7 +1020,7 @@
         "produced": [
           "checker.json"
         ],
-        "durationMs": 0.145,
+        "durationMs": 0.147,
         "human": false,
         "usesLanguageModel": false,
         "status": "Flagged",
@@ -1105,7 +1055,7 @@
         "produced": [
           "writer.json"
         ],
-        "durationMs": 0.102,
+        "durationMs": 0.17,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1140,7 +1090,7 @@
         "produced": [
           "sign-off.json"
         ],
-        "durationMs": 0.098,
+        "durationMs": 0.114,
         "human": true,
         "usesLanguageModel": false,
         "status": "Awaiting human review",
@@ -1170,135 +1120,135 @@
       {
         "agentId": "orchestrator",
         "event": "done",
-        "offsetMs": 0.188,
-        "message": "Orchestrator · Recorded",
-        "durationMs": 0.175
+        "offsetMs": 0.26,
+        "message": "Orchestrator \u00b7 Recorded",
+        "durationMs": 0.247
       },
       {
         "agentId": "input",
         "event": "start",
-        "offsetMs": 0.19,
+        "offsetMs": 0.262,
         "message": "Input starts",
         "durationMs": null
       },
       {
         "agentId": "input",
         "event": "done",
-        "offsetMs": 0.297,
-        "message": "Input · Recorded",
-        "durationMs": 0.105
+        "offsetMs": 0.511,
+        "message": "Input \u00b7 Recorded",
+        "durationMs": 0.237
       },
       {
         "agentId": "annotation",
         "event": "start",
-        "offsetMs": 0.373,
+        "offsetMs": 0.599,
         "message": "Annotation starts",
         "durationMs": null
       },
       {
         "agentId": "annotation",
         "event": "done",
-        "offsetMs": 0.481,
-        "message": "Annotation · Source fields parsed",
-        "durationMs": 0.105
+        "offsetMs": 0.806,
+        "message": "Annotation \u00b7 Source fields parsed",
+        "durationMs": 0.196
       },
       {
         "agentId": "classification",
         "event": "start",
-        "offsetMs": 0.517,
+        "offsetMs": 0.878,
         "message": "Classification starts",
         "durationMs": null
       },
       {
         "agentId": "classification",
         "event": "done",
-        "offsetMs": 0.718,
-        "message": "Classification · Engine executed",
-        "durationMs": 0.198
+        "offsetMs": 1.185,
+        "message": "Classification \u00b7 Engine executed",
+        "durationMs": 0.302
       },
       {
         "agentId": "medicine",
         "event": "start",
-        "offsetMs": 0.754,
+        "offsetMs": 1.253,
         "message": "Medicine starts",
         "durationMs": null
       },
       {
         "agentId": "medicine",
         "event": "done",
-        "offsetMs": 0.934,
-        "message": "Medicine · Recorded cache read",
-        "durationMs": 0.177
+        "offsetMs": 1.578,
+        "message": "Medicine \u00b7 Recorded cache read",
+        "durationMs": 0.322
       },
       {
         "agentId": "case",
         "event": "start",
-        "offsetMs": 0.99,
+        "offsetMs": 1.65,
         "message": "Case starts",
         "durationMs": null
       },
       {
         "agentId": "case",
         "event": "done",
-        "offsetMs": 1.098,
-        "message": "Case · Recorded",
-        "durationMs": 0.105
+        "offsetMs": 1.858,
+        "message": "Case \u00b7 Recorded",
+        "durationMs": 0.206
       },
       {
         "agentId": "ranking",
         "event": "start",
-        "offsetMs": 1.133,
+        "offsetMs": 1.92,
         "message": "Ranking starts",
         "durationMs": null
       },
       {
         "agentId": "ranking",
         "event": "done",
-        "offsetMs": 1.237,
-        "message": "Ranking · Recorded",
-        "durationMs": 0.101
+        "offsetMs": 2.13,
+        "message": "Ranking \u00b7 Recorded",
+        "durationMs": 0.207
       },
       {
         "agentId": "checker",
         "event": "start",
-        "offsetMs": 1.271,
+        "offsetMs": 2.217,
         "message": "Checker starts",
         "durationMs": null
       },
       {
         "agentId": "checker",
         "event": "done",
-        "offsetMs": 1.418,
-        "message": "Checker · Flagged",
-        "durationMs": 0.145
+        "offsetMs": 2.367,
+        "message": "Checker \u00b7 Flagged",
+        "durationMs": 0.147
       },
       {
         "agentId": "writer",
         "event": "start",
-        "offsetMs": 1.454,
+        "offsetMs": 2.466,
         "message": "Writer starts",
         "durationMs": null
       },
       {
         "agentId": "writer",
         "event": "done",
-        "offsetMs": 1.558,
-        "message": "Writer · Recorded",
-        "durationMs": 0.102
+        "offsetMs": 2.639,
+        "message": "Writer \u00b7 Recorded",
+        "durationMs": 0.17
       },
       {
         "agentId": "sign-off",
         "event": "start",
-        "offsetMs": 1.592,
+        "offsetMs": 2.684,
         "message": "Sign-off starts",
         "durationMs": null
       },
       {
         "agentId": "sign-off",
         "event": "done",
-        "offsetMs": 1.693,
-        "message": "Sign-off · Awaiting human review",
-        "durationMs": 0.098
+        "offsetMs": 2.801,
+        "message": "Sign-off \u00b7 Awaiting human review",
+        "durationMs": 0.114
       }
     ],
     "handoffs": [
@@ -1306,7 +1256,7 @@
         "from": "orchestrator",
         "to": "input",
         "file": "orchestrator.json",
-        "sha256": "e9b040d28b9a2f7118456b669def8114886effec3c591ab485958031184cd967"
+        "sha256": "80c9594722d03ccc69a1704d32b0dd8be54971ef7738541e5e6ce86e418d14be"
       },
       {
         "from": "input",
@@ -1388,14 +1338,14 @@
         "What information is needed before discussing monitoring?",
         "Which public sources can the clinical team explain?"
       ],
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "evidence": {
       "gene": "SMN1",
       "papers": [],
       "status": "not available",
       "reason": "No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.",
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "consequences": [
       "nonsense"

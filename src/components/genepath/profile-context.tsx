@@ -3,8 +3,10 @@ import type profileShape from "@/lib/genepath/profiles/result_A.json";
 import { familyReleased, type ReviewApproval } from "@/lib/genepath/profile-rules";
 import library from "@/lib/genepath/samples.json";
 import type { GeneStory } from "@/lib/genepath/story-types";
+import { reviewComplete } from "@/lib/genepath/cf-rules";
+import fixedCases from "@/lib/genepath/profiles/index.json";
 type BaseVariant = (typeof profileShape.variants)[number];
-export type Profile = Omit<typeof profileShape, "variants" | "selection"> & {
+export type Profile = Omit<typeof profileShape, "variants" | "selection" | "story"> & {
   story?: GeneStory;
   selection: Omit<typeof profileShape.selection, "missing" | "accession"> & {
     missing: string | null;
@@ -28,7 +30,7 @@ const Context = createContext<{
   selectSample: (accession: string) => void;
   error: string | null;
   approval: ReviewApproval | null;
-  approve: () => void;
+  approve: (checks: readonly boolean[]) => void;
   revoke: () => void;
 }>({
   caseId: "A",
@@ -84,12 +86,12 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
         selectSample,
         approval,
         select: (id) => {
-          const sample = library.samples.find((item) => item.caseId === id);
+          const sample = fixedCases.find((item) => item.caseId === id);
           if (sample) selectSample(sample.accession);
         },
-        approve: () => {
-          if (profile)
-            setApproval({ runId: profile.runId, reviewer: "Constructed clinician review" });
+        approve: (checks) => {
+          if (profile && reviewComplete(checks))
+            setApproval({ runId: profile.runId, reviewer: "Constructed clinician review", reviewedAt: new Date().toISOString() });
         },
         revoke: () => setApproval(null),
       }}

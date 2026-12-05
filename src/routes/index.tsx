@@ -6,7 +6,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
       "GENEPATH: From genetic evidence to clearer answers",
-      "A sourced, public-record genetic research demonstration for clinical teams and families.",
+      "A sourced, public-record genetic research example for clinical teams and families.",
     ),
   component: HomePage,
 });

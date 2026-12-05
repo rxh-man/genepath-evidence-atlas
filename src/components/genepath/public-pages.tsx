@@ -35,6 +35,9 @@ import { FamilyHelpSection, Glossary } from "./family-help";
 import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
+import { SELECTION_RULE, LIBRARY_NOTE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
+import { Checkbox } from "@/components/ui/checkbox";
+import { CfDecoder, CfMedicineFacts } from "./cf-panels";
 
 function Tag({ children, warning = false }: { children: React.ReactNode; warning?: boolean }) {
   return <span className={`pill ${warning ? "warning" : ""}`}>{children}</span>;
@@ -75,7 +78,7 @@ export function CaseSelector() {
     <section className="case-selector">
       <div className="case-selector-top">
         <h2>Public-record profiles.</h2>
-        <Link className="text-link" to="/samples">Browse all 100 public samples<ArrowUpRight className="size-3" /></Link>
+        <Link className="text-link" to="/samples">Browse the public library<ArrowUpRight className="size-3" /></Link>
       </div>
       <div className="case-selector-grid">
         {index.map((c) => (
@@ -98,8 +101,7 @@ export function CaseSelector() {
       </div>
       <p className="selection-rule">
         <strong>Declared selection rule:</strong>{" "}
-        {profile?.selectionRule ??
-          "For CFTR, PAH, SMN1 and DMD, take the first ClinVar API record in returned order with a germline classification and at least one review star. No outcome-based selection."}
+        {SELECTION_RULE}
       </p>
     </section>
   );
@@ -250,7 +252,7 @@ export function HomePage() {
             {
               icon: Database,
               title: "A public record",
-              text: "The first qualifying record, chosen by a declared rule.",
+              text: "The first record in saved search order, chosen by a declared rule.",
             },
             {
               icon: ScanLine,
@@ -395,8 +397,10 @@ export function WalkthroughPage() {
     <Heading title="From record to review." description="Follow the recorded handoffs for this public sample, then review the evidence before opening its family explanation." />
     <div className="container page-content">
       {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow />
+        <p className="selection-rule">{SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p>
         <details className="recorded-console-details"><summary>Full recorded console</summary><Replay /></details>
         <ReviewNext />
+        <Button asChild variant="outline"><Link to="/family">Show me the released family view<ArrowRight /></Link></Button>
       </>}
     </div>
   </>;
@@ -417,6 +421,7 @@ export function EvidencePage() {
             <JourneyNav />
             <ProfileNotice />
             <RecordFacts />
+            {p.gene === "CFTR" && <CfMedicineFacts />}
             {p.variants.map((v) => (
               <article className="evidence-card mt-7" key={v.id}>
                 <div className="evidence-card-title">
@@ -451,7 +456,7 @@ export function EvidencePage() {
                   </p>
                   <h3>Population frequency</h3>
                   <p>{v.frequencyNote}</p>
-                  <h3>Medicine / three separate facts</h3>
+                  {p.gene !== "CFTR" && <><h3>Medicine / three separate facts</h3>
                   <div className="medicine-facts">
                     {v.medicine.facts.map((f) => (
                       <div className="medicine-fact" key={f.label}>
@@ -461,7 +466,7 @@ export function EvidencePage() {
                     <div className="medicine-fact">
                       <FactButton text={"Medicine access in Qatar: " + v.medicine.qatar} />
                     </div>
-                  </div>
+                  </div></>}
                   <h3>Phase and symptoms</h3>
                   <p>{v.phaseNote}</p>
                   <p>{v.symptomNote}</p>
@@ -484,7 +489,8 @@ export function EvidencePage() {
 export function ClinicianPage() {
   const { profile: p, unlocked, approve, revoke } = useProfile();
   const [dialog, setDialog] = useState(false);
-  useEffect(() => setDialog(false), [p]);
+  const [checks, setChecks] = useState<boolean[]>([false, false, false, false]);
+  useEffect(() => { setDialog(false); setChecks([false, false, false, false]); }, [p]);
   return <>
     <Heading title="Review before sharing." description="Read the source statement, inspect the agent's limits and check available guidance. The family explanation stays locked until this profile is reviewed." />
     <div className="container page-content">
@@ -503,29 +509,31 @@ export function ClinicianPage() {
           <Button variant="outline" asChild><Link to="/evidence">Inspect the evidence<ArrowUpRight /></Link></Button>
         </section>
         <CareSection />
-        <section className="review-release"><div><div className="eyebrow">Human review only</div><h2>{unlocked ? "Profile review recorded." : "The family explanation is locked."}</h2><p>This only releases a constructed public-record explanation. It is not approval of a real person's test or care plan.</p></div>
-          <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset sign-off" onClick={revoke}><RotateCcw /></Button></> : <Button onClick={() => setDialog(true)}><FileCheck2 />Sign off this profile</Button>}</div>
+        <section className="review-release"><div><div className="eyebrow">Simulated review for this public-record example</div><h2>{unlocked ? "Profile review recorded." : "The family explanation is locked."}</h2><p>This only releases a constructed public-record explanation. It is not approval of a real person's test or care plan.</p></div>
+          <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset sign-off" onClick={revoke}><RotateCcw /></Button></> : <Button onClick={() => setDialog(true)}><FileCheck2 />Review and release</Button>}</div>
         </section>
       </>}
     </div>
-    <Dialog open={dialog} onOpenChange={setDialog}><DialogContent><DialogHeader><DialogTitle>Review {p?.gene} · {p?.accession}?</DialogTitle><DialogDescription>This is a constructed clinician review of a public-record profile, not approval of a real patient's test.</DialogDescription></DialogHeader><p className="text-sm text-muted-foreground leading-7">The source classification remains separate from the agent outcome. Missing patient evidence and medicine facts stay visible. Choosing another sample resets this review. It is held only during this browser session.</p><DialogFooter><Button variant="outline" onClick={() => setDialog(false)}>Cancel</Button><Button onClick={() => { approve(); setDialog(false); }}><Check />Confirm profile review</Button></DialogFooter></DialogContent></Dialog>
+    <Dialog open={dialog} onOpenChange={setDialog}><DialogContent><DialogHeader><DialogTitle>Review {p?.gene} · {p?.accession}?</DialogTitle><DialogDescription>Simulated review for this public-record example. Checking an unverified fact does not turn it into verified evidence.</DialogDescription></DialogHeader><div className="space-y-5 py-4">{REVIEW_CHECKS.map((label, position) => <label key={label} className="flex items-center gap-3"><Checkbox checked={checks[position] ?? false} onCheckedChange={(checked) => setChecks((current) => current.map((value, index) => index === position ? checked === true : value))} />{label}</label>)}</div><DialogFooter><Button variant="outline" onClick={() => setDialog(false)}>Cancel</Button><Button disabled={!reviewComplete(checks)} onClick={() => { approve(checks); setDialog(false); }}><Check />Release family explanation</Button></DialogFooter></DialogContent></Dialog>
   </>;
 }
 export function FamilyPage() {
-  const { profile: p, unlocked } = useProfile();
+  const { profile: p, unlocked, approval } = useProfile();
   const sourceIds = p ? ["clinvar-" + p.caseId] : [];
   return <>
     <Heading title="A story to discuss together." description="A plain-language view of the selected public record, with clear limits and questions." />
     <div className="container page-content">
       {p && <JourneyNav />}
       <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
-      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits review.</h2><p>{p.gene} · {p.accession} is not a real <Glossary term="patient" definition="A person receiving care. The records on this site are public and do not describe a patient.">patient</Glossary>'s result. A constructed <Glossary term="clinician review" definition="A human review recorded for this constructed public-record profile, not a real clinical approval.">clinician review</Glossary> must be recorded before this family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits clinician review.</h2><p>{p.gene} · {p.accession} is not a real <Glossary term="patient" definition="A person receiving care. The records on this site are public and do not describe a patient.">patient</Glossary>'s result. A constructed <Glossary term="clinician review" definition="A human review recorded for this constructed public-record profile, not a real clinical approval.">clinician review</Glossary> must be recorded before this family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+        <h2>Clinician reviewed on {approval?.reviewedAt?.slice(0, 10)}</h2><p className="data-note">Simulated review for this public-record example, not a real clinical sign-off.</p>
         <div className="notice"><LockKeyholeOpen className="size-4" />Review recorded for {p.gene} · {p.accession}. No real patient data.</div>
-        <p className="family-plain-intro">Here is what your result says, in plain words.</p>
+        <p className="family-plain-intro">Here is what the public record says, in plain words.</p>
         <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>This story follows public <Glossary term="ClinVar" definition="A public archive of reports about genetic variants and their reported relationships to conditions.">ClinVar</Glossary> record {p.accession} for a <Glossary term="variant" definition="A difference in a genetic sequence.">variant</Glossary> in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{p.gene}</Glossary> gene. It is not a test result for a person.</p></div></section>
         <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={sourceIds}>ClinVar reports <Glossary term="source classification" definition="The wording submitted to the public record, kept separate from GENEPATH's independent check.">{p.sourceClassification}</Glossary> for {p.accession}.</Claim><p>The <Glossary term="condition" definition="A health-related name supplied in the public record, not a finding about a person.">condition</Glossary> field is <Glossary term={p.condition} definition="The condition wording exactly as supplied in this ClinVar record.">{p.condition}</Glossary>. This wording does not say what the change means for a particular person.</p></div></section>
         <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
         <CareSection family />
+        {p.gene === "CFTR" && <Button asChild variant="outline"><Link to="/cf-checklist">Build a family question list<ArrowRight /></Link></Button>}
         <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>
       </div>}
     </div>
@@ -599,6 +607,7 @@ export function AgentsPage() {
       />
       <div className="container page-content">
         <CaseSelector />
+        <CfDecoder />
         {!p ? (
           <Loading />
         ) : (
@@ -1024,7 +1033,7 @@ export function SkillsPage() {
                       </a>
                     </td>
                     <td>
-                      {s.purpose.replace(/demo/gi, "example").replace(/synthetic/gi, "constructed")}
+                      {s.purpose.replace(/demo/gi, "public-record example").replace(/synthetic/gi, "constructed")}
                     </td>
                     <td>
                       {s.license} · {s.fetchedAt}

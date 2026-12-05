@@ -45,9 +45,11 @@ def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2))
 
-def build():
+def build(fixed_first=False):
     date = datetime.now(timezone.utc).date().isoformat()
-    samples = []
+    existing = json.loads((ROOT / 'data/samples.json').read_text()) if fixed_first else None
+    samples = list(existing['samples']) if existing else []
+    fixed_index = []
     session = requests.Session()
     session.headers['User-Agent'] = 'GENEPATH-Public-Library/1.0'
     for case, gene in GENES:
@@ -61,17 +63,21 @@ def build():
         gene_info = None
         gene_url = f'https://rest.ensembl.org/lookup/symbol/homo_sapiens/{gene}?content-type=application/json'
         try:
-            response = session.get(gene_url, timeout=20)
-            response.raise_for_status()
-            gene_info = response.json()
-            write(ROOT / f'data/raw/sample-library/{gene}-ensembl.json', gene_info)
+            if fixed_first:
+                gene_info = json.loads((ROOT / f'data/raw/sample-library/{gene}-ensembl.json').read_text())
+            else:
+                response = session.get(gene_url, timeout=20)
+                response.raise_for_status()
+                gene_info = response.json()
+                write(ROOT / f'data/raw/sample-library/{gene}-ensembl.json', gene_info)
         except Exception as exc:
             print(gene, 'gene metadata unavailable:', type(exc).__name__)
         care = {'gene': gene, 'items': [], 'status': 'not available', 'reason': 'No public care guideline with verified reuse terms and exact source claims has been supplied for this gene. No care plan is inferred from a ClinVar entry.', 'questions': ['Which guidance applies to the actual clinical findings?', 'What information is needed before discussing monitoring?', 'Which public sources can the clinical team explain?'], 'fetchedAt': date}
         evidence = {'gene': gene, 'papers': [], 'status': 'not available', 'reason': 'No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.', 'fetchedAt': date}
         for name, content in [('care', care), ('evidence', evidence)]:
             write(ROOT / f'data/{name}/{gene}.json', content)
-        chosen = selected_records(ids, raw, gene)
+        chosen = [raw[uid] for uid in ids if uid in raw and gene in [g.get('symbol') for g in raw[uid].get('genes', [])]][:1] if fixed_first else selected_records(ids, raw, gene)
+        rule = 'Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.' if fixed_first else RULE
         for order, rec in enumerate(chosen):
             accession = rec['accession_version']
             source_id = 'clinvar-' + case
@@ -101,7 +107,9 @@ def build():
                 variants.append(template)
             profile = deepcopy(base)
             trace = [{'uid': uid, 'geneMatched': gene in [g.get('symbol') for g in raw.get(uid, {}).get('genes', [])], 'classification': clean(raw.get(uid, {}).get('germline_classification', {}).get('description', '')), 'reviewStatus': raw.get(uid, {}).get('germline_classification', {}).get('review_status', ''), 'reviewStars': stars(raw.get(uid, {}).get('germline_classification', {}).get('review_status', '')), 'qualifies': qualifies(raw.get(uid, {}), gene)} for uid in ids[:ids.index(rec['uid']) + 1]]
-            profile.update({'runId': 'GP-' + accession + '-' + date, 'createdAt': fetched, 'accession': accession, 'condition': condition, 'sourceClassification': classification, 'reviewStatus': review, 'reviewStars': stars(review), 'clinvarUrl': url, 'selectionRule': RULE, 'selection': {'query': gene + '[gene]', 'checked': trace, 'accession': accession, 'sourceUrl': url, 'missing': None}, 'variants': variants, 'verifiedClaims': claims, 'outcome': 'not assessed'})
+            if fixed_first:
+                for item in trace: item['qualifies'] = item['geneMatched']
+            profile.update({'runId': 'GP-' + accession + '-' + date, 'createdAt': fetched, 'accession': accession, 'condition': condition, 'sourceClassification': classification, 'reviewStatus': review, 'reviewStars': stars(review), 'clinvarUrl': url, 'selectionRule': rule, 'selection': {'query': gene + '[gene]', 'checked': trace, 'accession': accession, 'sourceUrl': url, 'missing': None}, 'variants': variants, 'verifiedClaims': claims, 'outcome': 'not assessed'})
             profile['sources'] = [s for s in base['sources'] if not s['id'].startswith('clinvar-')]
             for item in profile['sources']:
                 if item['id'] == 'clinpgx':
@@ -131,9 +139,9 @@ def build():
                 tools = [{'name': tool_name, 'version': '0.1.0, pinned bc233d4', 'url': f'https://clawbio.ai/skills.html#{tool_name}', 'command': 'acmg', 'licence': 'MIT'}] if tool_name else [{'name': 'GENEPATH ' + ('source-field parser' if ident == 'annotation' else 'recorded ClinPGx cache reader' if ident == 'medicine' else ident), 'version': '4.0', 'url': None}]
                 status, decision, reason = 'Recorded', '', ''
                 if ident == 'orchestrator':
-                    assert qualifies(rec, gene)
-                    decision = f'Retain {accession}, qualifying record {order + 1} for {gene}.'
-                    reason = RULE
+                    assert gene in [g.get('symbol') for g in rec.get('genes', [])] and (fixed_first or qualifies(rec, gene))
+                    decision = f'Retain {accession}, first saved record for {gene}.' if fixed_first else f'Retain {accession}, qualifying record {order + 1} for {gene}.'
+                    reason = rule
                 elif ident == 'input':
                     decision = f"Read {accession}, {classification}, {review}."
                     reason = 'Only public fields are read. No patient input is present.'
@@ -198,12 +206,20 @@ def build():
             profile['runLog'] = {'caseId': case, 'runId': profile['runId'], 'recordedAt': datetime.now(timezone.utc).isoformat(), 'durationMs': round((perf_counter() - started) * 1000, 3), 'selectionDurationMs': 0, 'agents': agents, 'events': events, 'handoffs': handoffs, 'usesLanguageModel': False, 'timingNote': 'Measured offline execution. Annotation CLI deferred; medicine timing is a recorded cache read. Human-review timing is gate preparation only.'}
             for target in [ROOT / f'data/runs/{accession}.json', ROOT / f'public/data/runs/{accession}.json']:
                 write(target, profile)
-            samples.append({'caseId': case, 'accession': accession, 'gene': gene, 'condition': condition, 'classification': classification, 'reviewStatus': review, 'reviewStars': stars(review), 'selectionRule': RULE, 'fetchedAt': fetched, 'url': url, 'name': clean(rec['title']), 'file': accession + '.json'})
+            sample = {'caseId': case, 'accession': accession, 'gene': gene, 'condition': condition, 'classification': classification, 'reviewStatus': review, 'reviewStars': stars(review), 'selectionRule': rule, 'fetchedAt': fetched, 'url': url, 'name': clean(rec['title']), 'file': accession + '.json'}
+            if not any(item['accession'] == accession for item in samples): samples.append(sample)
+            if fixed_first:
+                for target in ['src/lib/genepath/profiles', 'data/processed', 'public/downloads/profiles']: write(ROOT / target / f'result_{case}.json', profile)
+                fixed_index.append({'caseId': case, 'gene': gene, 'condition': condition, 'accession': accession, 'sourceClassification': classification, 'outcome': profile['outcome'], 'fetchedAt': fetched, 'file': f'result_{case}.json'})
         print(gene, len(chosen), 'selected records', flush=True)
     library = {'selectionRule': RULE, 'count': len(samples), 'fetchedAt': date, 'reason': None if len(samples) >= 100 else 'Fewer than 25 qualifying records per gene were available in the saved first 100 API results. No padding was added.', 'samples': samples}
     write(ROOT / 'data/samples.json', library)
     write(ROOT / 'src/lib/genepath/samples.json', library)
     write(ROOT / 'public/data/samples.json', library)
+    if fixed_first:
+        for target in ['src/lib/genepath/profiles/index.json', 'public/downloads/profiles/index.json']: write(ROOT / target, fixed_index)
+        print('Fixed cases refreshed from saved order; library records retained.', flush=True)
+        return
     report = {
         'previewUrl': 'https://id-preview--3c295db8-fdaf-4d5c-9f44-97c125f4a830.lovable.app/samples',
         'publishedUrl': 'https://genepath-evidence-atlas.lovable.app',
@@ -216,4 +232,4 @@ def build():
     write(ROOT / 'public/downloads/sample-story-report.json', report)
     print('Total', len(samples), flush=True)
 
-if __name__ == '__main__': build()
+if __name__ == '__main__': build(fixed_first='--fixed-first' in sys.argv)

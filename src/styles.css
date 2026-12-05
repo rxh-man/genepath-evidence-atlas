@@ -3,6 +3,10 @@
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 
+@media print {
+  .site-header, .track-strip, .site-footer { display: none; }
+}
+
 @theme inline {
   --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;

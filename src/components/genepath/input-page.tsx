@@ -65,7 +65,7 @@ function FamilyFirst({ processed }: { processed: ProcessedInput }) {
   const gene = processed.parsed.variant.gene;
   return <section className="family-first" aria-labelledby="family-first-title">
     <div className="eyebrow">Family explanation · opens first</div>
-    <h2 id="family-first-title">Here is what your result says, in plain words.</h2>
+    <h2 id="family-first-title">Here is what the public-record example says, in plain words.</h2>
     <div className="notice">This is a comparison with public records, not a finding about a person. No file or personal data has been sent to a server.</div>
     <div className="family-first-steps">
       <article><span>01</span><h3>What the change is</h3><p>The input describes a <Glossary term="variant" definition="A difference in a genetic sequence." /> {gene ? <>in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{gene}</Glossary> gene</> : <>without a gene name in its INFO field</>} at chromosome {processed.parsed.variant.chromosome}, position {processed.parsed.variant.position}.</p></article>
@@ -165,11 +165,11 @@ export function UploadPage() {
   }
 
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>Start with one variant input.</h1><p>Upload a VCF for transient local checks, or draw a simulated input built from a named public record. The story begins here after a valid input.</p><div className="page-heading-bottom"><span className="data-note">No server upload · no file retention · no patient data required</span><span className="pill">Research prototype</span></div></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>Start with a public-record input.</h1><p>Choose a public-record or simulated VCF for local checks, or draw an input built from a named public record. Do not select a real person's genetic result.</p><div className="page-heading-bottom"><span className="data-note">No server upload · no file retention · public data only</span><span className="pill">Research prototype</span></div></div></div>
     <div className="container page-content">
       <div className="notice">Built from public genetic records. No patient data is used. Files chosen on this page stay in browser memory and disappear when the page is closed or refreshed.</div>
       <div className="input-options">
-        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Upload a variant file</h2><p>Choose a VCF up to 2 MB. The checker reports samples, variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a VCF variant file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
+        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
         <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Pick a simulated input at random</h2><p>Draw from {simulatedInputs.length} inputs generated only from complete fields in the public library. The source accession is always shown.</p><Button onClick={drawSimulated} disabled={busy}><Shuffle />Draw a simulated input</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}

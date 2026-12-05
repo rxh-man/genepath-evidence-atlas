@@ -1,12 +1,12 @@
 {
   "caseId": "B",
-  "runId": "GP-VCV005042834.1-2026-12-04",
+  "runId": "GP-VCV005042834.1-2026-12-05",
   "createdAt": "2026-12-04",
   "gene": "PAH",
   "condition": "Phenylketonuria",
   "notice": "Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.",
   "disclaimer": "Research prototype, not a medical device.",
-  "selectionRule": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records.",
+  "selectionRule": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.",
   "selection": {
     "query": "PAH[gene]",
     "checked": [
@@ -650,7 +650,7 @@
       "id": "gene-PAH",
       "name": "Ensembl PAH",
       "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/PAH?content-type=application/json",
-      "fetchedAt": "2026-12-04",
+      "fetchedAt": "2026-12-05",
       "version": "ENSG00000171759",
       "license": "NCBI public metadata policy; record assertions retained as source statements",
       "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
@@ -661,45 +661,6 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
-    },
-    {
-      "id": "pubmed-42648228",
-      "name": "PubMed PMID 42648228",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42648228/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
-      "version": "2026-08-12",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for PAH: Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium. (PMID 42648228).",
-      "opened": true,
-      "claimFound": true
-    },
-    {
-      "id": "pubmed-42589429",
-      "name": "PubMed PMID 42589429",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42589429/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
-      "version": "2026-07-29",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for PAH: Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb. (PMID 42589429).",
-      "opened": true,
-      "claimFound": true
-    },
-    {
-      "id": "pubmed-42650054",
-      "name": "PubMed PMID 42650054",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42650054/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:27.734269+00:00",
-      "version": "2026-07-24",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for PAH: Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk. (PMID 42650054).",
-      "opened": true,
-      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -758,7 +719,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/PAH-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -770,7 +731,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/PAH-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -786,49 +747,13 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/PAH-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
-    },
-    {
-      "text": "PubMed query result for PAH: Bone mineral density in participants with phenylalanine hydroxylase (PAH) deficiency: a report from the PHEFREE rare disorders consortium. (PMID 42648228).",
-      "sourceIds": [
-        "pubmed-42648228"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/PAH/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
-    },
-    {
-      "text": "PubMed query result for PAH: Analysis of PAH Genetic Variation and Phenotypic Diversity in the PAHvdb. (PMID 42589429).",
-      "sourceIds": [
-        "pubmed-42589429"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/PAH/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
-    },
-    {
-      "text": "PubMed query result for PAH: Mediterranean PAH Stratification in Phenylketonuria: Tracing Historical Maps to Point Toward Clinical Phenotype and Obesity Risk. (PMID 42650054).",
-      "sourceIds": [
-        "pubmed-42650054"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:27.734269+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/PAH/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
     "caseId": "B",
-    "runId": "GP-VCV005042834.1-2026-12-04",
-    "recordedAt": "2026-12-04T19:41:56.318139+00:00",
-    "durationMs": 1.647,
+    "runId": "GP-VCV005042834.1-2026-12-05",
+    "recordedAt": "2026-12-05T08:32:19.150953+00:00",
+    "durationMs": 3.066,
     "selectionDurationMs": 0,
     "agents": [
       {
@@ -848,12 +773,12 @@
         "produced": [
           "orchestrator.json"
         ],
-        "durationMs": 0.16,
+        "durationMs": 0.266,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
         "decisions": [
-          "Retain VCV005042834.1, qualifying record 1 for PAH."
+          "Retain VCV005042834.1, first saved record for PAH."
         ],
         "declined": [
           "No patient-specific conclusion or invented evidence."
@@ -861,8 +786,8 @@
         "why": [
           {
             "rule": "Public source and accession boundary",
-            "decision": "Retain VCV005042834.1, qualifying record 1 for PAH.",
-            "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+            "decision": "Retain VCV005042834.1, first saved record for PAH.",
+            "reason": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter."
           }
         ]
       },
@@ -883,7 +808,7 @@
         "produced": [
           "input.json"
         ],
-        "durationMs": 0.108,
+        "durationMs": 0.264,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -918,7 +843,7 @@
         "produced": [
           "annotation.json"
         ],
-        "durationMs": 0.106,
+        "durationMs": 0.221,
         "human": false,
         "usesLanguageModel": false,
         "status": "Source fields parsed",
@@ -955,7 +880,7 @@
         "produced": [
           "classification.json"
         ],
-        "durationMs": 0.166,
+        "durationMs": 0.401,
         "human": false,
         "usesLanguageModel": false,
         "status": "Engine executed",
@@ -990,7 +915,7 @@
         "produced": [
           "medicine.json"
         ],
-        "durationMs": 0.202,
+        "durationMs": 0.35,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded cache read",
@@ -1025,7 +950,7 @@
         "produced": [
           "case.json"
         ],
-        "durationMs": 0.1,
+        "durationMs": 0.177,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1060,7 +985,7 @@
         "produced": [
           "ranking.json"
         ],
-        "durationMs": 0.12,
+        "durationMs": 0.233,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1095,7 +1020,7 @@
         "produced": [
           "checker.json"
         ],
-        "durationMs": 0.104,
+        "durationMs": 0.177,
         "human": false,
         "usesLanguageModel": false,
         "status": "Flagged",
@@ -1130,7 +1055,7 @@
         "produced": [
           "writer.json"
         ],
-        "durationMs": 0.099,
+        "durationMs": 0.175,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1165,7 +1090,7 @@
         "produced": [
           "sign-off.json"
         ],
-        "durationMs": 0.096,
+        "durationMs": 0.145,
         "human": true,
         "usesLanguageModel": false,
         "status": "Awaiting human review",
@@ -1188,142 +1113,142 @@
       {
         "agentId": "orchestrator",
         "event": "start",
-        "offsetMs": 0.006,
+        "offsetMs": 0.008,
         "message": "Orchestrator starts",
         "durationMs": null
       },
       {
         "agentId": "orchestrator",
         "event": "done",
-        "offsetMs": 0.192,
-        "message": "Orchestrator · Recorded",
-        "durationMs": 0.16
+        "offsetMs": 0.288,
+        "message": "Orchestrator \u00b7 Recorded",
+        "durationMs": 0.266
       },
       {
         "agentId": "input",
         "event": "start",
-        "offsetMs": 0.194,
+        "offsetMs": 0.29,
         "message": "Input starts",
         "durationMs": null
       },
       {
         "agentId": "input",
         "event": "done",
-        "offsetMs": 0.305,
-        "message": "Input · Recorded",
-        "durationMs": 0.108
+        "offsetMs": 0.567,
+        "message": "Input \u00b7 Recorded",
+        "durationMs": 0.264
       },
       {
         "agentId": "annotation",
         "event": "start",
-        "offsetMs": 0.35,
+        "offsetMs": 0.635,
         "message": "Annotation starts",
         "durationMs": null
       },
       {
         "agentId": "annotation",
         "event": "done",
-        "offsetMs": 0.459,
-        "message": "Annotation · Source fields parsed",
-        "durationMs": 0.106
+        "offsetMs": 0.86,
+        "message": "Annotation \u00b7 Source fields parsed",
+        "durationMs": 0.221
       },
       {
         "agentId": "classification",
         "event": "start",
-        "offsetMs": 0.494,
+        "offsetMs": 0.956,
         "message": "Classification starts",
         "durationMs": null
       },
       {
         "agentId": "classification",
         "event": "done",
-        "offsetMs": 0.663,
-        "message": "Classification · Engine executed",
-        "durationMs": 0.166
+        "offsetMs": 1.376,
+        "message": "Classification \u00b7 Engine executed",
+        "durationMs": 0.401
       },
       {
         "agentId": "medicine",
         "event": "start",
-        "offsetMs": 0.698,
+        "offsetMs": 1.443,
         "message": "Medicine starts",
         "durationMs": null
       },
       {
         "agentId": "medicine",
         "event": "done",
-        "offsetMs": 0.903,
-        "message": "Medicine · Recorded cache read",
-        "durationMs": 0.202
+        "offsetMs": 1.797,
+        "message": "Medicine \u00b7 Recorded cache read",
+        "durationMs": 0.35
       },
       {
         "agentId": "case",
         "event": "start",
-        "offsetMs": 0.939,
+        "offsetMs": 1.861,
         "message": "Case starts",
         "durationMs": null
       },
       {
         "agentId": "case",
         "event": "done",
-        "offsetMs": 1.042,
-        "message": "Case · Recorded",
-        "durationMs": 0.1
+        "offsetMs": 2.042,
+        "message": "Case \u00b7 Recorded",
+        "durationMs": 0.177
       },
       {
         "agentId": "ranking",
         "event": "start",
-        "offsetMs": 1.076,
+        "offsetMs": 2.104,
         "message": "Ranking starts",
         "durationMs": null
       },
       {
         "agentId": "ranking",
         "event": "done",
-        "offsetMs": 1.198,
-        "message": "Ranking · Recorded",
-        "durationMs": 0.12
+        "offsetMs": 2.34,
+        "message": "Ranking \u00b7 Recorded",
+        "durationMs": 0.233
       },
       {
         "agentId": "checker",
         "event": "start",
-        "offsetMs": 1.232,
+        "offsetMs": 2.417,
         "message": "Checker starts",
         "durationMs": null
       },
       {
         "agentId": "checker",
         "event": "done",
-        "offsetMs": 1.338,
-        "message": "Checker · Flagged",
-        "durationMs": 0.104
+        "offsetMs": 2.596,
+        "message": "Checker \u00b7 Flagged",
+        "durationMs": 0.177
       },
       {
         "agentId": "writer",
         "event": "start",
-        "offsetMs": 1.372,
+        "offsetMs": 2.651,
         "message": "Writer starts",
         "durationMs": null
       },
       {
         "agentId": "writer",
         "event": "done",
-        "offsetMs": 1.474,
-        "message": "Writer · Recorded",
-        "durationMs": 0.099
+        "offsetMs": 2.828,
+        "message": "Writer \u00b7 Recorded",
+        "durationMs": 0.175
       },
       {
         "agentId": "sign-off",
         "event": "start",
-        "offsetMs": 1.506,
+        "offsetMs": 2.879,
         "message": "Sign-off starts",
         "durationMs": null
       },
       {
         "agentId": "sign-off",
         "event": "done",
-        "offsetMs": 1.606,
-        "message": "Sign-off · Awaiting human review",
-        "durationMs": 0.096
+        "offsetMs": 3.026,
+        "message": "Sign-off \u00b7 Awaiting human review",
+        "durationMs": 0.145
       }
     ],
     "handoffs": [
@@ -1331,7 +1256,7 @@
         "from": "orchestrator",
         "to": "input",
         "file": "orchestrator.json",
-        "sha256": "9c566f3aae252b04455a823281f9cc73a3428d5b539a396fb5b52be3469fb1dc"
+        "sha256": "057d548bf554c7ef5ebd06fd1c7212c7a492d94f502b69dfe7dddf41c9b7e7e0"
       },
       {
         "from": "input",
@@ -1413,14 +1338,14 @@
         "What information is needed before discussing monitoring?",
         "Which public sources can the clinical team explain?"
       ],
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "evidence": {
       "gene": "PAH",
       "papers": [],
       "status": "not available",
       "reason": "No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.",
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "consequences": [
       "frameshift variant"

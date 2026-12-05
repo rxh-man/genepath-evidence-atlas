@@ -10,6 +10,7 @@ import { useProfile } from "./profile-context";
 import { AgentFlow } from "./agent-flow";
 import { CareSection, Claim, JourneyNav, ResearchBriefing, ReviewNext } from "./story-shared";
 import { FamilyHelpSection } from "./family-help";
+import { SELECTION_RULE, LIBRARY_NOTE, SECOND_CF_RULE, secondCfRecord } from "@/lib/genepath/cf-rules";
 const GeneViewer = lazy(() => import("./gene-viewer"));
 const chapters = [
   { name: "The record", question: "What does the public record say?", icon: FileText },
@@ -40,13 +41,13 @@ export function SamplesPage() {
         <Filter label="Classifications" value={classification} values={[...new Set(library.samples.map((item) => item.classification))]} onChange={setClassification} />
       </div>
       <div className="library-count"><strong>{filtered.length} / {library.count} public records</strong><Button variant="ghost" size="sm" onClick={() => { setSearch(""); setGene("all"); setCondition("all"); setClassification("all"); }}>Clear filters</Button></div>
-      <details className="library-rule"><summary>Declared selection rule</summary><p>{library.selectionRule}</p></details>
+      <section className="care-section"><h2>Declared selection rule</h2><p>{SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p><p>{SECOND_CF_RULE}</p><p className="notice">{secondCfRecord(library.samples) ? "The second CF record is present in the saved library." : "Case A2 is not available: neither qualifying F508del nor G551D is present in the saved search output. No replacement record was invented."}</p><p className="data-note">The served library is a processed subset of the saved search output: 25 qualifying records per gene, plus any fixed first record excluded by the review-star filter.</p></section>
       {library.reason && <p className="notice">{library.reason}</p>}
       <div className="sample-grid">{filtered.map((sample) => <article className="sample-card" key={sample.accession}>
         <div className="sample-card-top"><strong>{sample.gene}</strong><span className="pill">{sample.classification}</span></div>
         <h2>{sample.name}</h2><p>{sample.condition}</p><a className="text-link" href={sample.url} target="_blank" rel="noreferrer">{sample.accession}<ArrowUpRight className="size-3" /></a>
         <div className="sample-card-meta"><span>{sample.reviewStatus} · {sample.reviewStars} stars</span><span>ClinVar · fetched {sample.fetchedAt}</span></div>
-        <details><summary>Selection rule</summary><p>{sample.selectionRule}</p></details>
+        <details><summary>Selection rule</summary><p>{SELECTION_RULE}</p><p className="data-note">{sample.selectionRule}</p></details>
         <Button asChild variant="outline"><Link to="/samples/$accession" params={{ accession: sample.accession }}>Open story<ArrowRight /></Link></Button>
       </article>)}</div>
       {!filtered.length && <div className="empty-samples"><h2>No matching public records.</h2><p>No results were added to fill this view.</p></div>}

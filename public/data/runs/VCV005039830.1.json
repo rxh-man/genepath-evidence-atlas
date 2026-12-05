@@ -1,12 +1,12 @@
 {
   "caseId": "A",
-  "runId": "GP-VCV005039830.1-2026-12-04",
+  "runId": "GP-VCV005039830.1-2026-12-05",
   "createdAt": "2026-12-04",
   "gene": "CFTR",
   "condition": "not provided",
   "notice": "Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.",
   "disclaimer": "Research prototype, not a medical device.",
-  "selectionRule": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records.",
+  "selectionRule": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.",
   "selection": {
     "query": "CFTR[gene]",
     "checked": [
@@ -650,7 +650,7 @@
       "id": "gene-CFTR",
       "name": "Ensembl CFTR",
       "url": "https://rest.ensembl.org/lookup/symbol/homo_sapiens/CFTR?content-type=application/json",
-      "fetchedAt": "2026-12-04",
+      "fetchedAt": "2026-12-05",
       "version": "ENSG00000001626",
       "license": "NCBI public metadata policy; record assertions retained as source statements",
       "licenseUrl": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
@@ -661,45 +661,6 @@
       "verifiedAt": null,
       "verificationClaim": "Ensembl gene metadata.",
       "note": "Selected by the declared API-order rule, not by expected outcome."
-    },
-    {
-      "id": "pubmed-43126673",
-      "name": "PubMed PMID 43126673",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126673/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
-      "version": "2026-12-02",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for CFTR: Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA. (PMID 43126673).",
-      "opened": true,
-      "claimFound": true
-    },
-    {
-      "id": "pubmed-43123440",
-      "name": "PubMed PMID 43123440",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123440/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
-      "version": "2026-12-02",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for CFTR: Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models. (PMID 43123440).",
-      "opened": true,
-      "claimFound": true
-    },
-    {
-      "id": "pubmed-43135089",
-      "name": "PubMed PMID 43135089",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135089/",
-      "region": "International",
-      "fetchedAt": "2026-12-04T20:33:26.915117+00:00",
-      "version": "2026-11-19",
-      "license": "PubMed metadata. Original article reuse terms are not independently verified.",
-      "note": "Gene-level PubMed query results. These are not variant-matched papers or findings about a person.",
-      "verificationClaim": "PubMed query result for CFTR: Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells. (PMID 43135089).",
-      "opened": true,
-      "claimFound": true
     }
   ],
   "verifiedClaims": [
@@ -758,7 +719,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/CFTR-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -770,7 +731,7 @@
       ],
       "opened": true,
       "claimFound": true,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
       "kind": "public source assertion",
       "record": "data/raw/sample-library/CFTR-ensembl.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
@@ -786,49 +747,13 @@
       "kind": "public source assertion",
       "record": "data/raw/sample-library/CFTR-summary.json",
       "reason": "Exact source fields matched in the opened response. This verifies the source statement, not a patient conclusion."
-    },
-    {
-      "text": "PubMed query result for CFTR: Correction of multiple splicing mutations associated with CFTR exon 18 using a single exon-specific U1 snRNA. (PMID 43126673).",
-      "sourceIds": [
-        "pubmed-43126673"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/CFTR/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
-    },
-    {
-      "text": "PubMed query result for CFTR: Correction: Personalized Medicine in Cystic Fibrosis: Characterization of Eight Rare CFTR Variants in Intestinal Organoids and Cellular Models. (PMID 43123440).",
-      "sourceIds": [
-        "pubmed-43123440"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/CFTR/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
-    },
-    {
-      "text": "PubMed query result for CFTR: Theratyping of the ultra-rare CFTR variant p.Phe1078Ser: functional correction by CFTR modulators in human bronchial epithelial CFBE cells. (PMID 43135089).",
-      "sourceIds": [
-        "pubmed-43135089"
-      ],
-      "opened": true,
-      "claimFound": true,
-      "verifiedAt": "2026-12-04T20:33:26.915117+00:00",
-      "kind": "bibliographic source assertion",
-      "record": "data/raw/research/CFTR/result.json",
-      "reason": "The exact title and PMID were matched in the opened PubMed skill result. This does not verify a variant-level or patient-level biomedical claim."
     }
   ],
   "runLog": {
     "caseId": "A",
-    "runId": "GP-VCV005039830.1-2026-12-04",
-    "recordedAt": "2026-12-04T19:41:56.182594+00:00",
-    "durationMs": 1.799,
+    "runId": "GP-VCV005039830.1-2026-12-05",
+    "recordedAt": "2026-12-05T08:32:19.135863+00:00",
+    "durationMs": 3.258,
     "selectionDurationMs": 0,
     "agents": [
       {
@@ -848,12 +773,12 @@
         "produced": [
           "orchestrator.json"
         ],
-        "durationMs": 0.169,
+        "durationMs": 0.338,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
         "decisions": [
-          "Retain VCV005039830.1, qualifying record 1 for CFTR."
+          "Retain VCV005039830.1, first saved record for CFTR."
         ],
         "declined": [
           "No patient-specific conclusion or invented evidence."
@@ -861,8 +786,8 @@
         "why": [
           {
             "rule": "Public source and accession boundary",
-            "decision": "Retain VCV005039830.1, qualifying record 1 for CFTR.",
-            "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+            "decision": "Retain VCV005039830.1, first saved record for CFTR.",
+            "reason": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter."
           }
         ]
       },
@@ -883,7 +808,7 @@
         "produced": [
           "input.json"
         ],
-        "durationMs": 0.115,
+        "durationMs": 0.239,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -918,7 +843,7 @@
         "produced": [
           "annotation.json"
         ],
-        "durationMs": 0.091,
+        "durationMs": 0.25,
         "human": false,
         "usesLanguageModel": false,
         "status": "Source fields parsed",
@@ -955,7 +880,7 @@
         "produced": [
           "classification.json"
         ],
-        "durationMs": 0.191,
+        "durationMs": 0.364,
         "human": false,
         "usesLanguageModel": false,
         "status": "Engine executed",
@@ -990,7 +915,7 @@
         "produced": [
           "medicine.json"
         ],
-        "durationMs": 0.292,
+        "durationMs": 0.623,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded cache read",
@@ -1025,7 +950,7 @@
         "produced": [
           "case.json"
         ],
-        "durationMs": 0.1,
+        "durationMs": 0.138,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1060,7 +985,7 @@
         "produced": [
           "ranking.json"
         ],
-        "durationMs": 0.101,
+        "durationMs": 0.156,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1095,7 +1020,7 @@
         "produced": [
           "checker.json"
         ],
-        "durationMs": 0.101,
+        "durationMs": 0.204,
         "human": false,
         "usesLanguageModel": false,
         "status": "Flagged",
@@ -1130,7 +1055,7 @@
         "produced": [
           "writer.json"
         ],
-        "durationMs": 0.1,
+        "durationMs": 0.128,
         "human": false,
         "usesLanguageModel": false,
         "status": "Recorded",
@@ -1165,7 +1090,7 @@
         "produced": [
           "sign-off.json"
         ],
-        "durationMs": 0.108,
+        "durationMs": 0.098,
         "human": true,
         "usesLanguageModel": false,
         "status": "Awaiting human review",
@@ -1188,142 +1113,142 @@
       {
         "agentId": "orchestrator",
         "event": "start",
-        "offsetMs": 0.005,
+        "offsetMs": 0.017,
         "message": "Orchestrator starts",
         "durationMs": null
       },
       {
         "agentId": "orchestrator",
         "event": "done",
-        "offsetMs": 0.18,
-        "message": "Orchestrator · Recorded",
-        "durationMs": 0.169
+        "offsetMs": 0.361,
+        "message": "Orchestrator \u00b7 Recorded",
+        "durationMs": 0.338
       },
       {
         "agentId": "input",
         "event": "start",
-        "offsetMs": 0.182,
+        "offsetMs": 0.363,
         "message": "Input starts",
         "durationMs": null
       },
       {
         "agentId": "input",
         "event": "done",
-        "offsetMs": 0.301,
-        "message": "Input · Recorded",
-        "durationMs": 0.115
+        "offsetMs": 0.607,
+        "message": "Input \u00b7 Recorded",
+        "durationMs": 0.239
       },
       {
         "agentId": "annotation",
         "event": "start",
-        "offsetMs": 0.351,
+        "offsetMs": 0.737,
         "message": "Annotation starts",
         "durationMs": null
       },
       {
         "agentId": "annotation",
         "event": "done",
-        "offsetMs": 0.445,
-        "message": "Annotation · Source fields parsed",
-        "durationMs": 0.091
+        "offsetMs": 0.99,
+        "message": "Annotation \u00b7 Source fields parsed",
+        "durationMs": 0.25
       },
       {
         "agentId": "classification",
         "event": "start",
-        "offsetMs": 0.502,
+        "offsetMs": 1.072,
         "message": "Classification starts",
         "durationMs": null
       },
       {
         "agentId": "classification",
         "event": "done",
-        "offsetMs": 0.697,
-        "message": "Classification · Engine executed",
-        "durationMs": 0.191
+        "offsetMs": 1.448,
+        "message": "Classification \u00b7 Engine executed",
+        "durationMs": 0.364
       },
       {
         "agentId": "medicine",
         "event": "start",
-        "offsetMs": 0.735,
+        "offsetMs": 1.565,
         "message": "Medicine starts",
         "durationMs": null
       },
       {
         "agentId": "medicine",
         "event": "done",
-        "offsetMs": 1.03,
-        "message": "Medicine · Recorded cache read",
-        "durationMs": 0.292
+        "offsetMs": 2.195,
+        "message": "Medicine \u00b7 Recorded cache read",
+        "durationMs": 0.623
       },
       {
         "agentId": "case",
         "event": "start",
-        "offsetMs": 1.068,
+        "offsetMs": 2.259,
         "message": "Case starts",
         "durationMs": null
       },
       {
         "agentId": "case",
         "event": "done",
-        "offsetMs": 1.171,
-        "message": "Case · Recorded",
-        "durationMs": 0.1
+        "offsetMs": 2.4,
+        "message": "Case \u00b7 Recorded",
+        "durationMs": 0.138
       },
       {
         "agentId": "ranking",
         "event": "start",
-        "offsetMs": 1.206,
+        "offsetMs": 2.438,
         "message": "Ranking starts",
         "durationMs": null
       },
       {
         "agentId": "ranking",
         "event": "done",
-        "offsetMs": 1.31,
-        "message": "Ranking · Recorded",
-        "durationMs": 0.101
+        "offsetMs": 2.597,
+        "message": "Ranking \u00b7 Recorded",
+        "durationMs": 0.156
       },
       {
         "agentId": "checker",
         "event": "start",
-        "offsetMs": 1.347,
+        "offsetMs": 2.679,
         "message": "Checker starts",
         "durationMs": null
       },
       {
         "agentId": "checker",
         "event": "done",
-        "offsetMs": 1.451,
-        "message": "Checker · Flagged",
-        "durationMs": 0.101
+        "offsetMs": 2.886,
+        "message": "Checker \u00b7 Flagged",
+        "durationMs": 0.204
       },
       {
         "agentId": "writer",
         "event": "start",
-        "offsetMs": 1.504,
+        "offsetMs": 2.934,
         "message": "Writer starts",
         "durationMs": null
       },
       {
         "agentId": "writer",
         "event": "done",
-        "offsetMs": 1.607,
-        "message": "Writer · Recorded",
-        "durationMs": 0.1
+        "offsetMs": 3.065,
+        "message": "Writer \u00b7 Recorded",
+        "durationMs": 0.128
       },
       {
         "agentId": "sign-off",
         "event": "start",
-        "offsetMs": 1.641,
+        "offsetMs": 3.107,
         "message": "Sign-off starts",
         "durationMs": null
       },
       {
         "agentId": "sign-off",
         "event": "done",
-        "offsetMs": 1.752,
-        "message": "Sign-off · Awaiting human review",
-        "durationMs": 0.108
+        "offsetMs": 3.207,
+        "message": "Sign-off \u00b7 Awaiting human review",
+        "durationMs": 0.098
       }
     ],
     "handoffs": [
@@ -1331,7 +1256,7 @@
         "from": "orchestrator",
         "to": "input",
         "file": "orchestrator.json",
-        "sha256": "e43bee91bcdb25835b642893a9662ab3fde97a3a9ea72314d9286b499493c5a2"
+        "sha256": "1fb3e22320d338e93f07b3fd705bacc22fc99654826a7e1b077dd8164e815bbb"
       },
       {
         "from": "input",
@@ -1413,14 +1338,14 @@
         "What information is needed before discussing monitoring?",
         "Which public sources can the clinical team explain?"
       ],
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "evidence": {
       "gene": "CFTR",
       "papers": [],
       "status": "not available",
       "reason": "No variant-matched PubMed paper has been verified for these selected accessions. Gene-only search results are not evidence about a particular change.",
-      "fetchedAt": "2026-12-04"
+      "fetchedAt": "2026-12-05"
     },
     "consequences": [
       "synonymous variant"

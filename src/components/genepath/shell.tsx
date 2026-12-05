@@ -27,6 +27,7 @@ const mainLinks = [
   { to: "/family" as const, label: "Family view" },
 ];
 const moreLinks = [
+  { to: "/cf-checklist" as const, label: "CF family questions", icon: BookOpen },
   { to: "/agents" as const, label: "Agents", icon: Workflow },
   { to: "/sources" as const, label: "Sources, Qatar first", icon: Database },
   { to: "/pitch" as const, label: "The pitch", icon: BookOpen },
@@ -109,6 +110,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 <Link to="/upload">Start input</Link>
                 <Link to="/story">Family-first story</Link>
                 <Link to="/samples">Public samples</Link>
+                <Link to="/cf-checklist">CF family questions</Link>
                 <Link to="/agents">Agents</Link>
                 <Link to="/sources">Sources</Link>
                 <Link to="/pitch">The pitch</Link>

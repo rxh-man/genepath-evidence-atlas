@@ -2,6 +2,6 @@
   "caseId": "C",
   "accession": "VCV005038473.1",
   "status": "Recorded",
-  "decision": "Retain VCV005038473.1, qualifying record 1 for SMN1.",
-  "reason": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records."
+  "decision": "Retain VCV005038473.1, first saved record for SMN1.",
+  "reason": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter."
 }

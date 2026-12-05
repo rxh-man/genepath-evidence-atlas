@@ -2,7 +2,7 @@
   {
     "caseId": "A",
     "gene": "CFTR",
-    "condition": "Cystic fibrosis",
+    "condition": "not provided",
     "accession": "VCV005039830.1",
     "sourceClassification": "Likely benign",
     "outcome": "not assessed",
@@ -22,7 +22,7 @@
   {
     "caseId": "C",
     "gene": "SMN1",
-    "condition": "Spinal muscular atrophy",
+    "condition": "not provided",
     "accession": "VCV005038473.1",
     "sourceClassification": "Likely pathogenic",
     "outcome": "not assessed",
@@ -33,7 +33,7 @@
     "caseId": "D",
     "gene": "DMD",
     "condition": "Duchenne muscular dystrophy",
-    "accession": "VCV005043104.1",
+    "accession": "VCV005043371.1",
     "sourceClassification": "Pathogenic",
     "outcome": "not assessed",
     "fetchedAt": "2026-12-04",

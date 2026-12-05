@@ -1,7 +1,7 @@
 {
   "selectionRule": "Take the first 25 qualifying records per gene (CFTR, PAH, SMN1, DMD) in the saved ClinVar API search order. Exact gene membership, a germline classification and at least one review star are required. No outcome-based selection; never pad missing records.",
-  "count": 100,
-  "fetchedAt": "2026-12-04",
+  "count": 101,
+  "fetchedAt": "2026-12-05",
   "reason": null,
   "samples": [
     {
@@ -1403,6 +1403,20 @@
       "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5035406/",
       "name": "NM_004006.3(DMD):c.8289del (p.Arg2764fs)",
       "file": "VCV005035406.1.json"
+    },
+    {
+      "caseId": "D",
+      "accession": "VCV005043371.1",
+      "gene": "DMD",
+      "condition": "Duchenne muscular dystrophy",
+      "classification": "Pathogenic",
+      "reviewStatus": "no assertion criteria provided",
+      "reviewStars": 0,
+      "selectionRule": "Fixed case: first exact-gene ClinVar record in saved search order, without a review-star filter.",
+      "fetchedAt": "2026-12-04",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5043371/",
+      "name": "NM_004006.3(DMD):c.9164-2010_9224+1587del",
+      "file": "VCV005043371.1.json"
     }
   ]
 }

@@ -48,13 +48,14 @@ describe("Public-record profile rules", () => {
     expect(profiles.map((p) => p.gene)).toEqual(["CFTR", "PAH", "SMN1", "DMD"]);
     expect(new Set(profiles.map((p) => p.accession)).size).toBe(4);
   });
-  it("selects the first qualifying API record, never a later cleaner outcome", () => {
+  it("selects the first saved API record without a review-star filter", () => {
     for (const p of profiles) {
       expect(p.selection.checked.at(-1)?.qualifies).toBe(true);
       expect(p.selection.checked.slice(0, -1).some((r) => r.qualifies)).toBe(false);
-      expect(p.reviewStars).toBeGreaterThanOrEqual(1);
-      expect(p.reviewStatus.startsWith("no assertion criteria")).toBe(false);
+      expect(p.selection.checked).toHaveLength(1);
     }
+    expect(D.accession).toBe("VCV005043371.1");
+    expect(D.reviewStars).toBe(0);
   });
   it("preserves absent frequency and patient phase instead of inventing values", () => {
     for (const p of profiles)

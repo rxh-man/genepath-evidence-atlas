@@ -8,6 +8,16 @@ class LibraryRules(unittest.TestCase):
     def test_missing_criteria_is_not_a_star(self):
         self.assertEqual(stars('no assertion criteria provided'), 0)
 
+    def test_fixed_cases_use_first_saved_record_even_without_review_stars(self):
+        for case, gene in [('A', 'CFTR'), ('B', 'PAH'), ('C', 'SMN1'), ('D', 'DMD')]:
+            ids = json.loads((ROOT / f'data/raw/sample-library/{gene}-search-order.json').read_text())
+            records = json.loads((ROOT / f'data/raw/sample-library/{gene}-summary.json').read_text())
+            first = next(records[uid] for uid in ids if gene in [g.get('symbol') for g in records[uid].get('genes', [])])
+            profile = json.loads((ROOT / f'src/lib/genepath/profiles/result_{case}.json').read_text())
+            self.assertEqual(profile['accession'], first['accession_version'])
+        self.assertEqual(profile['accession'], 'VCV005043371.1')
+        self.assertEqual(profile['reviewStars'], 0)
+
     def test_api_order_and_exact_membership(self):
         def row(gene, status='criteria provided, single submitter', classification='Pathogenic'):
             return {'genes': [{'symbol': gene}], 'germline_classification': {'description': classification, 'review_status': status}}
