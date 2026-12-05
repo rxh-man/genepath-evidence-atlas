@@ -5,6 +5,11 @@ import { useProfile } from "./profile-context";
 import { Claim } from "./story-shared";
 import { stationIds } from "@/lib/genepath/story-types";
 
+const CLAWBIO: Record<string, { name: string; version: string; use: string; url: string }> = {
+  annotation: { name: "variant-annotation", version: "0.1.0", use: "not run: does not run on Windows yet", url: "https://clawbio.ai/skills.html#variant-annotation" },
+  classification: { name: "clinical-variant-reporter", version: "0.1.0", use: "executed · acmg", url: "https://clawbio.ai/skills.html#clinical-variant-reporter" },
+  medicine: { name: "clinpgx", version: "0.1.0", use: "recorded cache read, not a new run", url: "https://clawbio.ai/skills.html#clinpgx" },
+};
 export function AgentFlow() {
   const { profile: p, unlocked } = useProfile();
   const [step, setStep] = useState(0);
@@ -34,12 +39,12 @@ export function AgentFlow() {
       <div className="station-rail">
         {stationIds.map((id, i) => {
           const logged = p.runLog.agents.find((item) => item.id === id);
-          const skill = logged?.tools.find((item) => item.url?.includes("clawbio.ai"));
+          const skill = CLAWBIO[id];
           return <Button variant="ghost" className={`station ${i === step ? "active-station" : ""}`} data-station={i} key={id} onClick={() => change(i)} aria-pressed={i === step} aria-label={`Station ${i + 1}: ${logged?.name ?? id}`}>
             <span className="station-number">{String(i + 1).padStart(2, "0")}</span>
             <strong>{logged?.name ?? id}</strong>
             <span className="skill-chip">{skill?.name ?? `GENEPATH ${id === "sign-off" ? "human review" : id}`}</span>
-            <span className="skill-meta">{skill ? `${skill.version} · MIT${id === "classification" ? " · acmg" : ""}` : "No ClawBio skill"}</span>
+            <span className="skill-meta">{skill ? `ClawBio ${skill.version} · MIT · ${skill.use}` : ""}</span>
             <span className="skill-status">{id === "annotation" ? "does not run on Windows yet" : id === "sign-off" && unlocked ? "Constructed review recorded" : logged?.status ?? "Not available"}</span>
           </Button>;
         })}
@@ -47,9 +52,10 @@ export function AgentFlow() {
       </div>
     </div>
     <div className="flow-scrubber"><ArrowLeft className="size-3" /><input type="range" min="0" max="9" value={step} onChange={(event) => change(Number(event.target.value))} aria-label="Scrub recorded agent stations" /><ArrowRight className="size-3" /></div>
+    <p className="data-note">ClawBio skills used: clinical-variant-reporter (executed for this record), clinpgx (recorded output read from cache), pubmed-summariser 0.2.0 (executed once for four gene-level searches, outside this handoff chain). variant-annotation is assigned to annotation but does not run on Windows yet.</p>
     {agent && <div className="station-detail">
       <div className="station-detail-head"><h3>{agent.name}</h3><span className="pill">{agent.human && unlocked ? "Constructed review recorded" : agent.status}</span><span className="data-note">{agent.durationMs} ms · measured {agent.human ? "gate preparation" : "execution"}</span></div>
-      <div className="station-skill-list">{agent.tools.map((tool) => tool.url ? <a key={tool.name} href={tool.url} target="_blank" rel="noreferrer"><strong>{tool.name}</strong><span>{tool.version} · MIT · Open ClawBio skill page</span></a> : <p key={tool.name}><strong>{tool.name}</strong><span>{tool.version} · No ClawBio skill</span></p>)}{agent.id === "annotation" && <p className="annotation-status">variant-annotation: does not run on Windows yet.</p>}</div>
+      <div className="station-skill-list">{agent.tools.filter((t) => !t.url).map((tool) => tool.url ? <a key={tool.name} href={tool.url} target="_blank" rel="noreferrer"><strong>{tool.name}</strong><span>{tool.version} · MIT · Open ClawBio skill page</span></a> : <p key={tool.name}><strong>{tool.name}</strong><span>{tool.version}</span></p>)}{CLAWBIO[agent.id] && <a href={CLAWBIO[agent.id]?.url} target="_blank" rel="noreferrer"><strong>ClawBio {CLAWBIO[agent.id]?.name}</strong><span>{CLAWBIO[agent.id]?.version} · MIT · {CLAWBIO[agent.id]?.use}</span></a>}</div>
       <div className="handoff-fields"><div><h4>Received</h4>{agent.received.map((file) => <span key={file}>{file}</span>)}</div><ArrowRight className="size-4" /><div><h4>Produced</h4>{agent.produced.map((file) => <span key={file}>{file}</span>)}</div></div>
       {agent.why.map((why, i) => <div key={i}><Claim text={why.decision} record={`data/runs/${p.accession}.json#runLog`} /><p className="station-reason">{why.reason}</p></div>)}
     </div>}
