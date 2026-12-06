@@ -166,9 +166,8 @@ export function HomePage() {
             as codes.
           </h1>
           <p className="hero-description">
-            Families wait, search online and find conflicting answers. Clinical teams have little
-            time to explain every gap. GENEPATH follows public genetic evidence toward a clearer
-            explanation.
+            Families wait, search online and find conflicting answers. The explanation should
+            arrive in the family's own language, with its sources and its gaps shown.
           </p>
           <div className="hero-buttons">
             <Button className="hero-button" asChild>
