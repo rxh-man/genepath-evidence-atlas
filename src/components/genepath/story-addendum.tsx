@@ -6,6 +6,8 @@ import { useProfile } from "./profile-context";
 import { routeQuestion, OWLS, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
 import { suggestionsFor, libraryLine, CHAT_NOTE, HOME_STEPS } from "@/lib/genepath/story-rules";
 import lib from "@/lib/genepath/library-count.json";
+import samples from "@/lib/genepath/samples.json";
+import inputs from "@/lib/genepath/input-library.json";
 
 export function AskDrawer() {
   const path = useRouterState({ select: (s) => s.location.pathname });
@@ -44,7 +46,20 @@ export function HomeSteps() {
     <ol>{HOME_STEPS.map(([t, d], k) => { const I = ICONS[k] ?? FlaskConical; return <li key={t}><span className="step-pic"><I /></span><span className="rank-number">0{k + 1}</span><strong>{t}</strong><p>{d}</p></li>; })}</ol>
     <p className="library-line">{libraryLine(lib.records)}</p>
     <p className="data-note">{lib.records} records, {lib.usable} usable for simulated samples. Excluded: {lib.excluded.map((e) => `${e.count} (${e.reason})`).join("; ")}. ClinVar release {lib.release}, accessed {lib.accessed}.</p>
+    <DatasetCounts />
     <Link to="/cf" className="cf-home-card"><strong>Cystic fibrosis, first case</strong><span>Plain-language CF hub, tests, life stages and questions</span></Link>
+  </section>;
+}
+
+export function DatasetCounts() {
+  return <section className="care-section" aria-label="Public dataset counts">
+    <h2>Different counts, different collections</h2>
+    <ul>
+      <li><strong>{lib.records.toLocaleString("en-US")} public records:</strong> the four-gene ClinVar GRCh38 snapshot, release {lib.release}. {lib.usable.toLocaleString("en-US")} have position and allele fields usable for simulated inputs; these are not all loaded into the picker.</li>
+      <li><strong>{samples.samples.length} evidence stories:</strong> the original {inputs.candidates.length}-record subset plus the fixed first DMD record excluded by its review-star filter. Computed from saved ClinVar order, fetched {samples.fetchedAt}.</li>
+      <li><strong>{inputs.simulatedInputs.length} picker inputs:</strong> the complete records in the original {inputs.candidates.length}-record matching subset. {inputs.candidates.length - inputs.simulatedInputs.length} lack required fields and are excluded. The additional DMD story is not in this matching subset.</li>
+    </ul>
+    <Button asChild variant="outline"><Link to="/evidence-data">See the public records and CSV<ArrowRight /></Link></Button>
   </section>;
 }
 
@@ -65,7 +80,7 @@ export function HowThisHappened() {
     <ol className="how-people">
       <li><strong>The lab</strong><p>A lab reads the sample and writes a list of letters, as a lab report. Here the letters come from a public record, not a person.</p></li>
       <li><strong>The software</strong><p>It finds the gene and the position, then checks public records. Each step is an owl:</p><ul>{OWLS.map((o) => <li key={o.id}><b>{o.name}</b>: {o.role}</li>)}</ul></li>
-      <li><strong>The clinician</strong><p>The clinician checks the gaps, presses three gates, and decides whether the family explanation can be shared.</p></li>
+      <li><strong>The clinician</strong><p>The clinician checks classification, the three separate medicine facts, family wording and readiness. All four review checks are required before the family explanation can be shared. The three animated gates are only a picture of the journey, not approval.</p></li>
       <li><strong>The family</strong><p>The family reads the story, asks questions and brings them to the care team. If something does not fit your child, tell the care team. They can check it again.</p></li>
     </ol>
     <h3>How this story was made</h3>

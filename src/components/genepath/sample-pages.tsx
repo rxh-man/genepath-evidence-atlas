@@ -10,6 +10,7 @@ import { useProfile } from "./profile-context";
 import { AgentFlow } from "./agent-flow";
 import { CareSection, Claim, JourneyNav, ResearchBriefing, ReviewNext } from "./story-shared";
 import { FamilyHelpSection } from "./family-help";
+import { DatasetCounts } from "./story-addendum";
 import { NO_SECOND_CF } from "@/lib/genepath/addendum-rules";
 import { SELECTION_RULE, LIBRARY_NOTE, SECOND_CF_RULE, secondCfRecord } from "@/lib/genepath/cf-rules";
 const GeneViewer = lazy(() => import("./gene-viewer"));
@@ -36,6 +37,7 @@ export function SamplesPage() {
     <div className="page-heading"><div className="container"><div className="eyebrow">Track 1: rare and paediatric disease</div><h1>Public sample library.</h1><p>Real genetic records. A separate evidence story for every accession.</p><div className="page-heading-bottom"><span className="data-note">{library.count} records · computed from the ClinVar snapshot · {library.fetchedAt}</span><span className="pill">No patient data</span></div></div></div>
     <div className="container page-content">
       <div className="notice">Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.</div>
+      <DatasetCounts />
       <div className="sample-filters"><div className="sample-search"><label htmlFor="sample-search">Search records</label><div><Search className="size-4" /><Input id="sample-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Gene, accession or condition" /></div></div>
         <Filter label="Genes" value={gene} values={[...new Set(library.samples.map((item) => item.gene))]} onChange={setGene} />
         <Filter label="Conditions" value={condition} values={[...new Set(library.samples.map((item) => item.condition))]} onChange={setCondition} />

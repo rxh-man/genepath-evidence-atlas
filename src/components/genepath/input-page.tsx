@@ -1,4 +1,4 @@
-import { HowThisHappened } from "./story-addendum";
+import { DatasetCounts, HowThisHappened } from "./story-addendum";
 import { useRef, useState, type ChangeEvent } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Dna, FileCheck2, FileUp, Search, Shuffle } from "lucide-react";
@@ -185,6 +185,7 @@ export function UploadPage() {
         <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Pick a simulated sample</h2><p>Draw from {simulatedInputs.length} inputs generated only from complete fields in the public library. The source accession is always shown.</p>{shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Pick another" : "Pick a simulated sample"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
+      <DatasetCounts />
       {error && <div className="input-error" role="alert"><h2>The check failed and the run stopped.</h2><p>{error}</p><p>No match or story was started. Choose a valid VCF or draw a simulated input.</p></div>}
       {processed && <div ref={storyRef} className="processed-story" id="input-story">
         <FamilyFirst processed={processed} />

@@ -532,7 +532,12 @@ export function FamilyPage() {
     <div className="container page-content">
       {p && <JourneyNav />}
       <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
-      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>This public-record explanation awaits clinician review.</h2><p>{p.gene} · {p.accession} is not a real <Glossary term="patient" definition="A person receiving care. The records on this site are public and do not describe a patient.">patient</Glossary>'s result. A constructed <Glossary term="clinician review" definition="A human review recorded for this constructed public-record profile, not a real clinical approval.">clinician review</Glossary> must be recorded before this family explanation and guidance are shown.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+      {p && <>
+        <HowThisHappened />
+        <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars /></section>
+        {!unlocked && <section className="care-section"><h2>Family report preview</h2><p>The public-record layout and charts are available now. The reviewed explanation, care guidance and final PDF require all four clinician review checks. Review is held only for this visit; refreshing or changing the record clears it.</p><Button asChild variant="outline"><Link to="/report">Preview the report with charts<ArrowRight /></Link></Button></section>}
+      </>}
+      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>The reviewed family explanation awaits clinician review.</h2><p>The public story and charts above remain available. A constructed review of {p.gene} · {p.accession} is required before releasing its family explanation, guidance and final PDF. This is not a real patient's result.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
         <h2>Clinician reviewed on {approval?.reviewedAt?.slice(0, 10)}</h2><p className="data-note">Simulated review for this public-record example, not a real clinical sign-off.</p>
         <div className="notice"><LockKeyholeOpen className="size-4" />Review recorded for {p.gene} · {p.accession}. No real patient data.</div>
         <p className="family-plain-intro">Here is what the public record says, in plain words.</p>
@@ -541,7 +546,6 @@ export function FamilyPage() {
         <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
         <FamilyHelpful gene={p.gene} />
         <CareSection family />
-        <HowThisHappened />
         <FamilyReportButtons />
         {p.gene === "CFTR" && <Button asChild variant="outline"><Link to="/cf-checklist">Build a family question list<ArrowRight /></Link></Button>}
         <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>

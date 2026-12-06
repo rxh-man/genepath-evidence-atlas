@@ -1,5 +1,10 @@
 # GENEPATH
 
+## Family visibility and dataset clarity
+- [x] Show the public workflow, charts and an unreviewed report preview before release; keep care guidance and final PDF gated.
+- [x] Explain the full snapshot, story subset and picker counts without changing source data.
+- [x] Verify the unreleased and four-check released family flow.
+
 ## Local open-genomics workflow
 - [ ] Apply the requested raw-data ignore rules: platform-managed ignore file rejects agent edits; explicitly exclude raw files from this commit meanwhile.
 - [x] Audit the pinned ClawBio catalogue and document Windows support before creating skills.

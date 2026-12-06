@@ -42,20 +42,20 @@ export function PositionPlot({ gene, position }: { gene: string; position?: numb
 export function ReportTemplate() {
   const { profile: p, unlocked, approval } = useProfile();
   if (!p) return <div className="container page-content"><p className="data-note">Loading the selected public record.</p></div>;
-  if (!unlocked) return <div className="container page-content"><h1>The report opens after clinician review.</h1><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div>;
   const v = p.variants[0];
   return <div className="container page-content">
-    <div className="report-actions no-print"><Button onClick={() => window.print()}><Printer />Save as PDF</Button><span className="data-note">Choose "Save as PDF" in the print window.</span></div>
+    {!unlocked && <div className="notice no-print"><strong>Unreviewed public-record preview.</strong> The final PDF and care-team next steps await all four clinician review checks. <Button asChild variant="outline"><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div>}
+    <div className="report-actions no-print"><Button disabled={!unlocked} onClick={() => window.print()}><Printer />Save as PDF</Button><span className="data-note">{unlocked ? 'Choose "Save as PDF" in the print window.' : "Final PDF available after review."}</span></div>
     <article className="report-sheet">
       <header className="report-head">
         <h1>GENEPATH PUBLIC RECORD REPORT</h1>
-        <dl><div><dt>Record</dt><dd>{p.accession}</dd></div><div><dt>Gene</dt><dd>{p.gene}</dd></div><div><dt>Position</dt><dd>chr{v?.chromosome} {v?.position} ({v?.assembly})</dd></div><div><dt>Record date</dt><dd>{v?.fetchedAt ?? "pending"}</dd></div><div><dt>Reviewed</dt><dd>{approval?.reviewedAt?.slice(0, 10)} (simulated review)</dd></div><div><dt>Data</dt><dd>Public ClinVar, no patient data</dd></div></dl>
+        <dl><div><dt>Record</dt><dd>{p.accession}</dd></div><div><dt>Gene</dt><dd>{p.gene}</dd></div><div><dt>Position</dt><dd>chr{v?.chromosome} {v?.position} ({v?.assembly})</dd></div><div><dt>Record date</dt><dd>{v?.fetchedAt ?? "pending"}</dd></div><div><dt>Reviewed</dt><dd>{unlocked ? `${approval?.reviewedAt?.slice(0, 10)} (simulated review)` : "Not yet reviewed"}</dd></div><div><dt>Data</dt><dd>Public ClinVar, no patient data</dd></div></dl>
       </header>
       <div className="report-result"><span>What the record says</span><strong>{p.sourceClassification}</strong></div>
       <section><h2>About this record</h2><p>This report follows public record {p.accession} for a change in the {p.gene} gene. It is not a test result for a person, and it is not a clinical result.</p></section>
       <section><h2>What the public records show</h2><PositionPlot gene={p.gene} position={v?.position ?? null} /><ClassBars /></section>
       <section><h2>What is still unknown</h2><p>GENEPATH's own check is {p.outcome}. No personal genotype, symptoms or verified population frequency was used. {ACCURACY}</p></section>
-      <section><h2>Next steps</h2><ul><li>Bring this report to the care team and ask what it means for your child.</li>{p.gene === "CFTR" && cfQuestions.slice(0, 3).map((q) => <li key={q.id}>{q.text}</li>)}</ul></section>
+      <section><h2>Next steps</h2>{unlocked ? <ul><li>Bring this report to the care team and ask what it means for your child.</li>{p.gene === "CFTR" && cfQuestions.slice(0, 3).map((q) => <li key={q.id}>{q.text}</li>)}</ul> : <p>Family guidance awaits clinician review of this accession.</p>}</section>
       <section><h2>More information</h2><p>ClinVar record: {p.clinvarUrl}</p><p>MedlinePlus Genetics: https://medlineplus.gov/genetics/</p></section>
       <footer className="report-foot">{DISCLAIMER}</footer>
     </article>

@@ -51,3 +51,5 @@ use the editor.
 - Mount the bundled 3D schematic only in client-rendered story routes with lazy imports and a vector still fallback, so WebGL never enters SSR and reduced motion has no rotating scene.
 - Owl agents, gates, parent-question routing and PDF sections live in src/lib/genepath/addendum-rules.ts; owl status comes from recorded run data, and /ask answers only from Verified items in public/data/cf_knowledge.json, so unsourced items stay questions.
 - The Ask GENEPATH drawer lives in the site shell (in-memory only) and the home library count comes from scripts/build_library_and_knowledge.py output; never hand-edit counts.
+- Public workflow, aggregate charts and unreviewed report previews remain visible before review; family care guidance and final PDF actions require accession-bound release, so public context is not mistaken for clinical approval.
+- Show snapshot, story and picker counts from their respective generated datasets together; they cover different collections and must not be presented as interchangeable totals.
