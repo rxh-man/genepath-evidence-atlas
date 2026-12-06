@@ -33,6 +33,7 @@ use the editor.
 
 ## Application architecture
 
+- Keep the second-opinion concept route presentation-only; replay remounts a CSS-only sequential flow with reduced-motion disabled animation, never a patient-processing action.
 - Keep the business page informational and reuse shell translation; future patient workflows stay labelled and disconnected from upload, payment and account actions to avoid implying deployment.
 - Keep the public-record prototype frontend-only with an in-memory, run-bound constructed review; no personal data is collected or persisted.
 - Generate one independent result file per public-record case with the offline Python pipeline; lazily load only the selected case and reset review state on changes to prevent mixed evidence.

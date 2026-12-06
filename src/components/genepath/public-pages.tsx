@@ -298,6 +298,11 @@ export function HomePage() {
               title: "How this could become a service",
               text: "Hypotheses, risks and planned steps before any patient use. Planned, not built.",
             },
+            {
+              path: "/second-opinion" as const,
+              title: "Second opinion, planned",
+              text: "Parents can ask for a clinician-reviewed explanation of a sample. This is planned, not built.",
+            },
           ].map((r) => (
             <Link key={r.path} className="report-card" to={r.path}>
               <h3>{r.title}</h3>

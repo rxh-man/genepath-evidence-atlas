@@ -27,6 +27,7 @@ import { Route as PitchRouteImport } from './routes/pitch'
 import { Route as ReportRouteImport } from './routes/report'
 import { Route as RunRouteImport } from './routes/run'
 import { Route as SamplesRouteImport } from './routes/samples'
+import { Route as SecondOpinionRouteImport } from './routes/second-opinion'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as StoryRouteImport } from './routes/story'
@@ -123,6 +124,11 @@ const SamplesRoute = SamplesRouteImport.update({
   path: '/samples',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SecondOpinionRoute = SecondOpinionRouteImport.update({
+  id: '/second-opinion',
+  path: '/second-opinion',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SkillsRoute = SkillsRouteImport.update({
   id: '/skills',
   path: '/skills',
@@ -168,6 +174,7 @@ export interface FileRoutesByFullPath {
   '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
+  '/second-opinion': typeof SecondOpinionRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
   '/story': typeof StoryRoute
@@ -193,6 +200,7 @@ export interface FileRoutesByTo {
   '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
+  '/second-opinion': typeof SecondOpinionRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
   '/story': typeof StoryRoute
@@ -219,6 +227,7 @@ export interface FileRoutesById {
   '/report': typeof ReportRoute
   '/run': typeof RunRoute
   '/samples': typeof SamplesRoute
+  '/second-opinion': typeof SecondOpinionRoute
   '/skills': typeof SkillsRoute
   '/sources': typeof SourcesRoute
   '/story': typeof StoryRoute
@@ -246,6 +255,7 @@ export interface FileRouteTypes {
     | '/report'
     | '/run'
     | '/samples'
+    | '/second-opinion'
     | '/skills'
     | '/sources'
     | '/story'
@@ -271,6 +281,7 @@ export interface FileRouteTypes {
     | '/report'
     | '/run'
     | '/samples'
+    | '/second-opinion'
     | '/skills'
     | '/sources'
     | '/story'
@@ -296,6 +307,7 @@ export interface FileRouteTypes {
     | '/report'
     | '/run'
     | '/samples'
+    | '/second-opinion'
     | '/skills'
     | '/sources'
     | '/story'
@@ -322,6 +334,7 @@ export interface RootRouteChildren {
   ReportRoute: typeof ReportRoute
   RunRoute: typeof RunRoute
   SamplesRoute: typeof SamplesRoute
+  SecondOpinionRoute: typeof SecondOpinionRoute
   SkillsRoute: typeof SkillsRoute
   SourcesRoute: typeof SourcesRoute
   StoryRoute: typeof StoryRoute
@@ -457,6 +470,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SamplesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/second-opinion': {
+      id: '/second-opinion'
+      path: '/second-opinion'
+      fullPath: '/second-opinion'
+      preLoaderRoute: typeof SecondOpinionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/skills': {
       id: '/skills'
       path: '/skills'
@@ -514,6 +534,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReportRoute: ReportRoute,
   RunRoute: RunRoute,
   SamplesRoute: SamplesRoute,
+  SecondOpinionRoute: SecondOpinionRoute,
   SkillsRoute: SkillsRoute,
   SourcesRoute: SourcesRoute,
   StoryRoute: StoryRoute,

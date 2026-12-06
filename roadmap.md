@@ -1,5 +1,12 @@
 # GENEPATH
 
+## Second-opinion concept
+- [x] Add the how-it-works page, three audience cards, labelled five-step flow and prerequisite box without data collection.
+- [x] Add the home card linking to /second-opinion.
+- [x] Check navigation, replay, reduced motion, phone layout and absence of forms or payment controls.
+
+Verified the home card, all five planned steps and four not-yet-started prerequisites. CSS flow finishes after one pass, replays on click and has no animation under reduced motion. No form, file input or payment action appears; phone layout has no overflow, no browser errors and three routing tests pass. Preview only.
+
 ## Business service outline
 - [x] Add /business with hypotheses, labelled planned workflow, prerequisites and risks.
 - [x] Link from home, footer and pitch section 07.

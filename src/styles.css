@@ -3111,3 +3111,18 @@ main { padding-bottom: 5rem; }
 @keyframes rung-pulse { 50% { opacity: .35; } }
 @keyframes scan-sweep { to { transform: translateX(680px); } }
 @media (prefers-reduced-motion: reduce) { .helix-rung, .scan-beam { animation: none; } }
+
+.opinion-page .pill { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+.opinion-flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; margin-block: 2rem; }
+.opinion-step { min-width: 0; border: 1px solid var(--border); border-radius: .5rem; padding: 1.2rem; background: var(--card); animation: opinion-highlight 1s ease-in-out 1 both; }
+.opinion-step:nth-child(2) { animation-delay: 1s; }
+.opinion-step:nth-child(3) { animation-delay: 2s; }
+.opinion-step:nth-child(4) { animation-delay: 3s; }
+.opinion-step:nth-child(5) { animation-delay: 4s; }
+.opinion-step-top { display: flex; justify-content: space-between; align-items: center; color: var(--primary); margin-bottom: 1rem; }
+.opinion-number { font-size: 2rem; font-weight: 650; }
+.opinion-step h3 { font-size: 1.1rem; margin-bottom: .8rem; overflow-wrap: anywhere; }
+.opinion-step p { font-size: .9rem; line-height: 1.7; margin-top: 1rem; color: var(--muted-foreground); }
+@keyframes opinion-highlight { 0%, 100% { background: var(--card); border-color: var(--border); } 35%, 65% { background: var(--teal-soft); border-color: var(--primary); } }
+@media (max-width: 1000px) { .opinion-flow { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .opinion-step { animation: none; } }
