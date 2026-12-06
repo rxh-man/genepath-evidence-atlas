@@ -1,7 +1,5 @@
-import logo from "@/assets/clawbio-logo.png.asset.json";
-
 export function ClawBioLogo() {
-  return <img src={logo.url} alt="" aria-hidden="true" className="clawbio-mark inline-block dark:invert" />;
+  return <img src="/clawbio-logo.webp" alt="" aria-hidden="true" className="clawbio-mark inline-block dark:invert" />;
 }
 
 export function PoweredByClawBio({ prominent = false }: { prominent?: boolean }) {

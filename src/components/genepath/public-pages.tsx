@@ -1005,7 +1005,7 @@ export function SkillsPage() {
       <div className="container page-content">
         <CaseSelector />
         <PoweredByClawBio />
-        <p className="data-note">ClawBio logo used with [permission to confirm].</p>
+        <p className="data-note">ClawBio logo used with permission.</p>
         <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
         <section className="actual-skill-runs" aria-labelledby="actual-skills-title"><div className="eyebrow">Execution evidence</div><h2 id="actual-skills-title">Skills that actually ran</h2><div className="actual-skill-grid">
           <a href="https://clawbio.ai/skills.html#clinical-variant-reporter" target="_blank" rel="noreferrer"><strong>clinical-variant-reporter</strong><span>Version 0.1.0 · command acmg · MIT</span><p>The pinned classification engine ran for saved public records with explicit positions and bases. Incomplete independent evidence remains withheld.</p></a>

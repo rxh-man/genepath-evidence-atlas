@@ -57,3 +57,4 @@ use the editor.
 - Keep detailed owl roles on the workflow stage; the family page uses six collapsed sourced learning chapters and a workflow link, while the story links two introductory CF facts to avoid repeating agent descriptions.
 - Generate input missing-field labels offline from saved accession runs and matching records; search and condition filters never change the source collections or fabricate coordinates.
 - ClawBio genome services are external links only, with no embed, input transfer or query data; attribution must not imply that GENEPATH's local question retrieval runs through that service.
+- Serve the shared ClawBio mark and favicon as local public WebP files so external hosting does not require Lovable's asset proxy.
