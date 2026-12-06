@@ -45,15 +45,29 @@ const CF_TOPICS = [
   ["condition", "What CF is"],
   ["genetics", "The CFTR gene"],
   ["gene-basics", "Genes and variants"],
-  ["tests", "Sweat testing"],
+  ["tests", "Newborn screening and sweat testing"],
   ["genetic-tests", "Genetic tests and their limits"],
   ["classification", "Variant classifications: uncertainty"],
   ["treatment", "Medicine classes"],
   ["life", "Questions at different life stages"],
 ] as const;
 export function cfTopics(items: Knowledge[]) {
-  return CF_TOPICS.map(([id, title]) => ({ id, title, facts: items.filter((item) => item.topic === id && sourcedFact(item)).slice(0, 4) }))
+  return CF_TOPICS.map(([id, title]) => ({ id, title, facts: items.filter((item) => (item.topic === id || (id === "tests" && item.topic === "screening")) && sourcedFact(item)).slice(0, 4) }))
     .filter((topic) => topic.facts.length >= 2);
+}
+const FAMILY_CHAPTERS = [
+  { id: "condition", title: "What cystic fibrosis is", ids: ["mlp-08", "mlp-09", "mlp-10", "mlp-12"] },
+  { id: "gene", title: "The CFTR gene in plain words", ids: ["mlp-01", "mlp-02", "mlp-03", "mlp-04"] },
+  { id: "inheritance", title: "How CF is passed on (inheritance)", ids: ["family-20261206-01", "family-20261206-02"] },
+  { id: "testing", title: "How CF is tested: newborn screening, sweat test and genetic test", ids: ["family-20261206-13", "checked-20261206-05", "checked-20261206-07", "checked-20261206-09"] },
+  { id: "treatment", title: "Treatments: what each medicine class targets", ids: ["family-20261206-05", "family-20261206-06", "family-20261206-07", "family-20261206-08"] },
+  { id: "life", title: "Living with CF: newborn, child, teenager and adult", ids: ["family-20261206-09", "family-20261206-10", "family-20261206-11", "family-20261206-12"] },
+] as const;
+export function familyChapters(items: Knowledge[]) {
+  return FAMILY_CHAPTERS.map((chapter) => ({ ...chapter, facts: chapter.ids.flatMap((id) => {
+    const item = items.find((candidate) => candidate.id === id && sourcedFact(candidate));
+    return item ? [item] : [];
+  }) })).filter((chapter) => chapter.facts.length >= 2);
 }
 export const PERSONAL_REPLY = "Please do not share personal or medical details here. This tool answers general questions only.";
 export const CARE_TEAM_REPLY = "This needs your care team. Here is what to ask them.";

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "family-20261206-01",
+    "claim": "This condition is inherited in an autosomal recessive pattern, which means both copies of the gene in each cell have mutations.",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "year_basis": "Saved MedlinePlus condition metadata",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-02",
+    "claim": "The parents of an individual with an autosomal recessive condition each carry one copy of the mutated gene, but they typically do not show signs and symptoms of the condition.",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "year_basis": "Saved MedlinePlus condition metadata",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-03",
+    "claim": "The blood test checks for levels of immunoreactive trypsinogen (IRT), a chemical made by the pancreas.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/diagnosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "c91b84edab21dd1728bcfb71d81e34bf41dc7880bd15d6e2409820b35bd0a92b",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-04",
+    "claim": "However, most babies with high levels of IRT do not have cystic fibrosis.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/diagnosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "c91b84edab21dd1728bcfb71d81e34bf41dc7880bd15d6e2409820b35bd0a92b",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-05",
+    "claim": "Antibiotics prevent or treat lung infections and improve lung function.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/treatment",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "7b3e6fccded29a5bbb78384749b092d7030ebdab880f67ec3da4f4266bd8291f",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-06",
+    "claim": "Bronchodilators relax and open airways.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/treatment",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "7b3e6fccded29a5bbb78384749b092d7030ebdab880f67ec3da4f4266bd8291f",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-07",
+    "claim": "Mucus thinners make it easier to clear the mucus from your airways.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/treatment",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "7b3e6fccded29a5bbb78384749b092d7030ebdab880f67ec3da4f4266bd8291f",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-08",
+    "claim": "CFTR modulators make faulty CFTR proteins work better.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/treatment",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "7b3e6fccded29a5bbb78384749b092d7030ebdab880f67ec3da4f4266bd8291f",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+    "licence_basis": "Opened federal-government content-reuse rule; government text, no third-party image copied."
+  },
+  {
+    "id": "family-20261206-09",
+    "claim": "Some affected babies have meconium ileus, a blockage of the intestine that occurs shortly after birth.",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "reused_checked_claim": "mlp-17",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "family-20261206-10",
+    "claim": "Problems with digestion can lead to diarrhea, malnutrition, poor growth, and weight loss.",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "reused_checked_claim": "mlp-22",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "family-20261206-11",
+    "claim": "In adolescence or adulthood, a shortage of insulin can cause a form of diabetes known as cystic fibrosis-related diabetes mellitus (CFRDM).",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "reused_checked_claim": "mlp-23",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "family-20261206-12",
+    "claim": "Adults with cystic fibrosis experience health problems affecting the respiratory, digestive, and reproductive systems.",
+    "source_url": "https://medlineplus.gov/genetics/condition/cystic-fibrosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "aacc1c5ad67f600854d3f0814d0439c8e8b699b9bdec18e8d6e2c28d201eed61",
+    "reused_checked_claim": "mlp-26",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "family-20261206-13",
+    "claim": "The blood test checks for levels of immunoreactive trypsinogen (IRT), a chemical made by the pancreas. In people who have cystic fibrosis, IRT tends to be high. However, most babies with high levels of IRT do not have cystic fibrosis.",
+    "source_url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis/diagnosis",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "c91b84edab21dd1728bcfb71d81e34bf41dc7880bd15d6e2409820b35bd0a92b",
+    "year_basis": "Page states Last updated on November 15, 2024",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  }
+]

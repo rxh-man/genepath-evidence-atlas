@@ -1,4 +1,4 @@
-import { ClawBio } from "./clawbio-logo";
+import { ClawBio, PoweredByClawBio } from "./clawbio-logo";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import {
@@ -68,6 +68,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               ))}
             </nav>
             <div className="header-actions">
+              <PoweredByClawBio prominent />
               <span className="public-badge">
                 <span className="status-dot" />
                 PUBLIC RECORDS
@@ -112,6 +113,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <div className="footer-brand">
                 GENEPATH<span className="brand-dot">.</span>
                 <p>Evidence before conclusions.</p>
+                <PoweredByClawBio prominent />
               </div>
               <nav className="footer-links" aria-label="Footer navigation">
                 <Link to="/upload">Start input</Link>

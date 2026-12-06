@@ -1,4 +1,4 @@
-import { ClawBio } from "./clawbio-logo";
+import { ClawBio, PoweredByClawBio } from "./clawbio-logo";
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import {
@@ -34,6 +34,7 @@ import { DatasetCounts, HomeSteps, HowThisHappened, RawLibraryFile } from "./sto
 import { ClassBars, PositionPlot } from "./report-template";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
+import { FamilyLearningPath } from "./family-learning";
 
 function Tag({ children, warning = false }: { children: React.ReactNode; warning?: boolean }) {
   return <span className={`pill ${warning ? "warning" : ""}`}>{children}</span>;
@@ -389,6 +390,7 @@ export function WalkthroughPage() {
   return <>
     <Heading title="From record to review." description="Follow the recorded handoffs for this public sample, then review the evidence before opening its family explanation." />
     <div className="container page-content">
+      <PoweredByClawBio />
       {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow /><AgentTeam /><TravellingReport />
         <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p>
         <details className="recorded-console-details"><summary>Full recorded console</summary><Replay /></details>
@@ -517,9 +519,10 @@ export function FamilyPage() {
     <div className="container page-content">
       {p && <JourneyNav />}
       <DatasetCounts />
-      <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
+      <PoweredByClawBio />
+      <FamilyLearningPath />
       {p && <>
-        <HowThisHappened />
+        <HowThisHappened compact />
         <WordsUsedHere />
         <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars /></section>
         {!unlocked && <section className="care-section"><h2>Family report preview</h2><p>The public-record layout and charts are available now. The reviewed explanation, care guidance and final PDF require all four clinician review checks. Review is held only for this visit; refreshing or changing the record clears it.</p><Button asChild variant="outline"><Link to="/report">Preview the report with charts<ArrowRight /></Link></Button></section>}
@@ -770,6 +773,7 @@ export function SourcesPage() {
         description="Qatar institutions first, then Qatar-authored paper metadata and international records. Exact claim verification is separate from source access."
       />
       <div className="container page-content">
+        <PoweredByClawBio />
         <CaseSelector />
         <SourceList />
       </div>
@@ -1000,6 +1004,8 @@ export function SkillsPage() {
       />
       <div className="container page-content">
         <CaseSelector />
+        <PoweredByClawBio />
+        <p className="data-note">ClawBio logo used with [permission to confirm].</p>
         <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
         <section className="actual-skill-runs" aria-labelledby="actual-skills-title"><div className="eyebrow">Execution evidence</div><h2 id="actual-skills-title">Skills that actually ran</h2><div className="actual-skill-grid">
           <a href="https://clawbio.ai/skills.html#clinical-variant-reporter" target="_blank" rel="noreferrer"><strong>clinical-variant-reporter</strong><span>Version 0.1.0 · command acmg · MIT</span><p>The pinned classification engine ran for saved public records with explicit positions and bases. Incomplete independent evidence remains withheld.</p></a>

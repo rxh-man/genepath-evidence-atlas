@@ -7,6 +7,7 @@ import { Glossary } from "./family-help";
 import { OWLS, OWL_REASON, GATES, owlLine, owlStatus, routeQuestion, cfTopics, ACCURACY, DISCLAIMER, MATCH_SENTENCE, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
 import { cfQuestions } from "@/lib/genepath/cf-rules";
 import { classificationRuleRows } from "@/lib/genepath/classification-rules";
+import { PoweredByClawBio } from "./clawbio-logo";
 
 const reduced = () => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -156,6 +157,12 @@ export function AskPage() {
   return <>
     <div className="page-heading"><div className="container"><div className="eyebrow">GENEPATH Conversational AI</div><h1>Ask a general CF question.</h1><p>Answers come from the verified sources listed. This is not medical advice.</p></div></div>
     <div className="container page-content">
+      <PoweredByClawBio />
+      <section className="conversational-genome"><h2>Conversational genome, by ClawBio</h2>
+        <p>External links only. GENEPATH does not send any input, file or genotype to ClawBio; the questions below use GENEPATH's checked public sources.</p>
+        <div className="hero-buttons"><Button asChild variant="outline"><a href="https://docs.clawbio.ai/tutorials/conversational-genome/" target="_blank" rel="noreferrer">Read the ClawBio tutorial<ArrowRight /></a></Button><Button asChild variant="outline"><a href="https://conversational.clawbio.ai" target="_blank" rel="noreferrer">Open Conversational Genome<ArrowRight /></a></Button></div>
+        <p className="data-note">The external service returned an unavailable-deployment message when checked on 6 December 2026.</p>
+      </section>
       <div className="notice">Nothing is stored: no cookies, no saved chat. Please do not share a child's name, birth date, results or medical details.</div>
       <div className="ask-pickers"><label>Age <select value={age} onChange={(e) => setAge(e.target.value)}>{["all", "newborn", "infant", "child", "teen", "adult"].map((a) => <option key={a}>{a}</option>)}</select></label><label>Treatment stage <select value={stage} onChange={(e) => setStage(e.target.value)}>{["all", "starting", "planning", "ongoing"].map((a) => <option key={a}>{a}</option>)}</select></label></div>
       <div className="ask-prebuilt">{prebuilt.map((t) => <Button key={t} variant="outline" size="sm" onClick={() => ask(t)}>{t}</Button>)}</div>

@@ -11,7 +11,7 @@ import { Claim, JourneyNav, ResearchBriefing } from "./story-shared";
 import { FactButton } from "./evidence-drawer";
 import { SHUFFLE_MS, sampleLabel } from "@/lib/genepath/addendum-rules";
 import libraryData from "@/lib/genepath/input-library.json";
-import { storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
+import { storyInputFor, storyInputs, filterStories, INPUT_COUNT_LINE } from "@/lib/genepath/simulated-inputs";
 import { SimulatedRecordCard } from "./simulated-record";
 
 const libraryAccessions = libraryData.candidates.map((candidate) => candidate.accession);
@@ -132,6 +132,9 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
   const [selectedAccession, setSelectedAccession] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [search, setSearch] = useState("");
+  const [condition, setCondition] = useState("all");
+  const filteredStories = filterStories(search, condition);
   const storyRef = useRef<HTMLDivElement>(null);
 
   function start(text: string, fileName: string, source: InputSource) {
@@ -212,7 +215,13 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
       <div className="notice">Built from public genetic records. No patient data is used. Files chosen on this page stay in browser memory and disappear when the page is closed or refreshed.</div>
       <div className="input-options">
         <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Checked in this browser and never sent to a server. Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
-        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Choose any evidence story</h2><p>Pick any story below. Complete records build a simulated input; unavailable items show exactly which public fields are missing.</p><label htmlFor="story-input">Evidence story</label><select id="story-input" className="search-input" value={selectedAccession} onChange={(event) => chooseStory(event.target.value)} disabled={busy}><option value="">Select a record</option>{storyInputs.map((story) => <option key={story.sample.accession} value={story.sample.accession}>{story.sample.gene} · {story.sample.accession}{story.unavailableReason ? " · input unavailable" : ""}</option>)}</select>{shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Draw another complete input" : "Draw a complete input"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
+        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Choose any evidence story</h2>
+          <p>{INPUT_COUNT_LINE}</p><p className="data-note"><a className="text-link" href="/data/samples.json" target="_blank" rel="noreferrer">Computed from saved stories</a> and <a className="text-link" href="/data/input-library.json" target="_blank" rel="noreferrer">matching fields</a>.</p>
+          <label htmlFor="story-search">Search public stories</label><Input id="story-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Gene, condition, classification or accession" />
+          <label htmlFor="story-condition">Condition</label><select id="story-condition" className="search-input" value={condition} onChange={(event) => setCondition(event.target.value)}><option value="all">All conditions</option>{[...new Set(storyInputs.map((story) => story.sample.condition))].sort().map((value) => <option key={value} value={value}>{value}</option>)}</select>
+          <label htmlFor="story-input">Evidence story · {filteredStories.length} matching records</label><select id="story-input" className="search-input" value={selectedAccession} onChange={(event) => chooseStory(event.target.value)} disabled={busy}><option value="">Select a record</option>{filteredStories.map((story) => <option key={story.sample.accession} value={story.sample.accession}>{story.sample.gene} · {story.sample.condition} · {story.sample.classification} · {story.sample.accession}{story.unavailableReason ? ` · ${story.unavailableReason}` : ""}</option>)}</select>
+          {filteredStories.length === 0 && <p role="status">No public stories match these filters.</p>}
+          {shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Draw another complete input" : "Draw a complete input"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
       <DatasetCounts />

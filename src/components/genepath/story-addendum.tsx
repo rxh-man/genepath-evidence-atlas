@@ -57,7 +57,7 @@ export function DatasetCounts() {
   </section>;
 }
 
-export function HowThisHappened() {
+export function HowThisHappened({ compact = false }: { compact?: boolean }) {
   const { profile: p } = useProfile();
   if (!p) return null;
   const v = p.variants[0];
@@ -70,6 +70,7 @@ export function HowThisHappened() {
     ["GENEPATH check", p.outcome, `GENEPATH run ${p.runId}`],
   ];
   return <section className="how-happened" aria-labelledby="how-happened">
+    {compact ? <Link to="/run" className="text-link">How this was made<ArrowRight className="inline size-3" /></Link> : <>
     <h2 id="how-happened">How this happened</h2>
     <ol className="how-people">
       <li><strong>The lab</strong><p>A lab writes a list of genetic letters. In this example, that list comes from a public record, not a person.</p></li>
@@ -78,7 +79,7 @@ export function HowThisHappened() {
     </ol>
     <h3>How this story was made</h3>
     <ul className="how-facts">{facts.map(([k, val, s]) => <li key={k}><b>{k}:</b> {val} <span className="data-note">({s})</span></li>)}</ul>
-    <p>The words were written from these facts. Nothing was added that is not in a source.</p>
+    <p>The words were written from these facts. Nothing was added that is not in a source.</p></>}
     <section className="change-over-time"><h3>What can change over time</h3><p>ClinVar fetch date: {v?.fetchedAt ?? p.createdAt}. Records can be reclassified as submitters add or review evidence. <a className="text-link" href={p.clinvarUrl} target="_blank" rel="noreferrer">Check this record on ClinVar<ArrowRight className="inline size-3" /></a></p></section>
     <section className="clinic-question-card"><h3>Bring these three questions to the clinic</h3><ol>{CLINIC_QUESTIONS.map((question) => <li key={question}>{question}</li>)}</ol></section>
     <Link to="/evidence" className="data-note">See the evidence <ArrowRight className="inline size-3" /></Link>

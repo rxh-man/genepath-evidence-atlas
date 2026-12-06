@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import result from "@/lib/genepath/profiles/result_A.json";
 import knowledge from "../../public/data/cf_knowledge.json";
-import { CARE_TEAM_REPLY, GATES, NO_ANSWER, routeQuestion, cfTopics, sourcedFact, type Knowledge } from "@/lib/genepath/addendum-rules";
+import { CARE_TEAM_REPLY, GATES, NO_ANSWER, routeQuestion, cfTopics, familyChapters, sourcedFact, type Knowledge } from "@/lib/genepath/addendum-rules";
 import { classificationRuleRows } from "@/lib/genepath/classification-rules";
 import { DATASET_BREAKDOWN, DATASET_HEADLINE, REVIEW_CHECKS } from "@/lib/genepath/cf-rules";
-import { storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
+import { filterStories, storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
 
 const items = knowledge as Knowledge[];
 
@@ -18,15 +18,35 @@ describe("targeted public-record corrections", () => {
     expect(storyInputs).toHaveLength(101);
     expect(storyInputs.filter((story) => story.input)).toHaveLength(91);
     expect(storyInputs.filter((story) => story.unavailableReason)).toHaveLength(10);
-    expect(storyInputFor("VCV005043371.1")?.unavailableReason).toContain("no complete GRCh38 coordinate and allele fields");
+    const fixedDmd = storyInputFor("VCV005043371.1");
+    expect(fixedDmd?.input).toBeNull();
+    expect(fixedDmd?.unavailableReason).toContain("reference allele, alternate allele");
   });
 
   it("shows only sourced CF facts in groups of two to four", () => {
     const topics = cfTopics(items);
-    expect(topics).toHaveLength(6);
-    expect(topics.flatMap((topic) => topic.facts)).toHaveLength(20);
+    expect(topics).toHaveLength(8);
+    expect(topics.flatMap((topic) => topic.facts)).toHaveLength(30);
     expect(topics.every((topic) => topic.facts.length >= 2 && topic.facts.length <= 4)).toBe(true);
     expect(topics.flatMap((topic) => topic.facts).every(sourcedFact)).toBe(true);
+  });
+
+  it("provides six sourced family chapters with two to four facts each", () => {
+    const chapters = familyChapters(items);
+    expect(chapters.map((chapter) => chapter.id)).toEqual(["condition", "gene", "inheritance", "testing", "treatment", "life"]);
+    expect(chapters.flatMap((chapter) => chapter.facts)).toHaveLength(22);
+    expect(chapters.every((chapter) => chapter.facts.length >= 2 && chapter.facts.length <= 4)).toBe(true);
+    expect(chapters.flatMap((chapter) => chapter.facts).every(sourcedFact)).toBe(true);
+    expect(familyChapters(items.map((item) => ({ ...item, source_url: "" })))).toEqual([]);
+  });
+
+  it("searches accessions and filters conditions without adding records", () => {
+    expect(filterStories("", "all")).toHaveLength(101);
+    expect(filterStories("VCV005043371.1", "all").map((story) => story.sample.accession)).toEqual(["VCV005043371.1"]);
+    const pah = filterStories("PAH", "Phenylketonuria");
+    expect(pah.length).toBeGreaterThan(0);
+    expect(pah.every((story) => story.sample.gene === "PAH" && story.sample.condition === "Phenylketonuria")).toBe(true);
+    expect(filterStories("CFTR", "Phenylketonuria")).toEqual([]);
   });
 
   it("withholds a fact without a link or dated verification", () => {

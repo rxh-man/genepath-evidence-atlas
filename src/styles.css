@@ -3041,3 +3041,28 @@
 .prototype-banner { padding-block: .65rem; color: var(--muted-foreground); border-bottom: 1px solid var(--border); font-size: .75rem; line-height: 1.6; }
 .cf-topic summary { padding-right: 1rem; overflow-wrap: anywhere; }
 main { padding-bottom: 5rem; }
+.clawbio-mark { height: 1.1em; width: auto; margin-right: .25em; vertical-align: -.15em; }
+.clawbio-credit { display: inline-flex; align-items: center; gap: .3rem; font-size: .8rem; color: var(--primary); margin-block: .7rem; }
+.clawbio-prominent .clawbio-mark { height: 2.2em; }
+.clawbio-prominent { flex-shrink: 0; }
+.family-learning { margin-block: 1.5rem; }
+.family-learning > h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.family-learning > .data-note { margin-block: 1rem; }
+.chapter-number { color: var(--muted-foreground); }
+.life-stage-questions { padding-block: .7rem; }
+.conversational-genome { border: 1px solid var(--border); border-radius: .5rem; padding: 1.1rem; margin-block: 1rem; }
+.conversational-genome h2 { font-size: 1.2rem; margin-bottom: .7rem; }
+.ask-sources { flex-wrap: wrap; }
+.ask-prebuilt button { max-width: 100%; white-space: normal; height: auto; min-height: 2rem; padding-block: .5rem; text-align: left; }
+.ask-sources .pill { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.input-option { min-width: 0; }
+.input-option select { width: 100%; min-width: 0; max-width: 100%; text-overflow: ellipsis; }
+.header-nav { gap: 18px; }
+@media (max-width: 1200px) { .header-nav { display: none; } .mobile-links { display: block; } }
+@media (max-width: 600px) {
+  .header-actions .public-badge { display: none; }
+  .header-inner { padding-inline: 14px; gap: 8px; }
+  .header-actions { gap: 5px; }
+  .header-actions .clawbio-credit { flex-direction: column; gap: 0; font-size: .65rem; }
+  .header-actions .clawbio-prominent .clawbio-mark { height: 2.2em; }
+}

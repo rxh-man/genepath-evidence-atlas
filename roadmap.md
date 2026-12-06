@@ -1,11 +1,20 @@
 # GENEPATH
 
+## Family learning path and ClawBio attribution
+- [x] Add searchable, condition-filtered public input rows with exact missing-field reasons and test selection.
+- [x] Add six collapsed family chapters using only opened, verified sources; retain clinic questions and change-over-time blocks.
+- [x] Enlarge linked header/footer ClawBio marks, add requested attributions and external-only genome links with permission pending.
+- [x] Check every requested page, family fact links, both Ask flows and record page-by-page results.
+- [ ] Confirm ClawBio logo permission: awaiting written confirmation; exact bracketed notice remains visible.
+
+Verified 18 pages, full filtered-input/four-check family flow, 22 family facts with 22 working links, both Ask paths, six phone layouts and 64 tests. Three external destinations are inaccessible, including the requested hosted ClawBio chat. Page-by-page report: docs/family-learning-page-checks-2026-12-06.md. Preview only.
+
 ## Uploaded consistency and CF learning fixes
 - [x] Unify saved selection wording, counts, picker details and per-skill licence links.
 - [x] Show collapsed, sourced-only CF topics and check official additional sources.
 - [x] Simplify family learning and add a collapsed CF section on story.
 - [x] Verify all requested pages, source links and both Ask question paths; record the results.
-- [ ] Complete newborn-screening limits, medicine classes and life-stage facts: official CFF pages block access; other opened sources did not verify these topics or their reuse terms.
+- [x] Add sourced introductory screening limits, medicine classes and life-stage facts using opened MedlinePlus and NIH/NHLBI pages; CFF access remains blocked.
 
 Checks: 16 pages, 475 links, 62 tests, 20 CF facts with 20 links, dosing refusal, full four-check family release and five phone layouts. Details: docs/targeted-cf-page-checks-2026-12-06.md. Two external destinations remain inaccessible; no internal link errors. New source years not stated on the opened pages are explicitly not invented. Preview only.
 

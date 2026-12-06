@@ -54,4 +54,6 @@ use the editor.
 - Public workflow, aggregate charts and unreviewed report previews remain visible before review; family care guidance and final PDF actions require accession-bound release, so public context is not mistaken for clinical approval.
 - Show snapshot, story and picker counts from their respective generated datasets together; they cover different collections and must not be presented as interchangeable totals.
 - Render CF learning from dated, source-linked knowledge facts in collapsed groups of two to four; retain exact-claim checks separately so source access alone never establishes verification.
-- Keep detailed owl roles on the workflow stage and general disease learning in the CF hub; the family process uses three plain steps and the story links only two introductory CF facts to avoid repetition.
+- Keep detailed owl roles on the workflow stage; the family page uses six collapsed sourced learning chapters and a workflow link, while the story links two introductory CF facts to avoid repeating agent descriptions.
+- Generate input missing-field labels offline from saved accession runs and matching records; search and condition filters never change the source collections or fabricate coordinates.
+- ClawBio genome services are external links only, with no embed, input transfer or query data; attribution must not imply that GENEPATH's local question retrieval runs through that service.
