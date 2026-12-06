@@ -293,6 +293,11 @@ export function HomePage() {
               title: "For a closer look",
               text: "Public record fields, separate medicine facts and exact-claim evidence.",
             },
+            {
+              path: "/business" as const,
+              title: "How this could become a service",
+              text: "Hypotheses, risks and planned steps before any patient use. Planned, not built.",
+            },
           ].map((r) => (
             <Link key={r.path} className="report-card" to={r.path}>
               <h3>{r.title}</h3>
@@ -929,8 +934,15 @@ export function PitchPage() {
               <div className="eyebrow">0{i + 1} / The story</div>
               <h2 className="mt-4">{title}</h2>
               <p>{text}</p>
+              {i === 6 && <p>A business view, with the risks and steps before any patient use, is on <Link className="text-link" to="/business">/business</Link>.</p>}
             </section>
           ))}
+          <Link className="report-card block" to="/business">
+            <span className="pill warning">Planned, not built</span>
+            <h3 className="mt-4">How this could become a service</h3>
+            <p>Hypotheses to test and requirements before patient use.</p>
+            <span className="text-link">Open business view <ArrowUpRight className="size-3" /></span>
+          </Link>
           <PitchLanguage />
         </div>
       </div>

@@ -129,6 +129,7 @@ function Shell({ children }: { children: ReactNode }) {
                 <Link to="/agents">Agents</Link>
                 <Link to="/sources">Sources</Link>
                 <Link to="/pitch">The pitch</Link>
+                <Link to="/business">How this could become a service</Link>
                 <Link to="/evidence-data">Public data</Link>
                 <Link to="/skills"><ClawBio /> skills</Link>
                 <Link to="/about">The hospital path</Link>

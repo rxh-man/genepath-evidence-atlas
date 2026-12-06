@@ -3058,12 +3058,13 @@ main { padding-bottom: 5rem; }
 .input-option { min-width: 0; }
 .input-option select { width: 100%; min-width: 0; max-width: 100%; text-overflow: ellipsis; }
 .header-nav { gap: 18px; }
-@media (max-width: 1200px) { .header-nav { display: none; } .mobile-links { display: block; } }
+@media (max-width: 1400px) { .header-nav { display: none; } .mobile-links { display: block; } }
+.business-content .pill { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 @media (max-width: 600px) {
   .header-actions .public-badge { display: none; }
   .header-inner { padding-inline: 14px; gap: 8px; }
   .header-actions { gap: 5px; }
-  .header-actions .clawbio-credit { flex-direction: column; gap: 0; font-size: .65rem; }
+  .header-actions .clawbio-credit { flex-direction: column; gap: 0; font-size: .65rem; max-width: 64px; white-space: normal; text-align: center; }
   .header-actions .clawbio-prominent .clawbio-mark { height: 2.2em; }
 }
 

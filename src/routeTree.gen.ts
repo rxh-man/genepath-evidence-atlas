@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AgentsRouteImport } from './routes/agents'
 import { Route as ArchitectureRouteImport } from './routes/architecture'
 import { Route as AskRouteImport } from './routes/ask'
+import { Route as BusinessRouteImport } from './routes/business'
 import { Route as CasesRouteImport } from './routes/cases'
 import { Route as CfRouteImport } from './routes/cf'
 import { Route as CfChecklistRouteImport } from './routes/cf-checklist'
@@ -55,6 +56,11 @@ const ArchitectureRoute = ArchitectureRouteImport.update({
 const AskRoute = AskRouteImport.update({
   id: '/ask',
   path: '/ask',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BusinessRoute = BusinessRouteImport.update({
+  id: '/business',
+  path: '/business',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRoute = CasesRouteImport.update({
@@ -149,6 +155,7 @@ export interface FileRoutesByFullPath {
   '/agents': typeof AgentsRoute
   '/architecture': typeof ArchitectureRoute
   '/ask': typeof AskRoute
+  '/business': typeof BusinessRoute
   '/cases': typeof CasesRoute
   '/cf': typeof CfRoute
   '/cf-checklist': typeof CfChecklistRoute
@@ -173,6 +180,7 @@ export interface FileRoutesByTo {
   '/agents': typeof AgentsRoute
   '/architecture': typeof ArchitectureRoute
   '/ask': typeof AskRoute
+  '/business': typeof BusinessRoute
   '/cases': typeof CasesRoute
   '/cf': typeof CfRoute
   '/cf-checklist': typeof CfChecklistRoute
@@ -198,6 +206,7 @@ export interface FileRoutesById {
   '/agents': typeof AgentsRoute
   '/architecture': typeof ArchitectureRoute
   '/ask': typeof AskRoute
+  '/business': typeof BusinessRoute
   '/cases': typeof CasesRoute
   '/cf': typeof CfRoute
   '/cf-checklist': typeof CfChecklistRoute
@@ -224,6 +233,7 @@ export interface FileRouteTypes {
     | '/agents'
     | '/architecture'
     | '/ask'
+    | '/business'
     | '/cases'
     | '/cf'
     | '/cf-checklist'
@@ -248,6 +258,7 @@ export interface FileRouteTypes {
     | '/agents'
     | '/architecture'
     | '/ask'
+    | '/business'
     | '/cases'
     | '/cf'
     | '/cf-checklist'
@@ -272,6 +283,7 @@ export interface FileRouteTypes {
     | '/agents'
     | '/architecture'
     | '/ask'
+    | '/business'
     | '/cases'
     | '/cf'
     | '/cf-checklist'
@@ -297,6 +309,7 @@ export interface RootRouteChildren {
   AgentsRoute: typeof AgentsRoute
   ArchitectureRoute: typeof ArchitectureRoute
   AskRoute: typeof AskRoute
+  BusinessRoute: typeof BusinessRoute
   CasesRoute: typeof CasesRoute
   CfRoute: typeof CfRoute
   CfChecklistRoute: typeof CfChecklistRoute
@@ -351,6 +364,13 @@ declare module '@tanstack/react-router' {
       path: '/ask'
       fullPath: '/ask'
       preLoaderRoute: typeof AskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/business': {
+      id: '/business'
+      path: '/business'
+      fullPath: '/business'
+      preLoaderRoute: typeof BusinessRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases': {
@@ -481,6 +501,7 @@ const rootRouteChildren: RootRouteChildren = {
   AgentsRoute: AgentsRoute,
   ArchitectureRoute: ArchitectureRoute,
   AskRoute: AskRoute,
+  BusinessRoute: BusinessRoute,
   CasesRoute: CasesRoute,
   CfRoute: CfRoute,
   CfChecklistRoute: CfChecklistRoute,

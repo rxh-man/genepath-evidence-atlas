@@ -1,5 +1,12 @@
 # GENEPATH
 
+## Business service outline
+- [x] Add /business with hypotheses, labelled planned workflow, prerequisites and risks.
+- [x] Link from home, footer and pitch section 07.
+- [x] Verify five languages, layouts and absence of real-patient upload, payment or sign-up forms.
+
+English, French, Hindi, Russian and Arabic service pages checked on desktop and phone; translated labels complete with no overflow after header corrections. Home card, footer and pitch section 07 links verified. All static pages returned successfully with no browser errors; only the existing public-record/simulated local file picker remains, with no payments or sign-up. Seven routing/translation tests pass. An unsupported majority-European ancestry claim was withheld; actual collection limits remain visible. Preview only.
+
 ## Complete home and family translation
 - [x] Correct missed late content, language-switch races and silently cached failures.
 - [x] Translate ordinary labels and medical wording without appended English; preserve record identifiers.
