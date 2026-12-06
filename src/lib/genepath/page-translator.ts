@@ -1,7 +1,8 @@
 import { translateTexts } from "./translate.functions";
 import type { Lang } from "./i18n";
 
-const SKIP = "script,style,code,pre,textarea,input,select,option,svg,[data-no-translate]";
+const SKIP = "script,style,code,pre,textarea,[data-no-translate]";
+const written = new WeakMap<Text, string>();
 const originals = new WeakMap<Text, string>();
 const cache: Record<string, Map<string, string>> = {};
 let observer: MutationObserver | null = null;
@@ -34,18 +35,41 @@ async function apply(list: Text[], lang: Lang) {
 function write(list: Text[], lang: Lang) {
   const map = cache[lang]!;
   observer?.disconnect();
-  for (const n of list) { const o = originals.get(n)!; const t = map.get(o.trim()); if (t) n.nodeValue = o.replace(o.trim(), t); }
+  for (const n of list) { const o = originals.get(n)!; const t = map.get(o.trim()); if (t) { n.nodeValue = o.replace(o.trim(), t); written.set(n, n.nodeValue); } }
+  attrs(lang);
   observe();
 }
 function observe() {
   if (current === "en") return;
-  observer ??= new MutationObserver((ms) => { const added: Text[] = []; ms.forEach((m) => m.addedNodes.forEach((a) => added.push(...(a.nodeType === 3 ? nodes(a.parentNode!).filter((x) => x === a) : nodes(a))))); if (added.length) void apply(added, current); });
-  observer.observe(document.body, { childList: true, subtree: true, characterData: false });
+  observer ??= new MutationObserver((ms) => {
+    const added = new Set<Text>();
+    ms.forEach((m) => {
+      if (m.type === "characterData" && m.target.nodeType === 3) { const n = m.target as Text; if (written.get(n) !== n.nodeValue) { originals.set(n, n.nodeValue ?? ""); added.add(n); } }
+      m.addedNodes.forEach((a) => { if (a.nodeType === 3) { if (a.parentNode) nodes(a.parentNode).filter((x) => x === a).forEach((x) => added.add(x)); } else nodes(a).forEach((x) => added.add(x)); });
+    });
+    if (added.size) void apply([...added], current);
+  });
+  observer.observe(document.body, { childList: true, subtree: true, characterData: true });
 }
 
 export function translatePage(lang: Lang) {
   current = lang;
   observer?.disconnect();
-  if (lang === "en") { nodes(document.body).forEach((n) => { const o = originals.get(n); if (o) n.nodeValue = o; }); return; }
+  if (lang === "en") { nodes(document.body).forEach((n) => { const o = originals.get(n); if (o) n.nodeValue = o; }); restoreAttrs(); return; }
   void apply(nodes(document.body), lang);
 }
+
+const ATTRS = ["placeholder", "title", "aria-label"];
+const attrOriginals = new WeakMap<Element, Record<string, string>>();
+function attrs(lang: Lang) {
+  const map = cache[lang]; if (!map) return;
+  const want: string[] = [];
+  document.body.querySelectorAll("[placeholder],[title],[aria-label]").forEach((el) => {
+    if (el.closest("[data-no-translate]")) return;
+    const o = attrOriginals.get(el) ?? {}; attrOriginals.set(el, o);
+    for (const a of ATTRS) { const v = el.getAttribute(a); if (!v) continue; o[a] ??= v; const t = map.get(o[a]!); if (t) el.setAttribute(a, t); else if (/\p{L}{2}/u.test(o[a]!)) want.push(o[a]!); }
+  });
+  const miss = [...new Set(want)].filter((x) => !map.has(x)).slice(0, 60);
+  if (miss.length) void translateTexts({ data: { lang: lang as "hi", texts: miss } }).then((r) => { miss.forEach((s, i) => map.set(s, r.t[i] ?? s)); if (current === lang) attrs(lang); });
+}
+function restoreAttrs() { document.body.querySelectorAll("[placeholder],[title],[aria-label]").forEach((el) => { const o = attrOriginals.get(el); if (o) for (const a in o) el.setAttribute(a, o[a]!); }); }
