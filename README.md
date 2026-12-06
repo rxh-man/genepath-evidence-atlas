@@ -26,7 +26,7 @@ Built for the Agents for Precision Health hackathon, Sidra Medicine, Doha, 5 and
 - pubmed-summariser (MIT): gene-level searches only, not variant-matched.
 - ClawBio: https://github.com/ClawBio/ClawBio
 
-## Limitations
+## Limitations.
 - Research prototype. Not a medical device and not a clinical result.
 - Accuracy of the matching has not been measured on held-out data.
 - A public classification is a source statement, not a conclusion about a person.
