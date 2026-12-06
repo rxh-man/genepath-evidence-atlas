@@ -91,7 +91,7 @@ export function RawLibraryFile() {
     <h3>See the full public data file</h3>
     <p>{lib.records.toLocaleString("en-US")}+ ClinVar records for CFTR, PAH, SMN1 and DMD (GRCh38), release {lib.release}, accessed {lib.accessed}.</p>
     <div className="hero-buttons"><Button asChild variant="outline"><a href="/data/clinvar_library.csv" download>Download the {lib.records.toLocaleString("en-US")}+ records (CSV)</a></Button><Button asChild variant="outline"><a href="https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz" target="_blank" rel="noreferrer">Original ClinVar raw file</a></Button></div>
-    <p className="data-note">The CSV keeps the original fields for these four genes. The original file covers every gene and is very large. ClinVar is public domain (US NCBI).</p>
+    <p className="data-note">The CSV keeps the listed fields for these four genes. The original file covers every gene and is very large. NCBI's molecular-data policy applies, with its third-party-rights caveat; acknowledge ClinVar and retain source dates.</p>
   </div>;
 }
 

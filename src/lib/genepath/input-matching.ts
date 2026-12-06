@@ -30,12 +30,15 @@ export type InputVariant = {
   assembly: string | null;
   symptoms: string[];
   sourceAccession: string | null;
+  genotypes?: string[];
 };
 
 export type ParsedInput = {
   variant: InputVariant;
+  variants: InputVariant[];
   variantCount: number;
   sampleCount: number;
+  sampleNames: string[];
   readCountsPresent: boolean;
   unavailableSteps: string[];
 };
@@ -79,6 +82,7 @@ export function parseVcf(text: string): ParsedInput {
   const header = headerLine.split("\t");
   if (header.length === 9) throw new Error("The file has a FORMAT column but no sample header. Processing stopped.");
   const sampleCount = Math.max(0, header.length - 9);
+  const sampleNames = header.slice(9);
   const rows = lines.filter((line) => line && !line.startsWith("#"));
   if (!rows.length) throw new Error("No variant rows were found. Processing stopped before matching.");
   if (rows.length > 1000) throw new Error("The file has more than 1,000 variant rows. Processing stopped for this browser prototype.");
@@ -103,9 +107,10 @@ export function parseVcf(text: string): ParsedInput {
     const symptoms = symptomInfo ? symptomInfo.split(",").map((item) => decodeURIComponent(item.replace(/\+/g, " ")).trim()).filter(Boolean) : [];
     const format = (columns[8] ?? "").split(":");
     const adIndex = format.indexOf("AD");
+    const gtIndex = format.indexOf("GT");
+    const sampleFields = Array.from({ length: sampleCount }, (_, sample) => (columns[9 + sample] ?? "").split(":"));
     if (adIndex >= 0) {
-      for (let sample = 0; sample < sampleCount; sample += 1) {
-        const fields = (columns[9 + sample] ?? "").split(":");
+      for (const fields of sampleFields) {
         const ad = fields[adIndex];
         if (ad && /^[0-9]+(?:,[0-9]+)+$/.test(ad)) readCountsPresent = true;
       }
@@ -119,6 +124,7 @@ export function parseVcf(text: string): ParsedInput {
       assembly: null,
       symptoms,
       sourceAccession: infoValue(info, "RECORD"),
+      ...(gtIndex >= 0 ? { genotypes: sampleFields.map((fields) => fields[gtIndex] ?? ".") } : {}),
     };
   });
   const assemblyLine = lines.find((line) => line.startsWith("##assembly="));
@@ -133,8 +139,9 @@ export function parseVcf(text: string): ParsedInput {
   if (!first.symptoms.length) unavailableSteps.push("Shared symptom matching cannot run because the input has no INFO/SYMPTOMS terms.");
   unavailableSteps.push("Source-verified pathway relationships are unavailable, so that feature cannot contribute a match.");
   unavailableSteps.push("variant-annotation does not run on Windows yet. Its CLI was not executed; only the supplied VCF fields were parsed.");
-  if (rows.length > 1) unavailableSteps.push(`Only the first variant is matched. The other ${rows.length - 1} rows were validated but are not processed by this story.`);
-  return { variant: first, variantCount: rows.length, sampleCount, readCountsPresent, unavailableSteps };
+  for (const variant of variants) variant.assembly = assembly;
+  if (rows.length > 1) unavailableSteps.push(`All ${rows.length} rows are checked against the complete saved four-gene ClinVar index. The nearest-record story still follows only the first row.`);
+  return { variant: first, variants, variantCount: rows.length, sampleCount, sampleNames, readCountsPresent, unavailableSteps };
 }
 
 function feature(id: MatchFeature["id"], label: string, status: MatchFeature["status"], detail: string): MatchFeature {

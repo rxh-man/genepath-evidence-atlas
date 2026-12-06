@@ -1,0 +1,676 @@
+{
+  "source": "Human Phenotype Ontology genes_to_phenotype.txt",
+  "sourceUrl": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_phenotype.txt",
+  "release": "v2026-09-01",
+  "releasePublished": "2026-09-03",
+  "accessed": "2026-12-06",
+  "licence": "HPO custom licence; attribution and release date required",
+  "scope": "ORPHA disease-level annotations only. OMIM-derived rows are withheld from this processed public extract. These are not patient observations or variant-specific findings.",
+  "rawRowsForFourGenes": 379,
+  "publicOrphaRows": 176,
+  "genes": {
+    "CFTR": {
+      "rows": 80,
+      "uniqueTerms": 73,
+      "frequencyNotSupplied": 0,
+      "terms": [
+        {
+          "id": "HP:0000027",
+          "name": "Azoospermia"
+        },
+        {
+          "id": "HP:0000118",
+          "name": "Phenotypic abnormality"
+        },
+        {
+          "id": "HP:0000122",
+          "name": "Unilateral renal agenesis"
+        },
+        {
+          "id": "HP:0000246",
+          "name": "Sinusitis"
+        },
+        {
+          "id": "HP:0000365",
+          "name": "Hearing impairment"
+        },
+        {
+          "id": "HP:0000716",
+          "name": "Depression"
+        },
+        {
+          "id": "HP:0000739",
+          "name": "Anxiety"
+        },
+        {
+          "id": "HP:0000787",
+          "name": "Kidney stone"
+        },
+        {
+          "id": "HP:0000798",
+          "name": "Oligozoospermia"
+        },
+        {
+          "id": "HP:0000837",
+          "name": "Increased circulating gonadotropin level"
+        },
+        {
+          "id": "HP:0000938",
+          "name": "Osteopenia"
+        },
+        {
+          "id": "HP:0000939",
+          "name": "Osteoporosis"
+        },
+        {
+          "id": "HP:0000969",
+          "name": "Edema"
+        },
+        {
+          "id": "HP:0000982",
+          "name": "Palmoplantar keratoderma"
+        },
+        {
+          "id": "HP:0001047",
+          "name": "Atopic dermatitis"
+        },
+        {
+          "id": "HP:0001217",
+          "name": "Clubbing"
+        },
+        {
+          "id": "HP:0001392",
+          "name": "Abnormality of the liver"
+        },
+        {
+          "id": "HP:0001394",
+          "name": "Cirrhosis"
+        },
+        {
+          "id": "HP:0001508",
+          "name": "Failure to thrive"
+        },
+        {
+          "id": "HP:0001658",
+          "name": "Myocardial infarction"
+        },
+        {
+          "id": "HP:0001738",
+          "name": "Exocrine pancreatic insufficiency"
+        },
+        {
+          "id": "HP:0001945",
+          "name": "Fever"
+        },
+        {
+          "id": "HP:0002020",
+          "name": "Gastroesophageal reflux"
+        },
+        {
+          "id": "HP:0002024",
+          "name": "Malabsorption"
+        },
+        {
+          "id": "HP:0002035",
+          "name": "Rectal prolapse"
+        },
+        {
+          "id": "HP:0002094",
+          "name": "Dyspnea"
+        },
+        {
+          "id": "HP:0002097",
+          "name": "Emphysema"
+        },
+        {
+          "id": "HP:0002099",
+          "name": "Asthma"
+        },
+        {
+          "id": "HP:0002105",
+          "name": "Hemoptysis"
+        },
+        {
+          "id": "HP:0002107",
+          "name": "Pneumothorax"
+        },
+        {
+          "id": "HP:0002110",
+          "name": "Bronchiectasis"
+        },
+        {
+          "id": "HP:0002205",
+          "name": "Recurrent respiratory infections"
+        },
+        {
+          "id": "HP:0002570",
+          "name": "Steatorrhea"
+        },
+        {
+          "id": "HP:0002724",
+          "name": "Recurrent Aspergillus infection"
+        },
+        {
+          "id": "HP:0002725",
+          "name": "Systemic lupus erythematosus"
+        },
+        {
+          "id": "HP:0002726",
+          "name": "Recurrent Staphylococcus aureus infection"
+        },
+        {
+          "id": "HP:0002783",
+          "name": "Recurrent lower respiratory tract infections"
+        },
+        {
+          "id": "HP:0002795",
+          "name": "Abnormal respiratory system physiology"
+        },
+        {
+          "id": "HP:0002842",
+          "name": "Recurrent Burkholderia cepacia infection"
+        },
+        {
+          "id": "HP:0002910",
+          "name": "Elevated circulating hepatic transaminase concentration"
+        },
+        {
+          "id": "HP:0003251",
+          "name": "Male infertility"
+        },
+        {
+          "id": "HP:0004326",
+          "name": "Cachexia"
+        },
+        {
+          "id": "HP:0004401",
+          "name": "Meconium ileus"
+        },
+        {
+          "id": "HP:0005376",
+          "name": "Recurrent Haemophilus influenzae infection"
+        },
+        {
+          "id": "HP:0005425",
+          "name": "Recurrent sinopulmonary infections"
+        },
+        {
+          "id": "HP:0006261",
+          "name": "Abnormal phalangeal joint morphology of the hand"
+        },
+        {
+          "id": "HP:0006536",
+          "name": "Airway obstruction"
+        },
+        {
+          "id": "HP:0007407",
+          "name": "Excessive skin wrinkling on dorsum of hands and fingers"
+        },
+        {
+          "id": "HP:0007410",
+          "name": "Palmoplantar hyperhidrosis"
+        },
+        {
+          "id": "HP:0008669",
+          "name": "Abnormal spermatogenesis"
+        },
+        {
+          "id": "HP:0008734",
+          "name": "Decreased testicular size"
+        },
+        {
+          "id": "HP:0011947",
+          "name": "Respiratory tract infection"
+        },
+        {
+          "id": "HP:0011949",
+          "name": "Acute infectious pneumonia"
+        },
+        {
+          "id": "HP:0011961",
+          "name": "Non-obstructive azoospermia"
+        },
+        {
+          "id": "HP:0011962",
+          "name": "Obstructive azoospermia"
+        },
+        {
+          "id": "HP:0012210",
+          "name": "Abnormal renal morphology"
+        },
+        {
+          "id": "HP:0012236",
+          "name": "Elevated sweat chloride"
+        },
+        {
+          "id": "HP:0012873",
+          "name": "Absent vas deferens"
+        },
+        {
+          "id": "HP:0025080",
+          "name": "Orthokeratotic hyperkeratosis"
+        },
+        {
+          "id": "HP:0030828",
+          "name": "Wheezing"
+        },
+        {
+          "id": "HP:0030830",
+          "name": "Crackles"
+        },
+        {
+          "id": "HP:0030877",
+          "name": "Reduced FEV1/FVC ratio"
+        },
+        {
+          "id": "HP:0031245",
+          "name": "Productive cough"
+        },
+        {
+          "id": "HP:0031248",
+          "name": "Palmar pruritus"
+        },
+        {
+          "id": "HP:0031289",
+          "name": "White papule"
+        },
+        {
+          "id": "HP:0032261",
+          "name": "Nontuberculous mycobacterial pulmonary infection"
+        },
+        {
+          "id": "HP:0032342",
+          "name": "Reduced forced expiratory volume in one second"
+        },
+        {
+          "id": "HP:0045082",
+          "name": "Decreased body mass index"
+        },
+        {
+          "id": "HP:0100582",
+          "name": "Nasal polyposis"
+        },
+        {
+          "id": "HP:0100749",
+          "name": "Chest pain"
+        },
+        {
+          "id": "HP:0100812",
+          "name": "Halitosis"
+        },
+        {
+          "id": "HP:0200035",
+          "name": "Skin plaque"
+        },
+        {
+          "id": "HP:0430121",
+          "name": "Seminal vesicle agenesis"
+        }
+      ]
+    },
+    "PAH": {
+      "rows": 32,
+      "uniqueTerms": 32,
+      "frequencyNotSupplied": 0,
+      "terms": [
+        {
+          "id": "HP:0000218",
+          "name": "High palate"
+        },
+        {
+          "id": "HP:0000252",
+          "name": "Microcephaly"
+        },
+        {
+          "id": "HP:0000286",
+          "name": "Epicanthus"
+        },
+        {
+          "id": "HP:0000340",
+          "name": "Sloping forehead"
+        },
+        {
+          "id": "HP:0000343",
+          "name": "Long philtrum"
+        },
+        {
+          "id": "HP:0000347",
+          "name": "Micrognathia"
+        },
+        {
+          "id": "HP:0000431",
+          "name": "Wide nasal bridge"
+        },
+        {
+          "id": "HP:0000463",
+          "name": "Anteverted nares"
+        },
+        {
+          "id": "HP:0000486",
+          "name": "Strabismus"
+        },
+        {
+          "id": "HP:0000601",
+          "name": "Hypotelorism"
+        },
+        {
+          "id": "HP:0000752",
+          "name": "Hyperactivity"
+        },
+        {
+          "id": "HP:0001156",
+          "name": "Brachydactyly"
+        },
+        {
+          "id": "HP:0001249",
+          "name": "Intellectual disability"
+        },
+        {
+          "id": "HP:0001250",
+          "name": "Seizure"
+        },
+        {
+          "id": "HP:0001263",
+          "name": "Global developmental delay"
+        },
+        {
+          "id": "HP:0001488",
+          "name": "Bilateral ptosis"
+        },
+        {
+          "id": "HP:0001511",
+          "name": "Intrauterine growth retardation"
+        },
+        {
+          "id": "HP:0001627",
+          "name": "Abnormal heart morphology"
+        },
+        {
+          "id": "HP:0001629",
+          "name": "Ventricular septal defect"
+        },
+        {
+          "id": "HP:0001636",
+          "name": "Tetralogy of Fallot"
+        },
+        {
+          "id": "HP:0001680",
+          "name": "Coarctation of aorta"
+        },
+        {
+          "id": "HP:0001719",
+          "name": "Double outlet right ventricle"
+        },
+        {
+          "id": "HP:0001999",
+          "name": "Abnormal facial shape"
+        },
+        {
+          "id": "HP:0002032",
+          "name": "Esophageal atresia"
+        },
+        {
+          "id": "HP:0002079",
+          "name": "Hypoplasia of the corpus callosum"
+        },
+        {
+          "id": "HP:0002836",
+          "name": "Bladder exstrophy"
+        },
+        {
+          "id": "HP:0004383",
+          "name": "Hypoplastic left ventricle"
+        },
+        {
+          "id": "HP:0004411",
+          "name": "Deviated nasal septum"
+        },
+        {
+          "id": "HP:0008589",
+          "name": "Hypoplastic helices"
+        },
+        {
+          "id": "HP:0009611",
+          "name": "Bifid distal phalanx of the thumb"
+        },
+        {
+          "id": "HP:0012210",
+          "name": "Abnormal renal morphology"
+        },
+        {
+          "id": "HP:0030084",
+          "name": "Clinodactyly"
+        }
+      ]
+    },
+    "SMN1": {
+      "rows": 0,
+      "uniqueTerms": 0,
+      "frequencyNotSupplied": 0,
+      "terms": []
+    },
+    "DMD": {
+      "rows": 64,
+      "uniqueTerms": 54,
+      "frequencyNotSupplied": 2,
+      "terms": [
+        {
+          "id": "HP:0000407",
+          "name": "Sensorineural hearing impairment"
+        },
+        {
+          "id": "HP:0000750",
+          "name": "Delayed speech and language development"
+        },
+        {
+          "id": "HP:0000969",
+          "name": "Edema"
+        },
+        {
+          "id": "HP:0001263",
+          "name": "Global developmental delay"
+        },
+        {
+          "id": "HP:0001270",
+          "name": "Motor delay"
+        },
+        {
+          "id": "HP:0001288",
+          "name": "Gait disturbance"
+        },
+        {
+          "id": "HP:0001324",
+          "name": "Muscle weakness"
+        },
+        {
+          "id": "HP:0001328",
+          "name": "Specific learning disability"
+        },
+        {
+          "id": "HP:0001371",
+          "name": "Flexion contracture"
+        },
+        {
+          "id": "HP:0001435",
+          "name": "Abnormality of the shoulder girdle musculature"
+        },
+        {
+          "id": "HP:0001635",
+          "name": "Congestive heart failure"
+        },
+        {
+          "id": "HP:0001638",
+          "name": "Cardiomyopathy"
+        },
+        {
+          "id": "HP:0001644",
+          "name": "Dilated cardiomyopathy"
+        },
+        {
+          "id": "HP:0001712",
+          "name": "Left ventricular hypertrophy"
+        },
+        {
+          "id": "HP:0001727",
+          "name": "Thromboembolic stroke"
+        },
+        {
+          "id": "HP:0001763",
+          "name": "Pes planus"
+        },
+        {
+          "id": "HP:0002093",
+          "name": "Respiratory insufficiency"
+        },
+        {
+          "id": "HP:0002380",
+          "name": "Fasciculations"
+        },
+        {
+          "id": "HP:0002515",
+          "name": "Waddling gait"
+        },
+        {
+          "id": "HP:0002527",
+          "name": "Falls"
+        },
+        {
+          "id": "HP:0002540",
+          "name": "Inability to walk"
+        },
+        {
+          "id": "HP:0002650",
+          "name": "Scoliosis"
+        },
+        {
+          "id": "HP:0002814",
+          "name": "Abnormality of the lower limb"
+        },
+        {
+          "id": "HP:0002875",
+          "name": "Exertional dyspnea"
+        },
+        {
+          "id": "HP:0002910",
+          "name": "Elevated circulating hepatic transaminase concentration"
+        },
+        {
+          "id": "HP:0002913",
+          "name": "Myoglobinuria"
+        },
+        {
+          "id": "HP:0002938",
+          "name": "Lumbar hyperlordosis"
+        },
+        {
+          "id": "HP:0002942",
+          "name": "Thoracic kyphosis"
+        },
+        {
+          "id": "HP:0002943",
+          "name": "Thoracic scoliosis"
+        },
+        {
+          "id": "HP:0002987",
+          "name": "Elbow flexion contracture"
+        },
+        {
+          "id": "HP:0003198",
+          "name": "Myopathy"
+        },
+        {
+          "id": "HP:0003202",
+          "name": "Skeletal muscle atrophy"
+        },
+        {
+          "id": "HP:0003236",
+          "name": "Elevated circulating creatine kinase activity"
+        },
+        {
+          "id": "HP:0003323",
+          "name": "Progressive muscle weakness"
+        },
+        {
+          "id": "HP:0003324",
+          "name": "Generalized muscle weakness"
+        },
+        {
+          "id": "HP:0003326",
+          "name": "Myalgia"
+        },
+        {
+          "id": "HP:0003394",
+          "name": "Muscle spasm"
+        },
+        {
+          "id": "HP:0003409",
+          "name": "Distal sensory impairment of all modalities"
+        },
+        {
+          "id": "HP:0003457",
+          "name": "EMG abnormality"
+        },
+        {
+          "id": "HP:0003546",
+          "name": "Exercise intolerance"
+        },
+        {
+          "id": "HP:0003551",
+          "name": "Difficulty climbing stairs"
+        },
+        {
+          "id": "HP:0003701",
+          "name": "Proximal muscle weakness"
+        },
+        {
+          "id": "HP:0003710",
+          "name": "Exercise-induced muscle cramps"
+        },
+        {
+          "id": "HP:0003731",
+          "name": "Quadriceps muscle weakness"
+        },
+        {
+          "id": "HP:0008981",
+          "name": "Calf muscle hypertrophy"
+        },
+        {
+          "id": "HP:0011675",
+          "name": "Arrhythmia"
+        },
+        {
+          "id": "HP:0012086",
+          "name": "Abnormal urinary color"
+        },
+        {
+          "id": "HP:0012378",
+          "name": "Fatigue"
+        },
+        {
+          "id": "HP:0012764",
+          "name": "Orthopnea"
+        },
+        {
+          "id": "HP:0025169",
+          "name": "Left ventricular systolic dysfunction"
+        },
+        {
+          "id": "HP:0030051",
+          "name": "Tip-toe gait"
+        },
+        {
+          "id": "HP:0030097",
+          "name": "Absent muscle dystrophin expression"
+        },
+        {
+          "id": "HP:0100543",
+          "name": "Cognitive impairment"
+        },
+        {
+          "id": "HP:0100578",
+          "name": "Lipoatrophy"
+        }
+      ]
+    }
+  }
+}

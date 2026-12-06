@@ -35,6 +35,7 @@ import { ClassBars, PositionPlot } from "./report-template";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
 import { FamilyLearningPath } from "./family-learning";
+import { ResearchDataPanel } from "./research-data";
 
 function Tag({ children, warning = false }: { children: React.ReactNode; warning?: boolean }) {
   return <span className={`pill ${warning ? "warning" : ""}`}>{children}</span>;
@@ -797,6 +798,7 @@ export function PublicDataPage() {
           <>
             <RecordFacts />
             <RawLibraryFile />
+            <ResearchDataPanel />
             <ClassBars geneScopeNote />
             <PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} />
             <div className="notice">

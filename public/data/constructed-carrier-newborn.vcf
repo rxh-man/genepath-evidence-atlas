@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##assembly=GRCh38
+##source=constructed public-record example; genotypes are illustrative and not from a person
+##INFO=<ID=GENEINFO,Number=1,Type=String,Description=Gene symbol from the public record>
+##INFO=<ID=RECORD,Number=1,Type=String,Description=ClinVar accession from the public record>
+##FORMAT=<ID=GT,Number=1,Type=String,Description=Constructed genotype for software cross-linking only>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	PARENT_A	PARENT_B	NEWBORN
+7	117559590	.	ATCT	A	.	.	GENEINFO=CFTR;RECORD=VCV000007105	GT	0/1	0/0	0/1
+7	117559586	.	TATC	T	.	.	GENEINFO=CFTR;RECORD=VCV000007106	GT	0/0	0/1	0/0

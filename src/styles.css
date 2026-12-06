@@ -3066,3 +3066,36 @@ main { padding-bottom: 5rem; }
   .header-actions .clawbio-credit { flex-direction: column; gap: 0; font-size: .65rem; }
   .header-actions .clawbio-prominent .clawbio-mark { height: 2.2em; }
 }
+
+/* Real saved-database comparison and illustrative Fable-style scan */
+.genome-comparison, .research-data-panel { display: grid; gap: 1rem; margin-block: 2rem; }
+.genome-comparison h2, .research-data-panel > h2 { font-size: 1.65rem; line-height: 1.25; }
+.fable-scan-label { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; padding: .85rem 1rem; border: 1px solid var(--primary); border-radius: .5rem; background: var(--teal-soft); color: var(--primary); }
+.fable-scan-label > span:last-child { font-size: .78rem; color: var(--muted-foreground); }
+.comparison-progress { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--border); border-radius: .5rem; overflow: hidden; }
+.comparison-progress > div { display: flex; align-items: center; gap: .55rem; min-height: 4.5rem; padding: .85rem; color: var(--muted-foreground); font-size: .78rem; }
+.comparison-progress > div + div { border-left: 1px solid var(--border); }
+.comparison-progress svg { width: 1.1rem; flex: 0 0 auto; }
+.comparison-progress .is-active { color: var(--primary); background: var(--teal-soft); }
+.comparison-progress .is-complete { color: var(--primary); }
+.comparison-step { display: grid; place-items: center; width: 1.15rem; height: 1.15rem; border: 1px solid var(--border); border-radius: 50%; font-size: .65rem; }
+.comparison-spinner { animation: comparison-spin 1.1s linear infinite; }
+.database-pulse { width: .75rem; height: .75rem; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 0 var(--accent); animation: database-pulse 1.4s ease-out infinite; flex: 0 0 auto; }
+.checking-database { display: flex; align-items: flex-start; gap: .8rem; }
+.checking-database p { margin-top: .35rem; }
+.genome-comparison .validation-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.genome-comparison .table-wrap { max-width: 100%; overflow-x: auto; }
+.genome-comparison td { min-width: 9rem; vertical-align: top; }
+.genome-comparison td:first-child { min-width: 18rem; }
+.research-data-panel .care-section { display: grid; gap: .8rem; }
+.research-data-panel .text-link { margin-right: 1rem; overflow-wrap: anywhere; }
+.research-gene-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.research-gene-grid details { min-width: 0; padding: .8rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--card); }
+.research-gene-grid summary { cursor: pointer; color: var(--primary); }
+.research-gene-grid ul { max-height: 18rem; overflow: auto; display: grid; gap: .4rem; padding-left: 1.1rem; }
+.ancestry-report .validation-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ancestry-report .validation-grid strong { font-size: 1.1rem; }
+@keyframes comparison-spin { to { transform: rotate(360deg); } }
+@keyframes database-pulse { 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { .comparison-spinner, .database-pulse { animation: none; } }
+@media (max-width: 700px) { .comparison-progress, .research-gene-grid { grid-template-columns: 1fr; } .comparison-progress > div + div { border-left: 0; border-top: 1px solid var(--border); } .genome-comparison .validation-grid, .ancestry-report .validation-grid { grid-template-columns: 1fr; } }

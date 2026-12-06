@@ -13,6 +13,7 @@ import { SHUFFLE_MS, sampleLabel } from "@/lib/genepath/addendum-rules";
 import libraryData from "@/lib/genepath/input-library.json";
 import { storyInputFor, storyInputs, filterStories, INPUT_COUNT_LINE } from "@/lib/genepath/simulated-inputs";
 import { SimulatedRecordCard } from "./simulated-record";
+import { GenomeComparison } from "./genome-comparison";
 
 const libraryAccessions = libraryData.candidates.map((candidate) => candidate.accession);
 
@@ -214,7 +215,7 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
     <div className="container page-content">
       <div className="notice">Built from public genetic records. No patient data is used. Files chosen on this page stay in browser memory and disappear when the page is closed or refreshed.</div>
       <div className="input-options">
-        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Checked in this browser and never sent to a server. Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
+        <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Checked in this browser and never sent to a server. Public-record or simulated VCF only, up to 2 MB and 1,000 rows. No real person's genetic result. Every row is compared with the saved four-gene ClinVar index; AD read counts are reported when present. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
         <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Choose any evidence story</h2>
           <p>{INPUT_COUNT_LINE}</p><p className="data-note"><a className="text-link" href="/data/samples.json" target="_blank" rel="noreferrer">Computed from saved stories</a> and <a className="text-link" href="/data/input-library.json" target="_blank" rel="noreferrer">matching fields</a>.</p>
           <label htmlFor="story-search">Search public stories</label><Input id="story-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Gene, condition, classification or accession" />
@@ -223,7 +224,7 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
           {filteredStories.length === 0 && <p role="status">No public stories match these filters.</p>}
           {shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Draw another complete input" : "Draw a complete input"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
-      {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
+      {busy && <div className="notice checking-database" role="status"><span className="database-pulse" aria-hidden="true" /><div><strong>Checking the input and saved public database.</strong><p>Reading VCF rows locally, then preparing the exact ClinVar comparison. No online scraping or ML classification is taking place.</p></div></div>}
       <DatasetCounts />
       {selectedStory && <><SimulatedRecordCard story={selectedStory} /><Button disabled={busy || !selectedStory.input} onClick={() => chooseStory(selectedStory.sample.accession)}>Use as simulated input<ArrowRight /></Button></>}
       {error && <div className="input-error" role="alert"><h2>The check failed and the run stopped.</h2><p>{error}</p><p>No match or story was started. Choose a valid VCF or draw a simulated input.</p></div>}
@@ -234,6 +235,7 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
           <div className="validation-grid"><div><strong>{processed.parsed.sampleCount}</strong><span>samples</span></div><div><strong>{processed.parsed.variantCount}</strong><span>variant rows</span></div><div><strong>{processed.parsed.readCountsPresent ? "Present" : "Absent"}</strong><span>AD read counts</span></div></div>
           <div className="unavailable-steps"><h3>Steps that cannot run or remain limited</h3><ul>{processed.parsed.unavailableSteps.map((step) => <li key={step}>{step}</li>)}</ul></div>
         </section>
+        <GenomeComparison parsed={processed.parsed} />
         <LibraryLens matches={processed.matches} runKey={`${processed.fileName}-${processed.matches[0]?.candidate.accession}`} />
         <section className="match-results"><div className="eyebrow">Similarity, feature by feature</div><h2>The three nearest public records</h2><p>{CLOSE_MATCH_RULE}</p>{!processed.hasCloseMatch && <div className="notice warning"><strong>No close match was found.</strong> The nearest record is still shown. Within this 100-record library, the change is not well known in the public records. This does not establish that it is absent from ClinVar or unknown more broadly.</div>}<div className="match-result-grid">{processed.matches.map((match) => <MatchCard key={match.candidate.accession} match={match} />)}</div></section>
         <OrderedEvidenceStory match={processed.matches[0]} />

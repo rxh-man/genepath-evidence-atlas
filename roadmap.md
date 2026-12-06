@@ -1,11 +1,21 @@
 # GENEPATH
 
+## Newborn sequencing, full ClinVar comparison and carrier cross-linking
+- [x] Replace the 100-record input ranking with a real exact-coordinate and allele search of all 18,900 saved four-gene ClinVar records; export the computed result without live scraping.
+- [x] Add public/simulated multi-variant VCF processing, a truthful checking animation and clear limits for whole-genome files.
+- [x] Add sourced phenotype-quality research and an ancestry/nationality availability report; never infer percentages or freedom from bias.
+- [x] Add public-record carrier/newborn cross-linking using exact genotype fields and explicit phase and clinical limits.
+- [x] Add the requested per-sample Fable-style loading scan as a clearly labelled illustrative animation; never present it as a real Fable or ML execution without a verified model.
+- [x] Download only permitted open data, retain provenance, test the central flows and record page-by-page checks.
+
+Verified 71 tests, desktop and 390 px phone flows, two exact records from the constructed two-row input, CSV export and research downloads. No Fable model, complete WGS analysis, every-gene search or live scraping is claimed. Raw snapshots remain local under data/raw; processed public files carry provenance. Details: docs/genome-comparison-checks-2026-12-06.md. Preview only.
+
 ## Family learning path and ClawBio attribution
 - [x] Add searchable, condition-filtered public input rows with exact missing-field reasons and test selection.
 - [x] Add six collapsed family chapters using only opened, verified sources; retain clinic questions and change-over-time blocks.
-- [x] Enlarge linked header/footer ClawBio marks, add requested attributions and external-only genome links with permission pending.
+- [x] Enlarge linked header/footer ClawBio marks, add requested attributions and external-only genome links with confirmed permission.
 - [x] Check every requested page, family fact links, both Ask flows and record page-by-page results.
-- [ ] Confirm ClawBio logo permission: awaiting written confirmation; exact bracketed notice remains visible.
+- [x] Confirm ClawBio logo permission: written confirmation received on 2026-12-06.
 
 Verified 18 pages, full filtered-input/four-check family flow, 22 family facts with 22 working links, both Ask paths, six phone layouts and 64 tests. Three external destinations are inaccessible, including the requested hosted ClawBio chat. Page-by-page report: docs/family-learning-page-checks-2026-12-06.md. Preview only.
 
