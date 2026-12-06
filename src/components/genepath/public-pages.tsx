@@ -877,7 +877,7 @@ export function CasesPage() {
 const pitch = [
   [
     "The problem",
-    "A genetic result arrives as codes. Families wait, search online and find conflicting answers. Clinical teams have little time to explain every gap.",
+    "A genetic result arrives as codes. Families wait, search online and find conflicting answers. The explanation should arrive in the family's own language, with its sources and its gaps shown.",
   ],
   [
     "Four genes, open records",
