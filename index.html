@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GENEPATH: From genetic evidence to clearer answers</title>
+<meta name="description" content="GENEPATH is a research prototype that explains public genetic records to families, with sources and gaps shown.">
+<style>
+  :root { --cream:#f9f6ee; --navy:#0f2238; --teal:#17705f; --teal-soft:#d3eee7; --grey:#5b6670; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--cream); color:var(--navy); }
+  a { color:inherit; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:20px 48px; flex-wrap:wrap; }
+  .brand { font-weight:800; letter-spacing:.02em; font-size:22px; text-decoration:none; color:var(--navy); }
+  nav a { margin-left:22px; color:var(--grey); text-decoration:none; font-size:15px; }
+  nav a:hover { color:var(--teal); }
+  .band { background:var(--teal-soft); color:var(--teal); display:flex; justify-content:space-between; padding:12px 48px; font-size:14px; flex-wrap:wrap; gap:8px; }
+  .notice { padding:10px 48px; font-size:14px; color:var(--grey); border-bottom:1px solid #e7e1d2; }
+  main { display:grid; grid-template-columns: 1.1fr 0.9fr; gap:32px; padding:48px; align-items:center; }
+  .eyebrow { color:var(--teal); font-size:13px; letter-spacing:.12em; font-weight:700; text-transform:uppercase; }
+  h1 { font-size:clamp(40px,5.4vw,68px); line-height:1.05; margin:14px 0 18px; }
+  .lead { color:var(--grey); font-size:18px; line-height:1.6; max-width:34em; }
+  .buttons { display:flex; gap:12px; flex-wrap:wrap; margin:28px 0 20px; }
+  .btn { padding:13px 20px; border-radius:6px; text-decoration:none; font-weight:600; font-size:15px; }
+  .btn-primary { background:var(--teal); color:#fff; }
+  .btn-ghost { border:1px solid #cfc8b6; color:var(--navy); background:transparent; }
+  .trust { color:var(--grey); font-size:14px; display:flex; gap:18px; flex-wrap:wrap; }
+  .art { display:flex; justify-content:center; }
+  .art svg { width:100%; max-width:420px; height:auto; }
+  footer { padding:24px 48px; color:var(--grey); font-size:13px; border-top:1px solid #e7e1d2; }
+  @media (max-width: 820px) { main { grid-template-columns:1fr; padding:28px; } header, .band, .notice, footer { padding-left:24px; padding-right:24px; } nav a { margin:0 14px 0 0; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://genepath-rho.vercel.app/">GENEPATH.</a>
+  <nav>
+    <a href="https://genepath-rho.vercel.app/input">Start input</a>
+    <a href="https://genepath-rho.vercel.app/story">Story</a>
+    <a href="https://genepath-rho.vercel.app/samples">Samples</a>
+    <a href="https://genepath-rho.vercel.app/evidence">Evidence</a>
+    <a href="https://genepath-rho.vercel.app/clinician">For clinicians</a>
+    <a href="https://genepath-rho.vercel.app/family">Family view</a>
+  </nav>
+</header>
+<div class="band"><span>SIDRA MEDICINE · GENEPATH</span><span>Track 1: rare and paediatric disease</span><a href="https://genepath-rho.vercel.app/input" style="color:inherit">Start with an input →</a></div>
+<div class="notice">Research prototype. Built from public genetic records. No patient data is used.</div>
+<main>
+  <section>
+    <div class="eyebrow">Precision health. Human understanding.</div>
+    <h1>Genetic results arrive as codes.</h1>
+    <p class="lead">Families wait, search online and find conflicting answers. The explanation should arrive in the family's own language, with its sources and its gaps shown.</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="https://genepath-rho.vercel.app/">Open the GENEPATH app →</a>
+      <a class="btn btn-ghost" href="https://genepath-rho.vercel.app/story">Read the family story</a>
+    </div>
+    <div class="trust"><span>✓ Evidence before conclusions</span><span>No patient data</span><span>Powered by ClawBio</span></div>
+  </section>
+  <section class="art" aria-hidden="true">
+    <svg viewBox="0 0 420 560" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#17705f" stroke-width="2">
+        <path d="M120 40 C 300 110, 300 200, 150 270 S 40 360, 230 520" />
+        <path d="M300 40 C 120 110, 120 200, 270 270 S 380 360, 190 520" />
+      </g>
+      <g stroke="#17705f" stroke-width="1.2" opacity=".55">
+        <line x1="150" y1="80" x2="250" y2="80"/><line x1="130" y1="120" x2="280" y2="120"/>
+        <line x1="120" y1="160" x2="290" y2="160"/><line x1="140" y1="210" x2="270" y2="210"/>
+        <line x1="150" y1="300" x2="250" y2="300"/><line x1="120" y1="350" x2="290" y2="350"/>
+        <line x1="130" y1="400" x2="270" y2="400"/><line x1="150" y1="450" x2="240" y2="450"/>
+      </g>
+      <text x="300" y="30" font-family="monospace" font-size="11" fill="#5b6670">PUBLIC GENES</text>
+    </svg>
+  </section>
+</main>
+<footer>GENEPATH is a research prototype for the Agents for Precision Health hackathon (Doha, December 2026). It is not medical advice and does not give a diagnosis. Source code and README are in this repository.</footer>
+</body>
+</html>
