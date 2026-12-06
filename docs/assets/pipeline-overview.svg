@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2540"/>
+      <stop offset="1" stop-color="#13456b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7fd6c2"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="60" y="95" font-size="58" font-weight="700" fill="#ffffff">GENEPATH</text>
+  <text x="60" y="140" font-size="26" fill="#cfe8f5">From a genetic record to a plain-language family story</text>
+  <text x="60" y="175" font-size="20" fill="#7fd6c2">Research prototype · public records only · no patient data</text>
+
+  <!-- Pipeline -->
+  <g font-size="22" fill="#ffffff" text-anchor="middle">
+    <!-- Step 1 -->
+    <rect x="60" y="230" width="190" height="120" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7fd6c2" stroke-width="2"/>
+    <text x="155" y="275" font-weight="700">1 Read</text>
+    <text x="155" y="308" font-size="18" fill="#cfe8f5">ClinVar record</text>
+    <text x="155" y="330" font-size="18" fill="#cfe8f5">with accession</text>
+
+    <!-- Step 2 -->
+    <rect x="300" y="230" width="190" height="120" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7fd6c2" stroke-width="2"/>
+    <text x="395" y="275" font-weight="700">2 Find</text>
+    <text x="395" y="308" font-size="18" fill="#cfe8f5">gene and position</text>
+    <text x="395" y="330" font-size="18" fill="#cfe8f5">GRCh38</text>
+
+    <!-- Step 3 -->
+    <rect x="540" y="230" width="190" height="120" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7fd6c2" stroke-width="2"/>
+    <text x="635" y="275" font-weight="700">3 Check</text>
+    <text x="635" y="308" font-size="18" fill="#cfe8f5">sources and gaps</text>
+    <text x="635" y="330" font-size="18" fill="#cfe8f5">shown first</text>
+
+    <!-- Step 4 -->
+    <rect x="780" y="230" width="190" height="120" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#f5c26b" stroke-width="2"/>
+    <text x="875" y="275" font-weight="700">4 Review</text>
+    <text x="875" y="308" font-size="18" fill="#cfe8f5">clinician, four</text>
+    <text x="875" y="330" font-size="18" fill="#cfe8f5">checks before release</text>
+
+    <!-- Step 5 -->
+    <rect x="1000" y="230" width="150" height="120" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7fd6c2" stroke-width="2"/>
+    <text x="1075" y="275" font-weight="700">5 Explain</text>
+    <text x="1075" y="308" font-size="18" fill="#cfe8f5">family story</text>
+    <text x="1075" y="330" font-size="18" fill="#cfe8f5">in their language</text>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="#7fd6c2" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <line x1="252" y1="290" x2="298" y2="290"/>
+    <line x1="492" y1="290" x2="538" y2="290"/>
+    <line x1="732" y1="290" x2="778" y2="290"/>
+    <line x1="972" y1="290" x2="998" y2="290"/>
+  </g>
+
+  <!-- Bottom strip: languages and labels -->
+  <g font-size="20" fill="#ffffff">
+    <text x="60" y="420" font-weight="700" fill="#7fd6c2">Languages</text>
+    <text x="60" y="455" font-size="22">English · हिन्दी · العربية · Français · Русский</text>
+
+    <text x="60" y="520" font-weight="700" fill="#7fd6c2">Every fact</text>
+    <text x="60" y="555" font-size="22">Verified · Not yet verified · NOT VERIFIED · Withheld</text>
+
+    <text x="640" y="520" font-weight="700" fill="#7fd6c2">Not included</text>
+    <text x="640" y="555" font-size="22">No diagnosis · No dosing · No patient data</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="60" y="600" font-size="16" fill="#9fbfd1">Agents for Precision Health · Sidra Medicine, Doha · Track 1 · 5 and 6 December 2026</text>
+</svg>

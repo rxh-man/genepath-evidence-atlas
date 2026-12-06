@@ -61,10 +61,6 @@ flowchart LR
 
 ## Dataset
 
-<p align="center">
-  <img src="docs/assets/dataset-by-gene.svg" width="640" alt="Bar chart of ClinVar records by gene: CFTR 6291, PAH 1731, SMN1 172, DMD 10706">
-</p>
-
 | Gene | ClinVar records |
 |---|---|
 | CFTR | 6,291 |
@@ -87,10 +83,6 @@ Every fact in the app carries one of these labels:
 - **Not yet verified:** the source is known but was not opened, or its wording was not checked.
 - **NOT VERIFIED:** the fetch was refused or failed, so nothing was taken from that page.
 - **Withheld:** the engine or agent did not reach a conclusion, and the reason is shown.
-
-<p align="center">
-  <img src="docs/assets/verification-labels.svg" width="560" alt="Four verification labels: Verified, Not yet verified, NOT VERIFIED, Withheld">
-</p>
 
 ## Data sources and terms
 
@@ -118,10 +110,6 @@ GENEPATH uses ClawBio skills as named analysis steps. ClawBio is MIT-licensed. E
 - **variant-annotation** (MIT): does not run on Windows yet. Its command was not executed. GENEPATH parses the saved record's fields instead.
 
 ClawBio: https://clawbio.ai
-
-<p align="center">
-  <img src="docs/assets/clawbio-logo.svg" width="140" alt="ClawBio logo, used with permission to be confirmed">
-</p>
 
 ## Agents
 
@@ -157,10 +145,6 @@ Before the family view opens, a clinician completes four checks:
 4. Ready for family sharing.
 
 In this prototype the checks are a demonstration. Ticking them does not approve any real case.
-
-<p align="center">
-  <img src="docs/assets/review-gate.svg" width="560" alt="Review gate: record, four checks, family view">
-</p>
 
 ## What is not included
 
@@ -220,7 +204,7 @@ Test results will be added here after the final run, with the number of tests an
 
 ## Licence
 
-The GENEPATH code licence will be added once the choice is confirmed (MIT or Apache-2.0). ClawBio skills keep their own licences, listed on /skills. A NOTICE file will credit ClawBio.
+The GENEPATH code is released under the MIT licence (see LICENSE). ClawBio skills keep their own licences, listed on /skills. The NOTICE file credits ClawBio.
 
 ## Team
 

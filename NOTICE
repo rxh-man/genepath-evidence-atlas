@@ -1,0 +1,7 @@
+GENEPATH
+
+GENEPATH is licensed under the MIT licence (see LICENSE).
+
+Third-party components
+
+ClawBio (https://clawbio.ai), MIT licence. GENEPATH uses ClawBio skills as named analysis steps. Each skill keeps the licence its source states; the list is shown on the /skills page of the app.
