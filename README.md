@@ -229,4 +229,3 @@ Rahman Ali and Sharique.
 ## Acknowledgements
 
 Thank you to Sidra Medicine for hosting the Agents for Precision Health hackathon, and to ClawBio for the skills used in the analysis steps.
-npm run dev.
