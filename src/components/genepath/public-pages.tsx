@@ -524,7 +524,7 @@ export function FamilyPage() {
       {p && <>
         <HowThisHappened compact />
         <WordsUsedHere />
-        <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars /></section>
+        <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars geneScopeNote /></section>
         {!unlocked && <section className="care-section"><h2>Family report preview</h2><p>The public-record layout and charts are available now. The reviewed explanation, care guidance and final PDF require all four clinician review checks. Review is held only for this visit; refreshing or changing the record clears it.</p><Button asChild variant="outline"><Link to="/report">Preview the report with charts<ArrowRight /></Link></Button></section>}
       </>}
       {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>The reviewed family explanation awaits four checks.</h2><p>The public story and charts above remain available. All four checks for {p.gene} · {p.accession} are required before its reviewed family explanation, guidance and final PDF open. This is not a real patient's result.</p><Button asChild><Link to="/clinician">Open the four checks<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
@@ -797,7 +797,7 @@ export function PublicDataPage() {
           <>
             <RecordFacts />
             <RawLibraryFile />
-            <ClassBars />
+            <ClassBars geneScopeNote />
             <PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} />
             <div className="notice">
               A source classification is not a new clinical conclusion. No frequencies, patient

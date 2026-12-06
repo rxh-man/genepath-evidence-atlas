@@ -49,7 +49,7 @@ export const WORDS_USED = [
   ["Accession number", "An accession number is the unique identifier for a saved public record."],
   ["Classification", "A classification is a source's wording for what is reported about a variant."],
   ["Pathogenic", "Pathogenic is a ClinVar classification used when submitters report evidence linking a variant to a condition."],
-  ["Likely benign", "Likely benign is a ClinVar classification used when submitters report that a variant is probably not linked to a condition."],
+  ["Likely benign", "Likely benign is a ClinVar classification meaning the submitted evidence suggests no disease link."],
   ["Uncertain significance", "Uncertain significance means the available evidence does not settle the classification."],
   ["Review status", "Review status describes the submitter agreement and review information attached to a ClinVar record."],
 ] as const;

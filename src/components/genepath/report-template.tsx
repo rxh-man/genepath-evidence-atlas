@@ -13,7 +13,7 @@ function Legend() {
   return <div className="chart-legend">{charts.groups.map((g, i) => <span key={g}><i style={{ background: COLORS[i] }} />{g}</span>)}</div>;
 }
 
-export function ClassBars() {
+export function ClassBars({ geneScopeNote = false }: { geneScopeNote?: boolean }) {
   const genes = Object.keys(charts.genes) as Gene[];
   return <figure className="chart"><figcaption>How the {genes.reduce((a, g) => a + Object.values(charts.genes[g].counts).reduce((x, y) => x + y, 0), 0).toLocaleString("en-US")}+ public records are classified, by gene</figcaption>
     <svg viewBox="0 0 600 190" role="img" aria-label="Stacked bars of ClinVar classifications per gene">
@@ -21,7 +21,7 @@ export function ClassBars() {
         <text x="0" y={row * 45 + 27} className="chart-label">{g}</text>
         {charts.groups.map((k, i) => { const w = ((c[k] ?? 0) / total) * 440; const el = <rect key={k} x={x} y={row * 45 + 10} width={w} height="26" fill={COLORS[i]}><title>{k}: {c[k] ?? 0}</title></rect>; x += w; return el; })}
         <text x="520" y={row * 45 + 27} className="chart-label">{total}</text></g>; })}
-    </svg><Legend /><p className="data-note">Source: ClinVar variant_summary, release {charts.release}, GRCh38. Shares within each gene.</p></figure>;
+    </svg><Legend /><p className="data-note">Source: ClinVar variant_summary, release {charts.release}, GRCh38. Shares within each gene.</p>{geneScopeNote && <p className="data-note">These counts cover all ClinVar records for the four genes named in the event brief (CFTR, PAH, SMN1, DMD), not only cystic fibrosis.</p>}</figure>;
 }
 
 export function PositionPlot({ gene, position }: { gene: string; position?: number | null }) {
