@@ -65,6 +65,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     localStorage.setItem("genepath-lang", lang);
     document.documentElement.lang = lang;
     document.documentElement.dir = languages.find((l) => l.code === lang)!.dir;
+    void import("./page-translator").then((m) => m.translatePage(lang));
   }, [lang]);
   return <Ctx.Provider value={{ lang, setLang }}>{children}</Ctx.Provider>;
 }

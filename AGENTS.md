@@ -58,4 +58,4 @@ use the editor.
 - Generate input missing-field labels offline from saved accession runs and matching records; search and condition filters never change the source collections or fabricate coordinates.
 - ClawBio genome services are external links only, with no embed, input transfer or query data; attribution must not imply that GENEPATH's local question retrieval runs through that service.
 - Serve the shared ClawBio mark and favicon as local public WebP files so external hosting does not require Lovable's asset proxy.
-- Language choice lives in src/lib/genepath/i18n.tsx (localStorage only, English fallback); languages stay "Machine draft, not reviewed" until reviewedBy is filled, and /ask answers in English for unreviewed languages.
+- Language choice lives in src/lib/genepath/i18n.tsx (localStorage only, English fallback); non-English pages are machine-translated at runtime by page-translator.ts via the AI Gateway server function (in-memory cache), stay "Machine draft, not reviewed" until reviewedBy is filled, and /ask answers in English for unreviewed languages.
