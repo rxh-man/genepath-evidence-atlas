@@ -4,9 +4,11 @@ Input is the already saved, processed four-gene ClinVar CSV. No personal data is
 import csv
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+RAW_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data/raw"
 SOURCE = ROOT / "public/data/clinvar_library.csv"
 COUNTS = ROOT / "src/lib/genepath/library-count.json"
 OUT = ROOT / "public/data/clinvar_lookup.json"
@@ -72,7 +74,7 @@ TRIO.write_text("\n".join(lines) + "\n")
 
 # HPO disease-level metadata: retain only ORPHA rows for the public processed extract.
 # OMIM-derived rows remain in the raw download and are withheld from the website extract.
-hpo_path = ROOT / "data/raw/genes_to_phenotype.txt"
+hpo_path = RAW_DIR / "genes_to_phenotype.txt"
 hpo_rows = []
 with hpo_path.open() as handle:
     for row in csv.DictReader(handle, delimiter="\t"):
@@ -104,15 +106,16 @@ for gene in ["CFTR", "PAH", "SMN1", "DMD"]:
 
 raw_files = [
     hpo_path,
-    ROOT / "data/raw/GRCh38.p14_assembly_report.txt",
-    ROOT / "data/raw/clinvar-tab-delimited-README.txt",
-    ROOT / "data/raw/hpo-annotation-format.md",
-    ROOT / "data/raw/nhgri-human-reference.md",
-    ROOT / "data/raw/phenotyping-study-PMC8432593.md",
+    RAW_DIR / "GRCh38.p14_assembly_report.txt",
+    RAW_DIR / "clinvar-tab-delimited-README.txt",
+    RAW_DIR / "hpo-annotation-format.md",
+    RAW_DIR / "nhgri-human-reference.md",
+    RAW_DIR / "phenotyping-study-PMC8432593.md",
 ]
 manifest = {
     "generated": "2026-12-06",
-    "policy": "Raw fetched snapshots stay under data/raw. Only attributed, processed public summaries are served by the website.",
+    "policy": "Raw fetched snapshots are excluded from git and may be moved to temporary local storage after processing. Only attributed, processed public summaries are served by the website.",
+    "rawSnapshotStorage": "Temporary local storage is not persistent; supply its directory as argument 1 when rebuilding. Raw snapshots are not served or committed.",
     "downloads": [
         {"name": "ClinVar four-gene processed CSV", "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz", "release": counts["release"], "accessed": counts["accessed"], "publicFile": "/data/clinvar_library.csv", "status": "processed and served"},
         {"name": "ClinVar exact-match index", "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz", "release": counts["release"], "accessed": counts["accessed"], "publicFile": "/data/clinvar_lookup.json", "sha256": sha256, "status": "processed and served"},
@@ -121,7 +124,7 @@ manifest = {
         {"name": "GRCh38.p14 full reference FASTA", "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz", "accessed": "2026-12-06", "status": "official external download linked; full raw genome not bundled"},
         {"name": "Phenotyping methods study", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432593/", "publicationYear": "2021", "accessed": "2026-12-06", "licence": "CC BY 4.0", "status": "opened research snapshot saved locally; source link served"},
     ],
-    "rawSnapshots": [{"path": str(path.relative_to(ROOT)), "bytes": path.stat().st_size, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()} for path in raw_files],
+    "rawSnapshots": [{"path": f"raw/{path.name}", "bytes": path.stat().st_size, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()} for path in raw_files],
     "notDownloaded": ["Kaggle datasets requiring an account or unverified terms", "Real-person whole-genome files", "Fable model weights: no specific genomics prediction model, weights, provider or licence verified"],
 }
 (ROOT / "public/data/open-data-manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")

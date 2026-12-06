@@ -8,7 +8,7 @@
 - [x] Add the requested per-sample Fable-style loading scan as a clearly labelled illustrative animation; never present it as a real Fable or ML execution without a verified model.
 - [x] Download only permitted open data, retain provenance, test the central flows and record page-by-page checks.
 
-Verified 71 tests, desktop and 390 px phone flows, two exact records from the constructed two-row input, CSV export and research downloads. No Fable model, complete WGS analysis, every-gene search or live scraping is claimed. Raw snapshots remain local under data/raw; processed public files carry provenance. Details: docs/genome-comparison-checks-2026-12-06.md. Preview only.
+Verified 71 tests, desktop and 390 px phone flows, two exact records from the constructed two-row input, CSV export and research downloads. No Fable model, complete WGS analysis, every-gene search or live scraping is claimed. Raw snapshots were moved to temporary local storage after processing; processed public files carry provenance. Details: docs/genome-comparison-checks-2026-12-06.md. Preview only.
 
 ## Family learning path and ClawBio attribution
 - [x] Add searchable, condition-filtered public input rows with exact missing-field reasons and test selection.

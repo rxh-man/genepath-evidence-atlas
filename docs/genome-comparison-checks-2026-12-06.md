@@ -17,11 +17,11 @@ Date: 2026-12-06. Preview only; not published.
 | Source | Release/date | Saved output | Limit |
 | --- | --- | --- | --- |
 | ClinVar variant summary | 2026-11-30; accessed 2026-12-05 | Existing processed 18,900-row CSV plus `public/data/clinvar_lookup.json` | Four genes only; complete all-gene XML is not bundled |
-| HPO genes_to_phenotype | v2026-09-01; published 2026-09-03; accessed 2026-12-06 | Raw 20,821,704-byte file under `data/raw`; ORPHA-only four-gene public summary | OMIM-derived rows withheld; disease terms are not patient observations or variant-specific evidence |
-| Parikh et al., phenotyping methods | 2021; CC BY 4.0; accessed 2026-12-06 | Opened source snapshot under `data/raw` | Study-specific 11/12 and 9/12 results are not GENEPATH performance |
-| HPO annotation guide | Accessed 2026-12-06 | Opened source snapshot under `data/raw` | Empty, NOT and not yet assessed remain separate |
-| NHGRI human reference explanation | Accessed 2026-12-06 | Opened source snapshot under `data/raw` | Reference is not one person's sequence |
-| GRCh38.p14 assembly report | Accessed 2026-12-06 | Raw 79,172-byte report under `data/raw` | Full reference FASTA is linked externally, not bundled |
+| HPO genes_to_phenotype | v2026-09-01; published 2026-09-03; accessed 2026-12-06 | Raw 20,821,704-byte file in temporary local storage; ORPHA-only four-gene public summary | OMIM-derived rows withheld; disease terms are not patient observations or variant-specific evidence |
+| Parikh et al., phenotyping methods | 2021; CC BY 4.0; accessed 2026-12-06 | Opened source snapshot in temporary local storage | Study-specific 11/12 and 9/12 results are not GENEPATH performance |
+| HPO annotation guide | Accessed 2026-12-06 | Opened source snapshot in temporary local storage | Empty, NOT and not yet assessed remain separate |
+| NHGRI human reference explanation | Accessed 2026-12-06 | Opened source snapshot in temporary local storage | Reference is not one person's sequence |
+| GRCh38.p14 assembly report | Accessed 2026-12-06 | Raw 79,172-byte report in temporary local storage | Full reference FASTA is linked externally, not bundled |
 
 `public/data/open-data-manifest.json` records URLs, dates, statuses, raw-file sizes and SHA-256 hashes. Raw snapshots are not served or committed. No Kaggle dataset was used because no account-free, redistribution-cleared Kaggle source was established. No real-person WGS file was downloaded.
 

@@ -1,6 +1,7 @@
 {
   "generated": "2026-12-06",
-  "policy": "Raw fetched snapshots stay under data/raw. Only attributed, processed public summaries are served by the website.",
+  "policy": "Raw fetched snapshots are excluded from git and may be moved to temporary local storage after processing. Only attributed, processed public summaries are served by the website.",
+  "rawSnapshotStorage": "Temporary local storage is not persistent; supply its directory as argument 1 when rebuilding. Raw snapshots are not served or committed.",
   "downloads": [
     {
       "name": "ClinVar four-gene processed CSV",
@@ -50,32 +51,32 @@
   ],
   "rawSnapshots": [
     {
-      "path": "data/raw/genes_to_phenotype.txt",
+      "path": "raw/genes_to_phenotype.txt",
       "bytes": 20821704,
       "sha256": "507a17bff9c49e6329fbd88b1f91734fa7e9fdea5c06304044c0892eb6ab248c"
     },
     {
-      "path": "data/raw/GRCh38.p14_assembly_report.txt",
+      "path": "raw/GRCh38.p14_assembly_report.txt",
       "bytes": 79172,
       "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989"
     },
     {
-      "path": "data/raw/clinvar-tab-delimited-README.txt",
+      "path": "raw/clinvar-tab-delimited-README.txt",
       "bytes": 47147,
       "sha256": "9d6808a11d4fff31a73a4aae066dc60b455f0a0923923c2a6aec275ae6b3fbdb"
     },
     {
-      "path": "data/raw/hpo-annotation-format.md",
+      "path": "raw/hpo-annotation-format.md",
       "bytes": 4862,
       "sha256": "8d77f2a72b90c388709547f3f6996fcfcb62f4b57fb525ee516baec966a8fbb0"
     },
     {
-      "path": "data/raw/nhgri-human-reference.md",
+      "path": "raw/nhgri-human-reference.md",
       "bytes": 3571,
       "sha256": "c5b81507a052b0d8d3403bae6a1a9101e74043cfd9b5c02e7a56c7bc331039b3"
     },
     {
-      "path": "data/raw/phenotyping-study-PMC8432593.md",
+      "path": "raw/phenotyping-study-PMC8432593.md",
       "bytes": 84007,
       "sha256": "158d8a6d27e25102c47ef7903baa741bd8e10071c142a133cb9765a5640edf09"
     }
