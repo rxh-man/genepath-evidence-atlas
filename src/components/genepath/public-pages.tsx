@@ -171,6 +171,12 @@ export function HomePage() {
           </p>
           <div className="hero-buttons">
             <Button className="hero-button" asChild>
+              <Link to="/second-opinion">
+                Who GENEPATH could help
+                <ArrowUpRight />
+              </Link>
+            </Button>
+            <Button className="hero-button" asChild>
               <Link to="/upload">
                 Start with a variant input
                 <ArrowRight />
