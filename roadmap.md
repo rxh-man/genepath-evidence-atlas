@@ -1,5 +1,15 @@
 # GENEPATH
 
+## Targeted site corrections
+- [ ] Use one snapshot headline and identical small story/input breakdown on all five requested pages.
+- [ ] Allow all 101 evidence stories as simulated inputs and expose their raw ClinVar records.
+- [ ] State the actual selection rule consistently and remove contradictory wording.
+- [ ] Align four visible review checks and family/story gating and labels.
+- [ ] Show per-rule classification evidence and fix missing-accession states.
+- [ ] Improve /ask topic matching and preserve personal-dosing refusal.
+- [ ] Add change-over-time, clinic questions, expanded parent cards, glossary and app limits.
+- [ ] Test every route and link; report remaining errors page by page.
+
 ## Family visibility and dataset clarity
 - [x] Show the public workflow, charts and an unreviewed report preview before release; keep care guidance and final PDF gated.
 - [x] Explain the full snapshot, story subset and picker counts without changing source data.
