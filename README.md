@@ -2,7 +2,7 @@
 
 GENEPATH is a research prototype. It turns a public genetic record into a plain-language story for families, with a clinician review before any family view appears.
 
-Built for the Agents for Precision Health hackathon, Sidra Medicine, Doha, 5 and 6 December 2026. Track: rare and paediatric disease (confirm the official track name against the event brief).
+Built for the Agents for Precision Health hackathon, Sidra Medicine, Doha, 5 and 6 December 2026. Track: rare and paediatric disease.
 
 ## What it does
 1. Reads a public record from ClinVar, with its accession number.
