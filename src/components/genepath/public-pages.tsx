@@ -1,3 +1,4 @@
+import { useLang, TranslationBadge } from "@/lib/genepath/i18n";
 import { ClawBio, PoweredByClawBio } from "./clawbio-logo";
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
@@ -929,6 +930,7 @@ export function PitchPage() {
               <p>{text}</p>
             </section>
           ))}
+          <PitchLanguage />
         </div>
       </div>
     </>
@@ -1136,4 +1138,9 @@ export function DownloadsPage() {
       </div>
     </>
   );
+}
+
+function PitchLanguage() {
+  const { t } = useLang();
+  return <section className="pitch-section"><h2 className="mt-4">{t("pitch.lang.title")}</h2><p>{t("pitch.lang.text")}</p><TranslationBadge /></section>;
 }

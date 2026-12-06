@@ -1,3 +1,4 @@
+import { useLang, isReviewed, detectLang } from "@/lib/genepath/i18n";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Download, Printer, Search, Stamp } from "lucide-react";
@@ -126,10 +127,11 @@ function useKnowledge() {
 }
 
 export function CfHubPage() {
+  const { t: lt } = useLang();
   const items = useKnowledge();
   const topics = useMemo(() => cfTopics(items ?? []), [items]);
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">Cystic fibrosis knowledge hub</div><h1>Understanding CF, step by step.</h1><p>General information from checked public sources. How it applies to a child is a conversation with their care team.</p></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">Cystic fibrosis knowledge hub</div><h1>{lt("cf.title")}</h1><p>{lt("cf.desc")}</p></div></div>
     <div className="container page-content">
       {!items && <p role="status">Loading checked sources.</p>}
       {topics.map((topic) => <details key={topic.id} className="care-section cf-topic">
@@ -152,10 +154,11 @@ export function AskPage() {
   const [age, setAge] = useState("all"); const [stage, setStage] = useState("all");
   const [q, setQ] = useState(""); const [log, setLog] = useState<{ q: string; r: AskResult }[]>([]);
   const [beam, setBeam] = useState(false);
+  const { t: lt } = useLang();
   const ask = (text: string) => { if (!text.trim() || !items) return; const r = routeQuestion(text, items, age, stage); setLog((l) => [...l, { q: r.kind === "personal" ? "(hidden)" : text, r }]); setQ(""); if (r.kind === "answer") { setBeam(true); setTimeout(() => setBeam(false), 1200); } };
   const prebuilt = cfQuestions.slice(0, 4).map((x) => x.text);
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">GENEPATH Conversational AI</div><h1>Ask a general CF question.</h1><p>Answers come from the verified sources listed. This is not medical advice.</p></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">GENEPATH Conversational AI</div><h1>{lt("ask.title")}</h1><p>{lt("ask.desc")}</p></div></div>
     <div className="container page-content">
       <PoweredByClawBio />
       <section className="conversational-genome"><h2>Conversational genome, by ClawBio</h2>
@@ -167,7 +170,7 @@ export function AskPage() {
       <div className="ask-pickers"><label>Age <select value={age} onChange={(e) => setAge(e.target.value)}>{["all", "newborn", "infant", "child", "teen", "adult"].map((a) => <option key={a}>{a}</option>)}</select></label><label>Treatment stage <select value={stage} onChange={(e) => setStage(e.target.value)}>{["all", "starting", "planning", "ongoing"].map((a) => <option key={a}>{a}</option>)}</select></label></div>
       <div className="ask-prebuilt">{prebuilt.map((t) => <Button key={t} variant="outline" size="sm" onClick={() => ask(t)}>{t}</Button>)}</div>
       <div className={`ask-sources ${beam ? "beam" : ""}`}>{[...new Set((items ?? []).map((i) => i.source_name))].map((s) => <span key={s} className="pill">{s}</span>)}</div>
-      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <a key={it.id} className="pill" href={it.source_url} target="_blank" rel="noreferrer">{it.source_name}, {it.source_year}</a>)}{m.r.closestSource && <a className="text-link" href={m.r.closestSource.source_url} target="_blank" rel="noreferrer">Closest source: {m.r.closestSource.source_name}</a>}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
+      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p>{!isReviewed(detectLang(m.q)) && <p className="notice">{lt("ask.fallback")}</p>}<p>{m.r.text}</p>{m.r.items.map((it) => <a key={it.id} className="pill" href={it.source_url} target="_blank" rel="noreferrer">{it.source_name}, {it.source_year}</a>)}{m.r.closestSource && <a className="text-link" href={m.r.closestSource.source_url} target="_blank" rel="noreferrer">Closest source: {m.r.closestSource.source_name}</a>}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); ask(q); }}><label htmlFor="ask-input" className="sr-only">Your question</label><input id="ask-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Type a general question" autoComplete="off" /><Button type="submit"><Search />Ask</Button></form>
     </div>
   </>;

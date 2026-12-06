@@ -3099,3 +3099,5 @@ main { padding-bottom: 5rem; }
 @keyframes database-pulse { 70% { box-shadow: 0 0 0 9px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .comparison-spinner, .database-pulse { animation: none; } }
 @media (max-width: 700px) { .comparison-progress, .research-gene-grid { grid-template-columns: 1fr; } .comparison-progress > div + div { border-left: 0; border-top: 1px solid var(--border); } .genome-comparison .validation-grid, .ancestry-report .validation-grid { grid-template-columns: 1fr; } }
+.lang-switch select { border: 1px solid var(--border); border-radius: .4rem; background: var(--background); padding: .2rem .35rem; font-size: .75rem; max-width: 8.5rem; }
+.translation-badge { display: inline-block; margin-top: .5rem; padding: .15rem .5rem; border: 1px solid var(--border); border-radius: 999px; font-size: .7rem; }

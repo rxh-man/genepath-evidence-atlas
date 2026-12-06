@@ -18,15 +18,16 @@ import { BrandMark } from "./visuals";
 import { AskDrawer } from "./story-addendum";
 import { EvidenceProvider } from "./evidence-drawer";
 import { ProfileProvider, useProfile } from "./profile-context";
+import { LanguageProvider, LanguageSwitcher, TranslationBadge, useLang } from "@/lib/genepath/i18n";
 
 const mainLinks = [
-  { to: "/upload" as const, label: "Start input" },
-  { to: "/story" as const, label: "Story" },
-  { to: "/samples" as const, label: "Samples" },
-  { to: "/run" as const, label: "Walkthrough" },
-  { to: "/evidence" as const, label: "Evidence" },
-  { to: "/clinician" as const, label: "For clinicians" },
-  { to: "/family" as const, label: "Family view" },
+  { to: "/upload" as const, label: "Start input", key: "nav.upload" },
+  { to: "/story" as const, label: "Story", key: "nav.story" },
+  { to: "/samples" as const, label: "Samples", key: "nav.samples" },
+  { to: "/run" as const, label: "Walkthrough", key: "nav.run" },
+  { to: "/evidence" as const, label: "Evidence", key: "nav.evidence" },
+  { to: "/clinician" as const, label: "For clinicians", key: "nav.clinician" },
+  { to: "/family" as const, label: "Family view", key: "nav.family" },
 ];
 const moreLinks = [
   { to: "/cf" as const, label: "CF knowledge hub", icon: BookOpen },
@@ -43,7 +44,11 @@ const moreLinks = [
   { to: "/downloads" as const, label: "Downloads", icon: Download },
 ];
 export function SiteShell({ children }: { children: ReactNode }) {
+  return <LanguageProvider><Shell>{children}</Shell></LanguageProvider>;
+}
+function Shell({ children }: { children: ReactNode }) {
   const [menu, setMenu] = useState(false);
+  const { t } = useLang();
   return (
     <ProfileProvider>
       <EvidenceProvider>
@@ -63,11 +68,12 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <nav className="header-nav" aria-label="Main navigation">
               {mainLinks.map((l) => (
                 <Link key={l.to} to={l.to} activeOptions={{ exact: true }}>
-                  {l.label}
+                  {t(l.key)}
                 </Link>
               ))}
             </nav>
             <div className="header-actions">
+              <LanguageSwitcher />
               <PoweredByClawBio prominent />
               <span className="public-badge">
                 <span className="status-dot" />
@@ -88,7 +94,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 <div className="mobile-links">
                   {mainLinks.map((l) => (
                     <Link key={l.to} to={l.to} onClick={() => setMenu(false)}>
-                      {l.label}
+                      {t(l.key)}
                       <ArrowUpRight className="ml-auto size-3" />
                     </Link>
                   ))}
@@ -104,7 +110,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </div>
         </header>
         <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/upload">Start with an input<ArrowUpRight className="size-3" /></Link></div></div>
-        <div className="prototype-banner"><div className="container">Research prototype. Built from public genetic records. No patient data is used.</div></div>
+        <div className="prototype-banner"><div className="container">{t("banner")}</div></div>
         <main>{children}</main>
         <AskDrawer />
         <footer className="site-footer">
@@ -131,7 +137,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
             </div>
             <div className="footer-bottom">
               <div>
-                <p>Research prototype, not a medical device.</p>
+                <p>{t("footer.device")}</p>
+                <TranslationBadge />
                 <p>
                   Built from public genetic records. No patient data is used. Each case is a profile
                   constructed from public variant records, not a real patient.{" "}
