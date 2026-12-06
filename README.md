@@ -35,4 +35,4 @@ Built for the Agents for Precision Health hackathon, Sidra Medicine, Doha, 5 and
 
 ## Run locally
 npm i
-npm run dev
+npm run dev.
