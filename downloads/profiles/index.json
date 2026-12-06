@@ -1,0 +1,42 @@
+[
+  {
+    "caseId": "A",
+    "gene": "CFTR",
+    "condition": "not provided",
+    "accession": "VCV005039830.1",
+    "sourceClassification": "Likely benign",
+    "outcome": "not assessed",
+    "fetchedAt": "2026-12-04",
+    "file": "result_A.json"
+  },
+  {
+    "caseId": "B",
+    "gene": "PAH",
+    "condition": "Phenylketonuria",
+    "accession": "VCV005042834.1",
+    "sourceClassification": "Pathogenic",
+    "outcome": "not assessed",
+    "fetchedAt": "2026-12-04",
+    "file": "result_B.json"
+  },
+  {
+    "caseId": "C",
+    "gene": "SMN1",
+    "condition": "not provided",
+    "accession": "VCV005038473.1",
+    "sourceClassification": "Likely pathogenic",
+    "outcome": "not assessed",
+    "fetchedAt": "2026-12-04",
+    "file": "result_C.json"
+  },
+  {
+    "caseId": "D",
+    "gene": "DMD",
+    "condition": "Duchenne muscular dystrophy",
+    "accession": "VCV005043371.1",
+    "sourceClassification": "Pathogenic",
+    "outcome": "not assessed",
+    "fetchedAt": "2026-12-04",
+    "file": "result_D.json"
+  }
+]

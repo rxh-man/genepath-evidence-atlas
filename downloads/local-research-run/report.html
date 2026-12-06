@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GENEPATH artificial research report</title></head><body><main><h1>GENEPATH artificial research report</h1><pre># GENEPATH artificial research run
+
+SYNTHETIC input only. No patient data. Research prototype, not a medical device.
+
+## Results
+
+### cftr-variant-decoder
+
+```json
+{
+  &quot;skill&quot;: &quot;cftr-variant-decoder&quot;,
+  &quot;storedName&quot;: &quot;NM_000492.4(CFTR):c.3318T&gt;C (p.Ile1106=)&quot;,
+  &quot;gene&quot;: &quot;CFTR&quot;,
+  &quot;transcript&quot;: &quot;NM_000492.4&quot;,
+  &quot;change&quot;: &quot;c.3318T&gt;C&quot;,
+  &quot;changeType&quot;: &quot;sub&quot;,
+  &quot;codingPosition&quot;: &quot;3318&quot;,
+  &quot;protein&quot;: &quot;p.Ile1106=&quot;,
+  &quot;proteinEffect&quot;: &quot;identity&quot;,
+  &quot;explanation&quot;: [
+    &quot;CFTR is the gene name.&quot;,
+    &quot;The transcript identifies the reference sequence version.&quot;,
+    &quot;One sequence letter is replaced at the recorded coding position.&quot;,
+    &quot;The notation describes an unchanged protein letter at this position.&quot;
+  ],
+  &quot;limits&quot;: [
+    &quot;Parsing a name does not validate the allele or source classification.&quot;,
+    &quot;The unchanged-letter notation does not by itself establish a benign classification.&quot;
+  ]
+}
+```
+
+### hpo-symptom-matcher
+
+```json
+{
+  &quot;skill&quot;: &quot;hpo-symptom-matcher&quot;,
+  &quot;matchedCount&quot;: 1,
+  &quot;matchedTerms&quot;: [
+    &quot;HP:0000002&quot;
+  ],
+  &quot;status&quot;: &quot;Computed exact-ID count&quot;,
+  &quot;formula&quot;: &quot;Number of unique HPO IDs present in both supplied lists&quot;,
+  &quot;boundary&quot;: &quot;A count, never a probability. IDs are not asserted to be current ontology terms without a dated ontology check.&quot;
+}
+```
+
+### medicine-fact-checker
+
+```json
+{
+  &quot;skill&quot;: &quot;medicine-fact-checker&quot;,
+  &quot;facts&quot;: {
+    &quot;cpicPairCovered&quot;: {
+      &quot;value&quot;: null,
+      &quot;status&quot;: &quot;Not yet verified&quot;,
+      &quot;source&quot;: &quot;Source to add&quot;,
+      &quot;year&quot;: null,
+      &quot;dateOpened&quot;: null,
+      &quot;claimFound&quot;: false,
+      &quot;sha256&quot;: null
+    },
+    &quot;guidelineNamesAllele&quot;: {
+      &quot;value&quot;: null,
+      &quot;status&quot;: &quot;Not yet verified&quot;,
+      &quot;source&quot;: &quot;Source to add&quot;,
+      &quot;year&quot;: null,
+      &quot;dateOpened&quot;: null,
+      &quot;claimFound&quot;: false,
+      &quot;sha256&quot;: null
+    },
+    &quot;drugLabelListsVariant&quot;: {
+      &quot;value&quot;: null,
+      &quot;status&quot;: &quot;Not yet verified&quot;,
+      &quot;source&quot;: &quot;Source to add&quot;,
+      &quot;year&quot;: null,
+      &quot;dateOpened&quot;: null,
+      &quot;claimFound&quot;: false,
+      &quot;sha256&quot;: null
+    }
+  },
+  &quot;qatarAccess&quot;: &quot;NOT VERIFIED&quot;,
+  &quot;boundary&quot;: &quot;Each fact is independent. Verification records exact source wording, not a care decision. Synthetic fixtures cannot produce Verified.&quot;
+}
+```
+
+### classificationEngine
+
+```json
+{
+  &quot;skill&quot;: &quot;clinical-variant-reporter&quot;,
+  &quot;mode&quot;: &quot;pure-Python engine only; annotation CLI not executed&quot;,
+  &quot;engineOutcome&quot;: &quot;Uncertain Significance&quot;,
+  &quot;criteria&quot;: [
+    &quot;PM2&quot;
+  ],
+  &quot;clinicalOutcome&quot;: &quot;not assessed&quot;,
+  &quot;limitation&quot;: &quot;Artificial coordinates and absent clinical evidence do not establish a biomedical finding. Missing frequency is not proof of absence.&quot;
+}
+```
+
+### publicUpdates
+
+```json
+{
+  &quot;skillReuse&quot;: [
+    &quot;pubmed-summariser: opened XML parsed with its existing parser; no AI summary&quot;,
+    &quot;clinical-trial-finder: existing normaliser executed on the opened file, not live retrieval&quot;
+  ],
+  &quot;items&quot;: [
+    {
+      &quot;source&quot;: &quot;PubMed&quot;,
+      &quot;id&quot;: &quot;00000000&quot;,
+      &quot;title&quot;: &quot;SYNTHETIC research record&quot;,
+      &quot;publicationDate&quot;: &quot;2026&quot;,
+      &quot;url&quot;: &quot;https://pubmed.ncbi.nlm.nih.gov/00000000/&quot;,
+      &quot;synthetic&quot;: true
+    },
+    {
+      &quot;source&quot;: &quot;ClinicalTrials.gov&quot;,
+      &quot;id&quot;: &quot;NCT00000000&quot;,
+      &quot;title&quot;: &quot;SYNTHETIC trial record&quot;,
+      &quot;url&quot;: &quot;https://clinicaltrials.gov/study/NCT00000000&quot;,
+      &quot;synthetic&quot;: true
+    }
+  ],
+  &quot;query&quot;: {
+    &quot;pubmed&quot;: &quot;\&quot;cystic fibrosis\&quot;[Title/Abstract] AND (\&quot;2021/01/01\&quot;[Date - Publication] : \&quot;2026/12/05\&quot;[Date - Publication])&quot;,
+    &quot;trials&quot;: &quot;cystic fibrosis&quot;
+  },
+  &quot;dateOpened&quot;: &quot;2026-12-05T08:51:46.065631+00:00&quot;,
+  &quot;pin&quot;: &quot;bc233d45ab09613663dc57f10ba341e20bbbea56&quot;,
+  &quot;unavailable&quot;: [],
+  &quot;boundary&quot;: &quot;Research list only. Artificial links are examples, not retrieved studies. No clinical claims or live feeds.&quot;
+}
+```
+
+## Boundaries
+
+No clinical or treatment advice. Source access is not claim verification. All three medicine facts remain Not yet verified; Qatar access remains NOT VERIFIED. Artificial publication identifiers are not evidence of real studies. No model or network call was used.
+</pre></main></body></html>

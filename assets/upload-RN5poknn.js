@@ -1,0 +1,1 @@
+import{c as e}from"./button-CsDfQDOz.js";import{n as t}from"./input-page-De4jiUlH.js";import{n}from"./index-1mXinMsY.js";var r=e();function i(){let e=n.useSearch();return(0,r.jsx)(t,{...e.accession?{initialAccession:e.accession}:{}})}export{i as component};

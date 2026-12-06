@@ -1,0 +1,89 @@
+{
+  "generated": "2026-12-06",
+  "policy": "Raw fetched snapshots are excluded from git and may be moved to temporary local storage after processing. Only attributed, processed public summaries are served by the website.",
+  "rawSnapshotStorage": "Temporary local storage is not persistent; supply its directory as argument 1 when rebuilding. Raw snapshots are not served or committed.",
+  "downloads": [
+    {
+      "name": "ClinVar four-gene processed CSV",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "release": "2026-11-30",
+      "accessed": "2026-12-05",
+      "publicFile": "/data/clinvar_library.csv",
+      "status": "processed and served"
+    },
+    {
+      "name": "ClinVar exact-match index",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "release": "2026-11-30",
+      "accessed": "2026-12-05",
+      "publicFile": "/data/clinvar_lookup.json",
+      "sha256": "2d051f549c9e56e8707f8568a402e07eb5a98eca3e749933aa406676fcd0c2ac",
+      "status": "processed and served"
+    },
+    {
+      "name": "HPO gene-to-phenotype annotations",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_phenotype.txt",
+      "release": "v2026-09-01",
+      "accessed": "2026-12-06",
+      "publicFile": "/data/hpo-four-gene-summary.json",
+      "status": "ORPHA-only processed summary served; OMIM rows withheld"
+    },
+    {
+      "name": "GRCh38.p14 assembly report",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_assembly_report.txt",
+      "accessed": "2026-12-06",
+      "status": "raw report saved locally; not served"
+    },
+    {
+      "name": "GRCh38.p14 full reference FASTA",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz",
+      "accessed": "2026-12-06",
+      "status": "official external download linked; full raw genome not bundled"
+    },
+    {
+      "name": "Phenotyping methods study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432593/",
+      "publicationYear": "2021",
+      "accessed": "2026-12-06",
+      "licence": "CC BY 4.0",
+      "status": "opened research snapshot saved locally; source link served"
+    }
+  ],
+  "rawSnapshots": [
+    {
+      "path": "raw/genes_to_phenotype.txt",
+      "bytes": 20821704,
+      "sha256": "507a17bff9c49e6329fbd88b1f91734fa7e9fdea5c06304044c0892eb6ab248c"
+    },
+    {
+      "path": "raw/GRCh38.p14_assembly_report.txt",
+      "bytes": 79172,
+      "sha256": "04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989"
+    },
+    {
+      "path": "raw/clinvar-tab-delimited-README.txt",
+      "bytes": 47147,
+      "sha256": "9d6808a11d4fff31a73a4aae066dc60b455f0a0923923c2a6aec275ae6b3fbdb"
+    },
+    {
+      "path": "raw/hpo-annotation-format.md",
+      "bytes": 4862,
+      "sha256": "8d77f2a72b90c388709547f3f6996fcfcb62f4b57fb525ee516baec966a8fbb0"
+    },
+    {
+      "path": "raw/nhgri-human-reference.md",
+      "bytes": 3571,
+      "sha256": "c5b81507a052b0d8d3403bae6a1a9101e74043cfd9b5c02e7a56c7bc331039b3"
+    },
+    {
+      "path": "raw/phenotyping-study-PMC8432593.md",
+      "bytes": 84007,
+      "sha256": "158d8a6d27e25102c47ef7903baa741bd8e10071c142a133cb9765a5640edf09"
+    }
+  ],
+  "notDownloaded": [
+    "Kaggle datasets requiring an account or unverified terms",
+    "Real-person whole-genome files",
+    "Fable model weights: no specific genomics prediction model, weights, provider or licence verified"
+  ]
+}

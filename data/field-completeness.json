@@ -1,0 +1,64 @@
+{
+  "source": "clinvar_lookup.json",
+  "release": "2026-11-30",
+  "records": 18900,
+  "sha256": "2d051f549c9e56e8707f8568a402e07eb5a98eca3e749933aa406676fcd0c2ac",
+  "fields": [
+    {
+      "field": "accession",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "gene",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "name",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "classification",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "review_status",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "chromosome",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "position_grch38",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "ref",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "alt",
+      "present": 18900,
+      "percent": 100.0
+    },
+    {
+      "field": "last_evaluated",
+      "present": 18900,
+      "percent": 100.0
+    }
+  ],
+  "ancestry": {
+    "status": "Not available",
+    "recordsWithAncestry": 0,
+    "recordsWithNationality": 0,
+    "reason": "The saved ClinVar extract has no ancestry, population-origin or nationality field. Percentages and freedom from ancestry bias cannot be calculated from it."
+  }
+}

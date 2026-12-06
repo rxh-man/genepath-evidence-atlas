@@ -1,0 +1,1 @@
+import{r as e}from"./report-template-Dit32cQi.js";var t=e;export{t as component};

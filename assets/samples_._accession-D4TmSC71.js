@@ -1,0 +1,1 @@
+import{c as e}from"./button-CsDfQDOz.js";import{t}from"./sample-pages-CKc7-q87.js";import{t as n}from"./index-1mXinMsY.js";var r=e();function i(){let{accession:e}=n.useParams();return(0,r.jsx)(t,{accession:e})}export{i as component};

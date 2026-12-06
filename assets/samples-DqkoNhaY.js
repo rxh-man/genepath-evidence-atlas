@@ -1,0 +1,1 @@
+import{n as e}from"./sample-pages-CKc7-q87.js";var t=e;export{t as component};
