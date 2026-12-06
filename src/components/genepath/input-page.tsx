@@ -1,5 +1,5 @@
 import { DatasetCounts, HowThisHappened } from "./story-addendum";
-import { useRef, useState, type ChangeEvent } from "react";
+import { useEffect, useRef, useState, type ChangeEvent } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Dna, FileCheck2, FileUp, Search, Shuffle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -11,6 +11,8 @@ import { Claim, JourneyNav, ResearchBriefing } from "./story-shared";
 import { FactButton } from "./evidence-drawer";
 import { SHUFFLE_MS, sampleLabel } from "@/lib/genepath/addendum-rules";
 import libraryData from "@/lib/genepath/input-library.json";
+import { storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
+import { SimulatedRecordCard } from "./simulated-record";
 
 const libraryAccessions = libraryData.candidates.map((candidate) => candidate.accession);
 
@@ -117,15 +119,17 @@ function OrderedEvidenceStory({ match }: { match?: MatchResult | undefined }) {
 export function StoryPage() {
   const { profile } = useProfile();
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>A result can be hard to explain.</h1><p>Families need to know what a genetic change is, what public records actually say and which questions remain open.</p></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>A result can be hard to explain.</h1><p>Families need to know what a genetic change is, what public records actually say and which questions remain open.</p><p className="constructed-label">Constructed public-record example. Not a result for any person and not released to any family.</p></div></div>
     <FamilyHelpSection />
+    {/* The story keeps these explanation panels public beneath the constructed-example label; family care and final reports stay gated. */}
     <div className="container page-content">{profile && <JourneyNav />}<OrderedEvidenceStory /><HowThisHappened /></div>
   </>;
 }
 
-export function UploadPage() {
+export function UploadPage({ initialAccession }: { initialAccession?: string } = {}) {
   const { selectSample } = useProfile();
   const [processed, setProcessed] = useState<ProcessedInput | null>(null);
+  const [selectedAccession, setSelectedAccession] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const storyRef = useRef<HTMLDivElement>(null);
@@ -143,7 +147,7 @@ export function UploadPage() {
   async function onFile(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
     if (!file) return;
-    setBusy(true); setError(null); setProcessed(null);
+    setBusy(true); setError(null); setProcessed(null); setSelectedAccession("");
     try {
       if (file.size > 2_000_000) throw new Error("The file is larger than 2 MB. Processing stopped to keep this browser page responsive.");
       start(await file.text(), file.name, null);
@@ -170,11 +174,37 @@ export function UploadPage() {
     try {
       const input = simulatedInputs[pick];
       if (!input) throw new Error("No simulated input is available. Processing stopped.");
+      setSelectedAccession(input.sourceAccessions[0] ?? "");
       start(input.vcf, `${input.id}.vcf`, { id: input.id, label: input.label, sourceAccessions: [...input.sourceAccessions] });
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "The simulated input could not be started. Processing stopped.");
     } finally { setBusy(false); }
   }
+
+  function chooseStory(accession: string) {
+    const story = storyInputFor(accession);
+    setSelectedAccession(accession);
+    setShuffleLabel(null);
+    setProcessed(null);
+    setError(null);
+    if (!story) {
+      setError("This evidence story is not available. Select a record.");
+      return;
+    }
+    selectSample(accession);
+    if (!story.input) {
+      setError(story.unavailableReason ?? "Simulated input cannot be built from this record.");
+      return;
+    }
+    const pick = simulatedInputs.findIndex((item) => item.id === story.input?.id);
+    runSimulated(pick);
+  }
+
+  useEffect(() => {
+    if (initialAccession) chooseStory(initialAccession);
+  }, [initialAccession]);
+
+  const selectedStory = selectedAccession ? storyInputFor(selectedAccession) : null;
 
   return <>
     <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>Start with a public-record input.</h1><p>Choose a public-record or simulated VCF for local checks, or draw an input built from a named public record. Do not select a real person's genetic result.</p><div className="page-heading-bottom"><span className="data-note">No server upload · no file retention · public data only</span><span className="pill">Research prototype</span></div></div></div>
@@ -182,10 +212,11 @@ export function UploadPage() {
       <div className="notice">Built from public genetic records. No patient data is used. Files chosen on this page stay in browser memory and disappear when the page is closed or refreshed.</div>
       <div className="input-options">
         <section className="input-option"><FileUp className="size-7 text-primary" /><div className="eyebrow">Option 1</div><h2>Choose a public-record variant file</h2><p>Checked in this browser and never sent to a server. Public-record or simulated VCF only, up to 2 MB. No real person's genetic result. The checker reports variant rows and AD read counts. A failed check stops the run.</p><Input id="variant-file" type="file" accept=".vcf,text/vcf,text/plain" onChange={onFile} disabled={busy} aria-label="Choose a public-record or simulated VCF file" /><span className="data-note">INFO/GENEINFO and ##assembly=GRCh38 enable gene and position comparisons.</span></section>
-        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Pick a simulated sample</h2><p>Draw from {simulatedInputs.length} inputs generated only from complete fields in the public library. The source accession is always shown.</p>{shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Pick another" : "Pick a simulated sample"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
+        <section className="input-option"><Shuffle className="size-7 text-primary" /><div className="eyebrow">Option 2</div><h2>Choose any evidence story</h2><p>Pick any story below. Complete records build a simulated input; unavailable items show exactly which public fields are missing.</p><label htmlFor="story-input">Evidence story</label><select id="story-input" className="search-input" value={selectedAccession} onChange={(event) => chooseStory(event.target.value)} disabled={busy}><option value="">Select a record</option>{storyInputs.map((story) => <option key={story.sample.accession} value={story.sample.accession}>{story.sample.gene} · {story.sample.accession}{story.unavailableReason ? " · input unavailable" : ""}</option>)}</select>{shuffleLabel && <p className="selection-rule" role="status" data-testid="sample-label">{shuffleLabel}</p>}{draws > 0 && <p className="data-note">Draws so far: {draws}. The chosen sample stays locked until you pick another.</p>}<Button onClick={drawSimulated} disabled={busy}><Shuffle />{draws > 0 ? "Draw another complete input" : "Draw a complete input"}</Button><span className="data-note">No upload is needed. Each input is labelled simulated input.</span></section>
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
       <DatasetCounts />
+      {selectedStory && <SimulatedRecordCard story={selectedStory} />}
       {error && <div className="input-error" role="alert"><h2>The check failed and the run stopped.</h2><p>{error}</p><p>No match or story was started. Choose a valid VCF or draw a simulated input.</p></div>}
       {processed && <div ref={storyRef} className="processed-story" id="input-story">
         <FamilyFirst processed={processed} />

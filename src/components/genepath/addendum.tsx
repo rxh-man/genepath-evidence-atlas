@@ -6,6 +6,7 @@ import { useProfile } from "./profile-context";
 import { Glossary } from "./family-help";
 import { OWLS, OWL_REASON, GATES, owlLine, owlStatus, routeQuestion, itemStatus, ACCURACY, DISCLAIMER, MATCH_SENTENCE, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
 import { cfQuestions } from "@/lib/genepath/cf-rules";
+import { classificationRuleRows } from "@/lib/genepath/classification-rules";
 
 const reduced = () => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -52,8 +53,8 @@ export function TravellingReport() {
   const owls = useStatuses();
   const [step, setStep] = useState(-1);
   const [stamps, setStamps] = useState<{ name: string; time: string; mark: string }[]>([]);
-  const [gates, setGates] = useState([false, false, false]);
-  useEffect(() => { setStep(-1); setStamps([]); setGates([false, false, false]); }, [p?.accession]);
+  const [gates, setGates] = useState([false, false, false, false]);
+  useEffect(() => { setStep(-1); setStamps([]); setGates([false, false, false, false]); }, [p?.accession]);
   useEffect(() => {
     if (step < 0 || step >= owls.length) return;
     const o = owls[step]!;
@@ -68,7 +69,7 @@ export function TravellingReport() {
   if (!p) return null;
   return <section className="travel" aria-labelledby="travel-title">
     <div className="eyebrow">The report travels</div><h2 id="travel-title">{p.gene} · {p.accession} through each station</h2>
-    <Button size="sm" onClick={() => { setStamps([]); setGates([false, false, false]); setStep(0); }}><Stamp />Send the report card</Button>
+    <Button size="sm" onClick={() => { setStamps([]); setGates([false, false, false, false]); setStep(0); }}><Stamp />Send the report card</Button>
     <div className="travel-layout">
       <div className="travel-track" aria-hidden="true">
         {stations.map((s, i) => <div key={s} className={`travel-station ${i <= pos ? "passed" : ""}`}><span>{s}</span></div>)}
@@ -76,7 +77,7 @@ export function TravellingReport() {
       </div>
       <ol className="travel-ledger" aria-label="Stamp ledger">{stamps.length === 0 ? <li className="data-note">No stamps yet.</li> : stamps.map((s) => <li key={s.name}><strong>{s.name}</strong> · {s.time} · {s.mark}</li>)}</ol>
     </div>
-    {atClinician && <div className="travel-gates"><p>The card stopped at the clinician. Tick the three gates in order.</p>{GATES.map((g, i) => <Button key={g} variant={gates[i] ? "default" : "outline"} disabled={i > 0 && !gates[i - 1]} onClick={() => setGates((c) => c.map((v, j) => (j === i ? true : v)))}>{gates[i] ? "✓ " : ""}{g}</Button>)}
+    {atClinician && <div className="travel-gates"><p>The card stopped at the clinician. Tick the four checks in order. This animation does not record a review.</p>{GATES.map((g, i) => <Button key={g} variant={gates[i] ? "default" : "outline"} disabled={i > 0 && !gates[i - 1]} onClick={() => setGates((c) => c.map((v, j) => (j === i ? true : v)))}>{gates[i] ? "✓ " : ""}{g}</Button>)}
       {released && <p className="notice">The card reached the family window. In this public-record example, the family view still needs the recorded review on the clinician page.</p>}</div>}
   </section>;
 }
@@ -92,8 +93,6 @@ export function SourceVsAgent() {
 export function GeneStations() {
   const { profile: p } = useProfile();
   const v = p?.variants[0];
-  const crit = (() => { try { return JSON.parse((v?.criteria as unknown as string ?? "[]").replace(/'/g, '"')) as string[]; } catch { return []; } })();
-  const flags = (() => { try { return JSON.parse((v?.sourceAuditFlags as unknown as string ?? "[]").replace(/'/g, '"')) as string[]; } catch { return []; } })();
   const codons = ["AUG", "GCU", "UCA", "GGA", "CUU", "UAC"];
   return <div className="gene-stations">
     <section className="station"><div className="eyebrow">Station 1 · Input</div><h3>Chromosome 7, with the <Glossary term="gene" definition="A stretch of DNA with instructions for making something the body uses.">CFTR gene</Glossary> region</h3>
@@ -103,9 +102,10 @@ export function GeneStations() {
     <section className="station"><div className="eyebrow">Station 2 · Annotation</div><h3>Where the <Glossary term="variant" definition="A changed letter or letters in the DNA.">variant</Glossary> sits</h3>
       <svg viewBox="0 0 600 60" role="img" aria-label="Genome browser track, schematic"><path d="M40 30 H540 l20 -10 v20 Z" className="gene-arrow" /><line x1="320" y1="5" x2="320" y2="55" className="variant-mark" /></svg>
       <p>{v?.reference && v.alternate ? `This letter changed from ${v.reference} to ${v.alternate} at position ${v.position} on chromosome ${v.chromosome}.` : "The record does not give explicit letters, so the change is not drawn."}</p></section>
-    <section className="station"><div className="eyebrow">Station 3 · Classification</div><h3>Weighted evidence</h3>
-      <div className="weight-bar"><span className="met" style={{ flex: Math.max(crit.length, 0.001) }}>Rules met: {crit.length}</span><span className="withheld" style={{ flex: Math.max(flags.length, 0.001) }}>Rules withheld: {flags.length}</span></div>
-      <p className="data-note">Rules met: {crit.join(", ") || "none recorded"}. Withheld: {flags.join(", ") || "none recorded"}. Rules not met are not listed in the run log. This is weighted evidence, not a probability.</p></section>
+    <section className="station"><div className="eyebrow">Station 3 · Classification</div><h3>Evidence rules, one by one</h3>
+      <p>Most rules are withheld because independent evidence is not loaded in this prototype.</p>
+      <div className="classification-rule-list">{p && classificationRuleRows(p).map((row) => <div className="classification-rule" key={row.rule}><div><strong>{row.rule}</strong><span className={`pill rule-${row.status.replace(" ", "-")}`}>{row.status}</span></div><p>{row.reason}</p></div>)}</div>
+    </section>
     <section className="station"><div className="eyebrow">Station 4 · Evidence</div><h3>From DNA to <Glossary term="mRNA" definition="A working copy of a gene's instructions.">mRNA</Glossary> to <Glossary term="protein" definition="A body part-builder made by following the mRNA instructions.">protein</Glossary></h3>
       <div className="codon-row">{codons.map((c, i) => <span key={c} style={{ animationDelay: `${i * 0.4}s` }}>{c}</span>)}</div>
       <p className="data-note">Read three letters at a time. CFTR protein, simple illustration. Tissue heatmap from GTEx is held until its licence is checked.</p></section>
@@ -158,7 +158,7 @@ export function AskPage() {
       <div className="ask-pickers"><label>Age <select value={age} onChange={(e) => setAge(e.target.value)}>{["all", "newborn", "infant", "child", "teen", "adult"].map((a) => <option key={a}>{a}</option>)}</select></label><label>Treatment stage <select value={stage} onChange={(e) => setStage(e.target.value)}>{["all", "starting", "planning", "ongoing"].map((a) => <option key={a}>{a}</option>)}</select></label></div>
       <div className="ask-prebuilt">{prebuilt.map((t) => <Button key={t} variant="outline" size="sm" onClick={() => ask(t)}>{t}</Button>)}</div>
       <div className={`ask-sources ${beam ? "beam" : ""}`}>{[...new Set((items ?? []).map((i) => i.source_name))].map((s) => <span key={s} className="pill">{s}</span>)}</div>
-      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <span key={it.id} className="pill">{it.source_name}, {it.source_year}</span>)}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
+      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <span key={it.id} className="pill">{it.source_name}, {it.source_year}</span>)}{m.r.closestSource && <a className="text-link" href={m.r.closestSource.source_url} target="_blank" rel="noreferrer">Closest source: {m.r.closestSource.source_name}</a>}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); ask(q); }}><label htmlFor="ask-input" className="sr-only">Your question</label><input id="ask-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Type a general question" autoComplete="off" /><Button type="submit"><Search />Ask</Button></form>
     </div>
   </>;
@@ -217,7 +217,7 @@ export function FamilyReportButtons() {
     { title: "Cover", lines: ["GENEPATH family report", `Accession ${p.accession}`, `Date of the public record: ${v?.fetchedAt ?? "pending"}`, "Public-record example, not a patient result"] },
     { title: "What was looked at", lines: [`Gene: ${p.gene}`, `Change in plain words: ${v?.reference && v.alternate ? `the letter ${v.reference} changed to ${v.alternate}` : "letters not given in the record"}`, `Position: chromosome ${v?.chromosome ?? "?"}, ${v?.position ?? "not recorded"}`, `Record: ${p.clinvarUrl}`] },
     { title: "How it was checked", lines: [...p.sources.slice(0, 8).map((s: { name: string; fetchedAt?: string; status?: string }) => `${s.name} - accessed ${s.fetchedAt ?? "pending"} - ${s.status ?? "Not yet verified"}`), ...owls.map((o) => `${o.name}: ${o.skill} ${o.version} - ${o.status}`)] },
-    { title: "Clinician review record", lines: [`Released on ${approval?.reviewedAt?.slice(0, 10) ?? "not released"}`, "All required review checks ticked. No clinician name is recorded."] },
+    { title: "Clinician review record", lines: [`Four checks recorded on ${approval?.reviewedAt?.slice(0, 10) ?? "not recorded"}`, "All required review checks ticked. No clinician name is recorded."] },
     { title: "Verified and not verified", lines: [`Source classification: ${p.sourceClassification} (ClinVar)`, `Agent outcome: ${v?.engineOutcome ?? "not assessed"}, withheld`, "Medicine facts: each Not yet verified", "Qatar access: NOT VERIFIED"] },
     { title: "Accuracy and limits", lines: [ACCURACY, MATCH_SENTENCE] },
     { title: "Questions for the care team", lines: cfQuestions.slice(0, 5).map((q) => q.text) },

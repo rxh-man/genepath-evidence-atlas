@@ -1,14 +1,16 @@
 # GENEPATH
 
 ## Targeted site corrections
-- [ ] Use one snapshot headline and identical small story/input breakdown on all five requested pages.
-- [ ] Allow all 101 evidence stories as simulated inputs and expose their raw ClinVar records.
-- [ ] State the actual selection rule consistently and remove contradictory wording.
-- [ ] Align four visible review checks and family/story gating and labels.
-- [ ] Show per-rule classification evidence and fix missing-accession states.
-- [ ] Improve /ask topic matching and preserve personal-dosing refusal.
-- [ ] Add change-over-time, clinic questions, expanded parent cards, glossary and app limits.
-- [ ] Test every route and link; report remaining errors page by page.
+- [x] Use one snapshot headline and identical small story/input breakdown on all five requested pages.
+- [x] Allow all 101 evidence stories as simulated inputs and expose their raw ClinVar records.
+- [x] State the actual selection rule consistently and remove contradictory wording.
+- [x] Align four visible review checks and family/story gating and labels.
+- [x] Show per-rule classification evidence and fix missing-accession states.
+- [x] Improve /ask topic matching and preserve personal-dosing refusal.
+- [x] Add change-over-time, clinic questions, expanded parent cards, glossary and app limits.
+- [x] Test every route and link; report remaining errors page by page.
+
+Verified 22 routes and 232 unique internal links with no HTTP or runtime errors. All 60 website tests and typecheck pass. Complete and incomplete simulated-input paths, raw JSON, four-check family access, classification rows, Ask relevance, evidence drawers and seven phone layouts were exercised in Chromium. External hrefs use HTTPS; live availability of external sources was not rechecked.
 
 ## Family visibility and dataset clarity
 - [x] Show the public workflow, charts and an unreviewed report preview before release; keep care guidance and final PDF gated.

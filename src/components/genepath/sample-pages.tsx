@@ -11,8 +11,9 @@ import { AgentFlow } from "./agent-flow";
 import { CareSection, Claim, JourneyNav, ResearchBriefing, ReviewNext } from "./story-shared";
 import { FamilyHelpSection } from "./family-help";
 import { DatasetCounts } from "./story-addendum";
-import { NO_SECOND_CF } from "@/lib/genepath/addendum-rules";
-import { SELECTION_RULE, LIBRARY_NOTE, SECOND_CF_RULE, secondCfRecord } from "@/lib/genepath/cf-rules";
+import { LIBRARY_SELECTION_RULE } from "@/lib/genepath/cf-rules";
+import { storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
+import { SimulatedRecordCard } from "./simulated-record";
 const GeneViewer = lazy(() => import("./gene-viewer"));
 const chapters = [
   { name: "The record", question: "What does the public record say?", icon: FileText },
@@ -32,26 +33,31 @@ export function SamplesPage() {
   const [gene, setGene] = useState("all");
   const [condition, setCondition] = useState("all");
   const [classification, setClassification] = useState("all");
+  const [selectedAccession, setSelectedAccession] = useState("");
+  const selectedStory = selectedAccession ? storyInputFor(selectedAccession) : null;
   const filtered = useMemo(() => library.samples.filter((item) => (gene === "all" || item.gene === gene) && (condition === "all" || item.condition === condition) && (classification === "all" || item.classification === classification) && `${item.accession} ${item.gene} ${item.condition} ${item.name} ${item.classification}`.toLowerCase().includes(search.toLowerCase())), [search, gene, condition, classification]);
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">Track 1: rare and paediatric disease</div><h1>Public sample library.</h1><p>Real genetic records. A separate evidence story for every accession.</p><div className="page-heading-bottom"><span className="data-note">{library.count} records · computed from the ClinVar snapshot · {library.fetchedAt}</span><span className="pill">No patient data</span></div></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">Track 1: rare and paediatric disease</div><h1>Public sample library.</h1><p>Real genetic records. A separate evidence story for every accession.</p><div className="page-heading-bottom"><span className="data-note">Saved ClinVar order · fetched {library.fetchedAt}</span><span className="pill">No patient data</span></div></div></div>
     <div className="container page-content">
       <div className="notice">Built from public genetic records. No patient data is used. Each case is a profile constructed from public variant records, not a real patient.</div>
       <DatasetCounts />
+      <section className="story-input-picker"><h2>Choose any evidence story for a simulated input</h2><p>Unavailable items remain selectable so you can inspect their raw public record and missing fields.</p><label htmlFor="samples-story-input">Evidence story</label><select id="samples-story-input" className="search-input" value={selectedAccession} onChange={(event) => setSelectedAccession(event.target.value)}><option value="">Select a record</option>{storyInputs.map((story) => <option key={story.sample.accession} value={story.sample.accession}>{story.sample.gene} · {story.sample.accession}{story.unavailableReason ? " · input unavailable" : ""}</option>)}</select></section>
+      {selectedStory && <><SimulatedRecordCard story={selectedStory} />{!selectedStory.unavailableReason && <Button asChild><Link to="/upload" search={{ accession: selectedStory.sample.accession }}>Show comparison result<ArrowRight /></Link></Button>}</>}
       <div className="sample-filters"><div className="sample-search"><label htmlFor="sample-search">Search records</label><div><Search className="size-4" /><Input id="sample-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Gene, accession or condition" /></div></div>
         <Filter label="Genes" value={gene} values={[...new Set(library.samples.map((item) => item.gene))]} onChange={setGene} />
         <Filter label="Conditions" value={condition} values={[...new Set(library.samples.map((item) => item.condition))]} onChange={setCondition} />
         <Filter label="Classifications" value={classification} values={[...new Set(library.samples.map((item) => item.classification))]} onChange={setClassification} />
       </div>
-      <div className="library-count"><strong>{filtered.length} / {library.count} public records</strong><Button variant="ghost" size="sm" onClick={() => { setSearch(""); setGene("all"); setCondition("all"); setClassification("all"); }}>Clear filters</Button></div>
-      <section className="care-section"><h2>Declared selection rule</h2><p>{SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p><p>{SECOND_CF_RULE}</p><p className="notice">{secondCfRecord(library.samples) ? "The second CF record is present in the saved library." : NO_SECOND_CF}</p><p className="data-note">The served library is a processed subset of the saved search output: 25 qualifying records per gene, plus any fixed first record excluded by the review-star filter.</p></section>
+      <div className="library-count"><strong>{filtered.length} stories match these filters</strong><Button variant="ghost" size="sm" onClick={() => { setSearch(""); setGene("all"); setCondition("all"); setClassification("all"); }}>Clear filters</Button></div>
+      <section className="care-section"><h2>Declared selection rule</h2><p className="selection-rule">{LIBRARY_SELECTION_RULE}</p></section>
       {library.reason && <p className="notice">{library.reason}</p>}
       <div className="sample-grid">{filtered.map((sample) => <article className="sample-card" key={sample.accession}>
         <div className="sample-card-top"><strong>{sample.gene}</strong><span className="pill">{sample.classification}</span></div>
         <h2>{sample.name}</h2><p>{sample.condition}</p><a className="text-link" href={sample.url} target="_blank" rel="noreferrer">{sample.accession}<ArrowUpRight className="size-3" /></a>
         <div className="sample-card-meta"><span>{sample.reviewStatus} · {sample.reviewStars} stars</span><span>ClinVar · fetched {sample.fetchedAt}</span></div>
-        <details><summary>Selection rule</summary><p>{SELECTION_RULE}</p><p className="data-note">{sample.selectionRule}</p></details>
-        <Button asChild variant="outline"><Link to="/samples/$accession" params={{ accession: sample.accession }}>Open story<ArrowRight /></Link></Button>
+        <details><summary>Selection rule</summary><p>{LIBRARY_SELECTION_RULE}</p></details>
+        {storyInputFor(sample.accession)?.unavailableReason && <p className="input-unavailable">{storyInputFor(sample.accession)?.unavailableReason}</p>}
+        <div className="sample-card-actions"><Button asChild variant="outline"><Link to="/samples/$accession" params={{ accession: sample.accession }}>Open story<ArrowRight /></Link></Button><Button asChild variant="outline"><Link to="/upload" search={{ accession: sample.accession }}>Use as simulated input</Link></Button></div>
       </article>)}</div>
       {!filtered.length && <div className="empty-samples"><h2>No matching public records.</h2><p>No results were added to fill this view.</p></div>}
     </div>

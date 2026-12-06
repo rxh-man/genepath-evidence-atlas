@@ -1,5 +1,4 @@
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { useRouterState } from "@tanstack/react-router";
+import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import {
   Sheet,
   SheetContent,
@@ -50,42 +49,12 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
   const { profile } = useProfile();
   const claims = [...registry, ...(profile?.verifiedClaims ?? [])];
   const [fact, setFact] = useState<Fact | null>(null);
-  const path = useRouterState({ select: (s) => s.location.pathname });
-  const root = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const node = root.current;
-    if (!node) return;
-    const enhance = () => {
-      node
-        .querySelectorAll<HTMLElement>(
-          "main p, main li, main td, main .data-note, main .medicine-fact, main .match-bar, main .insight > strong, main .pill, main .hero-assurance > span, main .hero-bottom > span, main .profile-stat > strong, footer p",
-        )
-        .forEach((el) => {
-          if (
-            el.closest('button,a,[role="dialog"],.console-replay') ||
-            el.querySelector('button,a,[role="button"]') ||
-            el.hasAttribute("data-evidence-fact")
-          )
-            return;
-          const text = el.textContent?.trim();
-          if (!text || text.length < 5) return;
-          el.setAttribute("data-evidence-fact", "");
-          el.setAttribute("tabindex", "0");
-          el.setAttribute("role", "button");
-          el.setAttribute("aria-label", "View evidence: " + text.slice(0, 110));
-        });
-    };
-    enhance();
-    const observer = new MutationObserver(enhance);
-    observer.observe(node, { childList: true, subtree: true });
-    return () => observer.disconnect();
-  }, [path, profile]);
   useEffect(() => setFact(null), [profile]);
   function inspect(target: EventTarget | null) {
     if (!(target instanceof Element) || target.closest('button,a,input,summary,[role="dialog"]'))
       return;
-    const el = target.closest<HTMLElement>("[data-evidence-fact]");
-    if (!el) return;
+    const el = target.closest<HTMLElement>('[data-evidence-fact], main p, main li, main td, main .data-note, main .medicine-fact, main .match-bar, main .insight > strong, main .pill, main .hero-assurance > span, main .hero-bottom > span, main .profile-stat > strong, footer p');
+    if (!el || el.querySelector('button,a,[role="button"]')) return;
     const text = el.textContent?.trim() ?? "";
     const sourceId = el.closest<HTMLElement>("[data-source-id]")?.dataset["sourceId"];
     setFact({
@@ -104,7 +73,6 @@ export function EvidenceProvider({ children }: { children: ReactNode }) {
   return (
     <Context.Provider value={setFact}>
       <div
-        ref={root}
         onClick={(e) => inspect(e.target)}
         onKeyDown={(e) => {
           if (

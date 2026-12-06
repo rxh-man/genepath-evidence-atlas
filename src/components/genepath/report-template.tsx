@@ -49,7 +49,7 @@ export function ReportTemplate() {
     <article className="report-sheet">
       <header className="report-head">
         <h1>GENEPATH PUBLIC RECORD REPORT</h1>
-        <dl><div><dt>Record</dt><dd>{p.accession}</dd></div><div><dt>Gene</dt><dd>{p.gene}</dd></div><div><dt>Position</dt><dd>chr{v?.chromosome} {v?.position} ({v?.assembly})</dd></div><div><dt>Record date</dt><dd>{v?.fetchedAt ?? "pending"}</dd></div><div><dt>Reviewed</dt><dd>{unlocked ? `${approval?.reviewedAt?.slice(0, 10)} (simulated review)` : "Not yet reviewed"}</dd></div><div><dt>Data</dt><dd>Public ClinVar, no patient data</dd></div></dl>
+        <dl><div><dt>Record</dt><dd>{p.accession}</dd></div><div><dt>Gene</dt><dd>{p.gene}</dd></div><div><dt>Position</dt><dd>chr{v?.chromosome} {v?.position} ({v?.assembly})</dd></div><div><dt>Record date</dt><dd>{v?.fetchedAt ?? "pending"}</dd></div><div><dt>Reviewed</dt><dd>{unlocked ? `${approval?.reviewedAt?.slice(0, 10)} (four demonstration checks)` : "Not yet reviewed"}</dd></div><div><dt>Data</dt><dd>Public ClinVar, no patient data</dd></div></dl>
       </header>
       <div className="report-result"><span>What the record says</span><strong>{p.sourceClassification}</strong></div>
       <section><h2>About this record</h2><p>This report follows public record {p.accession} for a change in the {p.gene} gene. It is not a test result for a person, and it is not a clinical result.</p></section>

@@ -1,7 +1,10 @@
-export const SELECTION_RULE = "Cases A, B, C and D are the first CFTR, PAH, SMN1 and DMD records in saved ClinVar search order, chosen from a library of 101 public records.";
+export const SELECTION_RULE = "Cases A, B, C and D are the first CFTR, PAH, SMN1 and DMD records in saved ClinVar search order.";
+export const LIBRARY_SELECTION_RULE = "The saved pipeline takes the first 25 records per gene in saved ClinVar API order that match the exact gene, have a germline classification and at least one review star, then adds the fixed first DMD record excluded by that filter.";
 export const LIBRARY_NOTE = "The full library is the saved ClinVar search output. Each record shows its accession number.";
+export const DATASET_HEADLINE = "18,900+ public ClinVar records (four genes, GRCh38 snapshot, release 2026-11-30)";
+export const DATASET_BREAKDOWN = "101 evidence stories and 91 complete simulated inputs are smaller working collections; 18,583 snapshot rows have usable position and allele fields.";
 export const SECOND_CF_RULE = "Second CF case, chosen by this rule: the first CFTR record in the saved search order with a pathogenic or likely pathogenic classification and a known protein change, from the list F508del, then G551D. Shown only as a public-record example.";
-export const REVIEW_CHECKS = ["Classification checked", "Three medicine facts checked", "Family wording checked for forbidden terms", "Ready to release"] as const;
+export const REVIEW_CHECKS = ["Classification checked", "Three medicine facts checked", "Family wording checked for forbidden terms", "Ready for family sharing"] as const;
 export function reviewComplete(checks: readonly boolean[]) {
   return checks.length === REVIEW_CHECKS.length && checks.every(Boolean);
 }

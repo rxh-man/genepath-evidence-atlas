@@ -15,8 +15,8 @@ describe("addendum rules", () => {
     expect(owlStatus("layla", false, false)).toBe("Withheld");
     expect(owlStatus("zain", true, false)).toBe("Withheld");
   });
-  it("has three ordered gates", () => expect(GATES).toEqual(["Variant present in the record?", "Gene matches the question?", "Ready for the family?"]));
-  it("formats the picker label", () => expect(sampleLabel(36, 101, "VCV1")).toBe("Simulated sample 37 of 101 · accession VCV1 · public ClinVar"));
+  it("has the same four ordered checks as clinical review", () => expect(GATES).toEqual(["Classification checked", "Three medicine facts checked", "Family wording checked for forbidden terms", "Ready for family sharing"]));
+  it("formats the simulated-input provenance label", () => expect(sampleLabel(36, 101, "VCV1")).toBe("Simulated input, built from a public record · accession VCV1"));
   it("routes parent questions", () => {
     expect(routeQuestion("My son is called Ali, born on 1/2/2025", items, "all", "all").text).toBe(PERSONAL_REPLY);
     expect(routeQuestion("What dose should he take?", items, "all", "all").text).toBe(CARE_TEAM_REPLY);

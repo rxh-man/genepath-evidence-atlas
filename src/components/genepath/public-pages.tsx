@@ -19,26 +19,18 @@ import {
   GitBranch,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogDescription,
-  DialogFooter,
-} from "@/components/ui/dialog";
 import { useProfile, type CaseId, type Profile } from "./profile-context";
 import { FactButton } from "./evidence-drawer";
 import { Helix, Owl } from "./visuals";
 import { AgentFlow } from "./agent-flow";
 import { JourneyNav, CareSection, Claim, ReviewNext } from "./story-shared";
-import { FamilyHelpSection, Glossary } from "./family-help";
+import { AppLimits, FamilyHelpSection, Glossary, WordsUsedHere } from "./family-help";
 import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
 import { AgentTeam, TravellingReport, SourceVsAgent, FamilyReportButtons, PitchHonest } from "./addendum";
-import { SELECTION_RULE, LIBRARY_NOTE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
-import { HomeSteps, HowThisHappened, FamilyHelpful, RawLibraryFile } from "./story-addendum";
+import { SELECTION_RULE, LIBRARY_NOTE, LIBRARY_SELECTION_RULE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
+import { DatasetCounts, HomeSteps, HowThisHappened, FamilyHelpful, RawLibraryFile } from "./story-addendum";
 import { ClassBars, PositionPlot } from "./report-template";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
@@ -58,10 +50,7 @@ function Heading({ title, description }: { title: string; description: string })
         <h1>{title}</h1>
         <p>{description}</p>
         <div className="page-heading-bottom">
-          <span className="data-note">
-            {profile?.gene ?? "Loading record"} · {profile?.accession ?? "No accession"} ·{" "}
-            {profile?.createdAt ?? ""}
-          </span>
+          {profile ? <span className="data-note">{profile.gene} · {profile.accession} · {profile.createdAt}</span> : <Link className="text-link" to="/samples">Select a record<ArrowRight className="size-3" /></Link>}
           <Tag>Research prototype</Tag>
         </div>
       </div>
@@ -72,7 +61,8 @@ function Loading() {
   const { error } = useProfile();
   return (
     <div className="container page-content">
-      <p className="data-note">{error ?? "Loading the selected public record."}</p>
+      <p className="data-note">{error ?? "Select a record to load its public evidence."}</p>
+      <Button asChild variant="outline"><Link to="/samples">Select a record<ArrowRight /></Link></Button>
     </div>
   );
 }
@@ -103,10 +93,6 @@ export function CaseSelector() {
           </Button>
         ))}
       </div>
-      <p className="selection-rule">
-        <strong>Declared selection rule:</strong>{" "}
-        {SELECTION_RULE}
-      </p>
     </section>
   );
 }
@@ -317,6 +303,7 @@ export function HomePage() {
           ))}
         </div>
       </section>
+      <div className="container"><AppLimits /></div>
     </>
   );
 }
@@ -494,11 +481,10 @@ export function EvidencePage() {
 }
 export function ClinicianPage() {
   const { profile: p, unlocked, approve, revoke } = useProfile();
-  const [dialog, setDialog] = useState(false);
   const [checks, setChecks] = useState<boolean[]>([false, false, false, false]);
-  useEffect(() => { setDialog(false); setChecks([false, false, false, false]); }, [p]);
+  useEffect(() => { setChecks([false, false, false, false]); }, [p]);
   return <>
-    <Heading title="Review before sharing." description="Read the source statement, inspect the agent's limits and check available guidance. The family explanation stays locked until this profile is reviewed." />
+    <Heading title="Review before sharing." description="Read the source statement, inspect the agent's limits and check available guidance. The family explanation stays locked until all four checks are ticked." />
     <div className="container page-content">
       {!p ? <Loading /> : <>
         <JourneyNav /><ProfileNotice />
@@ -515,13 +501,12 @@ export function ClinicianPage() {
           <ul>{p.limitations.map((limit) => <li key={limit}>{limit}</li>)}</ul>
           <Button variant="outline" asChild><Link to="/evidence">Inspect the evidence<ArrowUpRight /></Link></Button>
         </section>
-        <p className="data-note">Questions the family may ask, shown after release</p>
-        <section className="review-release"><div><div className="eyebrow">Simulated review for this public-record example</div><h2>{unlocked ? "Profile review recorded." : "The family explanation is locked."}</h2><p>This only releases a constructed public-record explanation. It is not approval of a real person's test or care plan.</p></div>
-          <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset sign-off" onClick={revoke}><RotateCcw /></Button></> : <Button onClick={() => setDialog(true)}><FileCheck2 />Review and release</Button>}</div>
+        <section className="review-release"><div><div className="eyebrow">Four checks for this public-record example</div><h2>{unlocked ? "Four checks recorded for this example." : "The family explanation is locked."}</h2><p><strong>Demonstration only. Ticking these boxes in this prototype does not approve any real case.</strong></p></div>
+          <div className="review-checklist">{REVIEW_CHECKS.map((label, position) => <label key={label}><Checkbox checked={checks[position] ?? false} onCheckedChange={(checked) => setChecks((current) => current.map((value, index) => index === position ? checked === true : value))} />{label}</label>)}</div>
+          <div className="signoff-action">{unlocked ? <><Button asChild><Link to="/family">Open family explanation<ArrowRight /></Link></Button><Button variant="outline" size="icon" aria-label="Reset checks" onClick={revoke}><RotateCcw /></Button></> : <Button disabled={!reviewComplete(checks)} onClick={() => approve(checks)}><Check />Record four checks</Button>}</div>
         </section>
       </>}
     </div>
-    <Dialog open={dialog} onOpenChange={setDialog}><DialogContent><DialogHeader><DialogTitle>Review {p?.gene} · {p?.accession}?</DialogTitle><DialogDescription>Simulated review for this public-record example. Checking an unverified fact does not turn it into verified evidence.</DialogDescription></DialogHeader><div className="space-y-5 py-4">{REVIEW_CHECKS.map((label, position) => <label key={label} className="flex items-center gap-3"><Checkbox checked={checks[position] ?? false} onCheckedChange={(checked) => setChecks((current) => current.map((value, index) => index === position ? checked === true : value))} />{label}</label>)}</div><DialogFooter><Button variant="outline" onClick={() => setDialog(false)}>Cancel</Button><Button disabled={!reviewComplete(checks)} onClick={() => { approve(checks); setDialog(false); }}><Check />Release family explanation</Button></DialogFooter></DialogContent></Dialog>
   </>;
 }
 export function FamilyPage() {
@@ -531,14 +516,16 @@ export function FamilyPage() {
     <Heading title="A story to discuss together." description="A plain-language view of the selected public record, with clear limits and questions." />
     <div className="container page-content">
       {p && <JourneyNav />}
+      <DatasetCounts />
       <div className="family-header-owl"><Owl /><span className="data-note">Ollie looked at the evidence. Here is what it shows and what it cannot show yet.</span></div>
       {p && <>
         <HowThisHappened />
+        <WordsUsedHere />
         <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars /></section>
         {!unlocked && <section className="care-section"><h2>Family report preview</h2><p>The public-record layout and charts are available now. The reviewed explanation, care guidance and final PDF require all four clinician review checks. Review is held only for this visit; refreshing or changing the record clears it.</p><Button asChild variant="outline"><Link to="/report">Preview the report with charts<ArrowRight /></Link></Button></section>}
       </>}
-      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>The reviewed family explanation awaits clinician review.</h2><p>The public story and charts above remain available. A constructed review of {p.gene} · {p.accession} is required before releasing its family explanation, guidance and final PDF. This is not a real patient's result.</p><Button asChild><Link to="/clinician">Open the clinical review<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
-        <h2>Clinician reviewed on {approval?.reviewedAt?.slice(0, 10)}</h2><p className="data-note">Simulated review for this public-record example, not a real clinical sign-off.</p>
+      {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>The reviewed family explanation awaits four checks.</h2><p>The public story and charts above remain available. All four checks for {p.gene} · {p.accession} are required before its reviewed family explanation, guidance and final PDF open. This is not a real patient's result.</p><Button asChild><Link to="/clinician">Open the four checks<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
+        <h2>Four checks recorded on {approval?.reviewedAt?.slice(0, 10)}</h2><p className="data-note">Demonstration only. These checks do not approve any real case.</p>
         <div className="notice"><LockKeyholeOpen className="size-4" />Review recorded for {p.gene} · {p.accession}. No real patient data.</div>
         <p className="family-plain-intro">Here is what the public record says, in plain words.</p>
         <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>This story follows public <Glossary term="ClinVar" definition="A public archive of reports about genetic variants and their reported relationships to conditions.">ClinVar</Glossary> record {p.accession} for a <Glossary term="variant" definition="A difference in a genetic sequence.">variant</Glossary> in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{p.gene}</Glossary> gene. It is not a test result for a person.</p></div></section>
@@ -800,6 +787,9 @@ export function PublicDataPage() {
       />
       <div className="container page-content">
         <CaseSelector />
+        <DatasetCounts />
+        <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
+        {!p ? <Loading /> : null}
         {p && (
           <>
             <RecordFacts />
@@ -948,6 +938,7 @@ export function AboutPage() {
       />
       <div className="container page-content">
         <ProfileNotice />
+        <AppLimits />
         <div className="about-path">
           {[
             {
@@ -1010,6 +1001,7 @@ export function SkillsPage() {
       />
       <div className="container page-content">
         <CaseSelector />
+        <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
         <section className="actual-skill-runs" aria-labelledby="actual-skills-title"><div className="eyebrow">Execution evidence</div><h2 id="actual-skills-title">Skills that actually ran</h2><div className="actual-skill-grid">
           <a href="https://clawbio.ai/skills.html#clinical-variant-reporter" target="_blank" rel="noreferrer"><strong>clinical-variant-reporter</strong><span>Version 0.1.0 · command acmg · MIT</span><p>The pinned classification engine ran for saved public records with explicit positions and bases. Incomplete independent evidence remains withheld.</p></a>
           <a href="https://clawbio.ai/skills.html#pubmed-summariser" target="_blank" rel="noreferrer"><strong>pubmed-summariser</strong><span>Version 0.2.0 · MIT</span><p>Four measured gene-level PubMed searches ran with abstract-opening summaries and no AI model. The results are not variant-matched evidence.</p></a>
@@ -1077,7 +1069,7 @@ export function DownloadsPage() {
         description="The selected sample's independent result file, containing source fields, agent logs and exact-claim evidence."
       />
       <div className="container page-content">
-        <CaseSelector /><p className="selection-rule">{SELECTION_RULE}</p>
+        <CaseSelector /><p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
         {p && (
           <>
             <ProfileNotice />
@@ -1118,7 +1110,7 @@ export function DownloadsPage() {
             </Button>
           </div>
         ))}
-        <div className="download-row"><div><h2>Sample story report</h2><p className="data-note">100 records, station skills and unavailable chapters by accession.</p></div><Button asChild variant="outline"><a href="/downloads/sample-story-report.json" download><Download />Story report</a></Button></div>
+        <div className="download-row"><div><h2>Sample story report</h2><p className="data-note">Original 100-record station report; the added fixed DMD story has its own result file above.</p></div><Button asChild variant="outline"><a href="/downloads/sample-story-report.json" download><Download />Story report</a></Button></div>
         <div className="download-row"><div><h2>Input and skill execution report</h2><p className="data-note">Updated page paths, skills that ran and every unavailable input or evidence step.</p></div><Button asChild variant="outline"><a href="/downloads/input-addendum-report.json" download><Download />Input report</a></Button></div>
         <div className="download-row">
           <div>
