@@ -520,13 +520,15 @@ export function FamilyPage() {
     <Heading title="A story to discuss together." description="A plain-language view of the selected public record, with clear limits and questions." />
     <div className="container page-content">
       {p && <JourneyNav />}
-      <DatasetCounts />
-      <PoweredByClawBio />
+      {p && <section className="care-section"><h2>What was found</h2>
+        <p><strong>What was identified:</strong> a change in the {p.gene} gene, public record {p.accession}. ClinVar lists it as {p.sourceClassification}.</p>
+        <p><strong>More about it:</strong> {!p.condition || /not provided|not specified/i.test(p.condition) ? "This public record does not name a linked condition." : `The public record links it to ${p.condition}.`} What this means for a child is a conversation with the care team.</p>
+        <p><strong>Where it was found:</strong> {p.variants[0]?.position ? `chromosome ${p.variants[0].chromosome}, position ${p.variants[0].position.toLocaleString("en-US")} (${p.variants[0].assembly})` : "the exact position is not given in this record"}, inside the {p.gene} gene.</p>
+        <PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} />
+      </section>}
       <FamilyLearningPath />
       {p && <>
-        <HowThisHappened compact />
         <WordsUsedHere />
-        <section className="care-section"><h2>The public records in charts</h2><p>These charts describe public records, not a person's health or the chance of a condition.</p><PositionPlot gene={p.gene} position={p.variants[0]?.position ?? null} /><ClassBars geneScopeNote /></section>
         {!unlocked && <section className="care-section"><h2>Family report preview</h2><p>The public-record layout and charts are available now. The reviewed explanation, care guidance and final PDF require all four clinician review checks. Review is held only for this visit; refreshing or changing the record clears it.</p><Button asChild variant="outline"><Link to="/report">Preview the report with charts<ArrowRight /></Link></Button></section>}
       </>}
       {!p ? <Loading /> : !unlocked ? <div className="family-lock"><div className="lock-orbit"><LockKeyhole /></div><h2>The reviewed family explanation awaits four checks.</h2><p>The public story and charts above remain available. All four checks for {p.gene} · {p.accession} are required before its reviewed family explanation, guidance and final PDF open. This is not a real patient's result.</p><Button asChild><Link to="/clinician">Open the four checks<ArrowRight /></Link></Button></div> : <div className="family-story unlock-animation">
