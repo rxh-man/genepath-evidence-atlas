@@ -11,7 +11,7 @@ Built for the Agents for Precision Health hackathon, Sidra Medicine, Doha, 5 and
 4. A clinician reviews the gaps and the sources.
 5. The family view shows a plain-language explanation, questions for the care team and a report.
 
-## Data
+## Data 
 - Public records only. No patient data is used, requested or created.
 - ClinVar (NCBI): freely accessible public archive.
 - Ensembl, PubMed, HPO: listed as sources; their terms are checked per file.
