@@ -57,7 +57,7 @@ export function SamplesPage() {
         <div className="sample-card-meta"><span>{sample.reviewStatus} · {sample.reviewStars} stars</span><span>ClinVar · fetched {sample.fetchedAt}</span></div>
         <details><summary>Selection rule</summary><p>{LIBRARY_SELECTION_RULE}</p></details>
         {storyInputFor(sample.accession)?.unavailableReason && <p className="input-unavailable">{storyInputFor(sample.accession)?.unavailableReason}</p>}
-        <div className="sample-card-actions"><Button asChild variant="outline"><Link to="/samples/$accession" params={{ accession: sample.accession }}>Open story<ArrowRight /></Link></Button><Button asChild variant="outline"><Link to="/upload" search={{ accession: sample.accession }}>Use as simulated input</Link></Button></div>
+        <div className="sample-card-actions"><Button asChild variant="outline"><Link to="/samples/$accession" params={{ accession: sample.accession }}>Open story<ArrowRight /></Link></Button>{storyInputFor(sample.accession)?.unavailableReason ? <Button variant="outline" disabled>Use as simulated input</Button> : <Button asChild variant="outline"><Link to="/upload" search={{ accession: sample.accession }}>Use as simulated input</Link></Button>}</div>
       </article>)}</div>
       {!filtered.length && <div className="empty-samples"><h2>No matching public records.</h2><p>No results were added to fill this view.</p></div>}
     </div>

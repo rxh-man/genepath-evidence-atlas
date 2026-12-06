@@ -29,8 +29,8 @@ import { orderSources, verificationBadge } from "@/lib/genepath/evidence-rules";
 import catalogue from "@/lib/genepath/skills.json";
 import index from "@/lib/genepath/profiles/index.json";
 import { AgentTeam, TravellingReport, SourceVsAgent, FamilyReportButtons, PitchHonest } from "./addendum";
-import { SELECTION_RULE, LIBRARY_NOTE, LIBRARY_SELECTION_RULE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
-import { DatasetCounts, HomeSteps, HowThisHappened, FamilyHelpful, RawLibraryFile } from "./story-addendum";
+import { LIBRARY_NOTE, LIBRARY_SELECTION_RULE, REVIEW_CHECKS, reviewComplete } from "@/lib/genepath/cf-rules";
+import { DatasetCounts, HomeSteps, HowThisHappened, RawLibraryFile } from "./story-addendum";
 import { ClassBars, PositionPlot } from "./report-template";
 import { Checkbox } from "@/components/ui/checkbox";
 import { CfDecoder, CfMedicineFacts } from "./cf-panels";
@@ -181,7 +181,7 @@ export function HomePage() {
               </Link>
             </Button>
           </div>
-          <p className="selection-rule">{SELECTION_RULE}</p>
+          <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p>
           <div className="hero-assurance">
             <span>
               <Check />
@@ -390,7 +390,7 @@ export function WalkthroughPage() {
     <Heading title="From record to review." description="Follow the recorded handoffs for this public sample, then review the evidence before opening its family explanation." />
     <div className="container page-content">
       {!p ? <Loading /> : <><JourneyNav /><ProfileNotice /><AgentFlow /><AgentTeam /><TravellingReport />
-        <p className="selection-rule">{SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p>
+        <p className="selection-rule">{LIBRARY_SELECTION_RULE}</p><p className="data-note">{LIBRARY_NOTE}</p>
         <details className="recorded-console-details"><summary>Full recorded console</summary><Replay /></details>
         <ReviewNext />
         <Button asChild variant="outline"><Link to="/family">Show me the released family view<ArrowRight /></Link></Button>
@@ -531,8 +531,7 @@ export function FamilyPage() {
         <section className="family-section"><span className="rank-number">01</span><div><h2>What was looked at</h2><p>This story follows public <Glossary term="ClinVar" definition="A public archive of reports about genetic variants and their reported relationships to conditions.">ClinVar</Glossary> record {p.accession} for a <Glossary term="variant" definition="A difference in a genetic sequence.">variant</Glossary> in the <Glossary term="gene" definition="A stretch of DNA with a role in making or regulating a product such as a protein.">{p.gene}</Glossary> gene. It is not a test result for a person.</p></div></section>
         <section className="family-section"><span className="rank-number">02</span><div><h2>What the public record says</h2><Claim text={`ClinVar reports ${p.sourceClassification} for ${p.accession}.`} sourceIds={sourceIds}>ClinVar reports <Glossary term="source classification" definition="The wording submitted to the public record, kept separate from GENEPATH's independent check.">{p.sourceClassification}</Glossary> for {p.accession}.</Claim><p>The <Glossary term="condition" definition="A health-related name supplied in the public record, not a finding about a person.">condition</Glossary> field is <Glossary term={p.condition} definition="The condition wording exactly as supplied in this ClinVar record.">{p.condition}</Glossary>. This wording does not say what the change means for a particular person.</p></div></section>
         <section className="family-section"><span className="rank-number">03</span><div><h2>What remains unknown</h2><p>No personal <Glossary term="genotype" definition="The genetic findings recorded for a person or sample.">genotype</Glossary>, symptoms, <Glossary term="phase" definition="Whether two changes are on the same or different copies of a gene.">phase</Glossary> or verified population frequency was provided.</p><p>The independent check is <Glossary term="not assessed" definition="GENEPATH did not have enough independently verified evidence to make its own assessment.">{p.outcome}</Glossary>. That does not change the source classification; it means this separate check is incomplete.</p></div></section>
-        <FamilyHelpful gene={p.gene} />
-        <CareSection family />
+        <Button asChild variant="outline"><Link to="/cf">Learn about CF from checked sources<ArrowRight /></Link></Button>
         <FamilyReportButtons />
         {p.gene === "CFTR" && <Button asChild variant="outline"><Link to="/cf-checklist">Build a family question list<ArrowRight /></Link></Button>}
         <div className="family-evidence-link"><Button asChild variant="outline"><Link to="/evidence">Read the same evidence<ArrowUpRight /></Link></Button><span className="data-note">Same accession. Same source statements. No added conclusions.</span></div>
@@ -1009,7 +1008,7 @@ export function SkillsPage() {
         <section className="care-section"><h2>Skill connections</h2><p>input file → pipeline → skill command → JSON output → checker → story. Each skill is called as a command, and its output is read back as JSON.</p></section>
         <section className="care-section"><h2>Not open source</h2><ul>{catalogue.filter((s) => s.license === "PROPRIETARY").map((s) => <li key={s.name}>{s.name} · {s.license}</li>)}</ul></section>
         <p className="data-note mb-5">
-          MIT-licensed catalogue, fetched 2026-12-04. variant-annotation: does not run on Windows yet.
+          Each licence is recorded from that skill's linked source, fetched 2026-12-04. variant-annotation: does not run on Windows yet.
           Its CLI was not executed. Catalogue entries alone do not establish tool performance.
         </p>
         <div className="toolbar">
@@ -1033,7 +1032,6 @@ export function SkillsPage() {
             </thead>
             <tbody>
               {catalogue
-                .filter((s) => s.license !== "PROPRIETARY")
                 .filter((s) =>
                   (s.name + " " + s.purpose).toLowerCase().includes(query.toLowerCase()),
                 )
@@ -1049,7 +1047,7 @@ export function SkillsPage() {
                       {s.purpose.replace(/demo/gi, "public-record example").replace(/synthetic/gi, "constructed")}
                     </td>
                     <td>
-                      {s.license} · {s.fetchedAt}{/dosage/i.test(s.purpose) && <strong className="block">Excluded from GENEPATH: gives dosing guidance</strong>}
+                      <a className="text-link" href={s.url} target="_blank" rel="noreferrer">{s.license}</a> · {s.fetchedAt}{/dosage/i.test(s.purpose) && <strong className="block">Excluded from GENEPATH: gives dosing guidance</strong>}
                     </td>
                   </tr>
                 ))}

@@ -36,6 +36,25 @@ export type Knowledge = { id: string; topic: string; age_band: string; treatment
 export function itemStatus(item: Knowledge) {
   return item.status === "Verified" && item.licence && item.source_url ? "Verified" : "Awaiting source";
 }
+export function sourcedFact(item: Knowledge) {
+  return itemStatus(item) === "Verified" && /^https:\/\//.test(item.source_url) &&
+    Boolean(item.text && item.source_name && item.source_year && item.accessed) &&
+    !/\bdiagnos(?:is|e|ed|tic)\b/i.test(item.text);
+}
+const CF_TOPICS = [
+  ["condition", "What CF is"],
+  ["genetics", "The CFTR gene"],
+  ["gene-basics", "Genes and variants"],
+  ["tests", "Sweat testing"],
+  ["genetic-tests", "Genetic tests and their limits"],
+  ["classification", "Variant classifications: uncertainty"],
+  ["treatment", "Medicine classes"],
+  ["life", "Questions at different life stages"],
+] as const;
+export function cfTopics(items: Knowledge[]) {
+  return CF_TOPICS.map(([id, title]) => ({ id, title, facts: items.filter((item) => item.topic === id && sourcedFact(item)).slice(0, 4) }))
+    .filter((topic) => topic.facts.length >= 2);
+}
 export const PERSONAL_REPLY = "Please do not share personal or medical details here. This tool answers general questions only.";
 export const CARE_TEAM_REPLY = "This needs your care team. Here is what to ask them.";
 export const NO_ANSWER = "No matching verified passage yet";

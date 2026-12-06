@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import result from "@/lib/genepath/profiles/result_A.json";
 import knowledge from "../../public/data/cf_knowledge.json";
-import { CARE_TEAM_REPLY, GATES, NO_ANSWER, routeQuestion, type Knowledge } from "@/lib/genepath/addendum-rules";
+import { CARE_TEAM_REPLY, GATES, NO_ANSWER, routeQuestion, cfTopics, sourcedFact, type Knowledge } from "@/lib/genepath/addendum-rules";
 import { classificationRuleRows } from "@/lib/genepath/classification-rules";
-import { DATASET_BREAKDOWN, DATASET_HEADLINE, LIBRARY_SELECTION_RULE, REVIEW_CHECKS } from "@/lib/genepath/cf-rules";
+import { DATASET_BREAKDOWN, DATASET_HEADLINE, REVIEW_CHECKS } from "@/lib/genepath/cf-rules";
 import { storyInputFor, storyInputs } from "@/lib/genepath/simulated-inputs";
 
 const items = knowledge as Knowledge[];
@@ -21,8 +21,29 @@ describe("targeted public-record corrections", () => {
     expect(storyInputFor("VCV005043371.1")?.unavailableReason).toContain("no complete GRCh38 coordinate and allele fields");
   });
 
-  it("states the actual 25-per-gene rule and added first DMD record", () => {
-    expect(LIBRARY_SELECTION_RULE).toBe("The saved pipeline takes the first 25 records per gene in saved ClinVar API order that match the exact gene, have a germline classification and at least one review star, then adds the fixed first DMD record excluded by that filter.");
+  it("shows only sourced CF facts in groups of two to four", () => {
+    const topics = cfTopics(items);
+    expect(topics).toHaveLength(6);
+    expect(topics.flatMap((topic) => topic.facts)).toHaveLength(20);
+    expect(topics.every((topic) => topic.facts.length >= 2 && topic.facts.length <= 4)).toBe(true);
+    expect(topics.flatMap((topic) => topic.facts).every(sourcedFact)).toBe(true);
+  });
+
+  it("withholds a fact without a link or dated verification", () => {
+    const fact = items[0];
+    if (!fact) throw new Error("Missing source fixture");
+    expect(sourcedFact({ ...fact, source_url: "" })).toBe(false);
+    expect(sourcedFact({ ...fact, accessed: "" })).toBe(false);
+    expect(sourcedFact({ ...fact, status: "Awaiting source" })).toBe(false);
+    expect(cfTopics([{ ...fact, source_url: "" }])).toEqual([]);
+  });
+
+  it("links general CF answers to the same checked source as CF learning", () => {
+    const answer = routeQuestion("What does the CFTR gene do?", items, "all", "all");
+    const sources = cfTopics(items).flatMap((topic) => topic.facts.map((fact) => fact.source_url));
+    expect(answer.kind).toBe("answer");
+    expect(answer.items.length).toBeGreaterThan(0);
+    expect(answer.items.every((fact) => sources.includes(fact.source_url))).toBe(true);
   });
 
   it("uses the same four check names for review and story gates", () => {

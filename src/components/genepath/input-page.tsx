@@ -1,4 +1,4 @@
-import { DatasetCounts, HowThisHappened } from "./story-addendum";
+import { DatasetCounts, HowThisHappened, LearnAboutCf } from "./story-addendum";
 import { useEffect, useRef, useState, type ChangeEvent } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Dna, FileCheck2, FileUp, Search, Shuffle } from "lucide-react";
@@ -122,7 +122,7 @@ export function StoryPage() {
     <div className="page-heading"><div className="container"><div className="eyebrow">{track}</div><h1>A result can be hard to explain.</h1><p>Families need to know what a genetic change is, what public records actually say and which questions remain open.</p><p className="constructed-label">Constructed public-record example. Not a result for any person and not released to any family.</p></div></div>
     <FamilyHelpSection />
     {/* The story keeps these explanation panels public beneath the constructed-example label; family care and final reports stay gated. */}
-    <div className="container page-content">{profile && <JourneyNav />}<OrderedEvidenceStory /><HowThisHappened /></div>
+    <div className="container page-content">{profile && <JourneyNav />}<OrderedEvidenceStory /><HowThisHappened /><LearnAboutCf /></div>
   </>;
 }
 
@@ -216,7 +216,7 @@ export function UploadPage({ initialAccession }: { initialAccession?: string } =
       </div>
       {busy && <p className="notice" role="status">Checking the input in this browser.</p>}
       <DatasetCounts />
-      {selectedStory && <SimulatedRecordCard story={selectedStory} />}
+      {selectedStory && <><SimulatedRecordCard story={selectedStory} /><Button disabled={busy || !selectedStory.input} onClick={() => chooseStory(selectedStory.sample.accession)}>Use as simulated input<ArrowRight /></Button></>}
       {error && <div className="input-error" role="alert"><h2>The check failed and the run stopped.</h2><p>{error}</p><p>No match or story was started. Choose a valid VCF or draw a simulated input.</p></div>}
       {processed && <div ref={storyRef} className="processed-story" id="input-story">
         <FamilyFirst processed={processed} />

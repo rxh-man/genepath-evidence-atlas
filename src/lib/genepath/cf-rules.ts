@@ -1,5 +1,5 @@
 export const SELECTION_RULE = "Cases A, B, C and D are the first CFTR, PAH, SMN1 and DMD records in saved ClinVar search order.";
-export const LIBRARY_SELECTION_RULE = "The saved pipeline takes the first 25 records per gene in saved ClinVar API order that match the exact gene, have a germline classification and at least one review star, then adds the fixed first DMD record excluded by that filter.";
+export const LIBRARY_SELECTION_RULE = "Selection rule: retain, in saved ClinVar API order, up to 25 exact-gene records per CFTR, PAH, SMN1 and DMD with a germline classification and at least one review star, then add the fixed first DMD record excluded by that filter.";
 export const LIBRARY_NOTE = "The full library is the saved ClinVar search output. Each record shows its accession number.";
 export const DATASET_HEADLINE = "18,900+ public ClinVar records (four genes, GRCh38 snapshot, release 2026-11-30)";
 export const DATASET_BREAKDOWN = "101 evidence stories and 91 complete simulated inputs are smaller working collections; 18,583 snapshot rows have usable position and allele fields.";

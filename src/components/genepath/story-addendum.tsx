@@ -3,10 +3,10 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { MessageCircle, X, FlaskConical, MapPin, Library, Stethoscope, BookHeart, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useProfile } from "./profile-context";
-import { routeQuestion, OWLS, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
+import { routeQuestion, sourcedFact, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
 import { suggestionsFor, CHAT_NOTE, HOME_STEPS } from "@/lib/genepath/story-rules";
 import lib from "@/lib/genepath/library-count.json";
-import { DATASET_BREAKDOWN, DATASET_HEADLINE, REVIEW_CHECKS } from "@/lib/genepath/cf-rules";
+import { DATASET_BREAKDOWN, DATASET_HEADLINE } from "@/lib/genepath/cf-rules";
 import { CLINIC_QUESTIONS } from "./family-help";
 
 export function AskDrawer() {
@@ -72,10 +72,9 @@ export function HowThisHappened() {
   return <section className="how-happened" aria-labelledby="how-happened">
     <h2 id="how-happened">How this happened</h2>
     <ol className="how-people">
-      <li><strong>The lab</strong><p>A lab reads the sample and writes a list of letters, as a lab report. Here the letters come from a public record, not a person.</p></li>
-      <li><strong>The software</strong><p>It finds the gene and the position, then checks public records. Each step is an owl:</p><ul>{OWLS.map((o) => <li key={o.id}><b>{o.name}</b>: {o.role}</li>)}</ul></li>
-      <li><strong>The clinician</strong><p>All four checks are required before the reviewed family explanation can be shared. The travelling card is only a picture of the journey, not approval.</p><ul>{REVIEW_CHECKS.map((check) => <li key={check}>{check}</li>)}</ul></li>
-      <li><strong>The family</strong><p>The family reads the story, asks questions and brings them to the care team. If something does not fit your child, tell the care team. They can check it again.</p></li>
+      <li><strong>The lab</strong><p>A lab writes a list of genetic letters. In this example, that list comes from a public record, not a person.</p></li>
+      <li><strong>The software</strong><p>It finds the gene and position, then compares the change with public records.</p></li>
+      <li><strong>The clinician</strong><p>Before family sharing, a clinician must check the classification, three medicine facts, family wording and readiness. These four checks apply only to this public-record example.</p></li>
     </ol>
     <h3>How this story was made</h3>
     <ul className="how-facts">{facts.map(([k, val, s]) => <li key={k}><b>{k}:</b> {val} <span className="data-note">({s})</span></li>)}</ul>
@@ -89,10 +88,26 @@ export function HowThisHappened() {
 export function RawLibraryFile() {
   return <div className="raw-library">
     <h3>See the full public data file</h3>
-    <p>{lib.records} ClinVar records for CFTR, PAH, SMN1 and DMD (GRCh38), release {lib.release}, accessed {lib.accessed}.</p>
-    <div className="hero-buttons"><Button asChild variant="outline"><a href="/data/clinvar_library.csv" download>Download the {lib.records} records (CSV)</a></Button><Button asChild variant="outline"><a href="https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz" target="_blank" rel="noreferrer">Original ClinVar raw file</a></Button></div>
+    <p>{lib.records.toLocaleString("en-US")}+ ClinVar records for CFTR, PAH, SMN1 and DMD (GRCh38), release {lib.release}, accessed {lib.accessed}.</p>
+    <div className="hero-buttons"><Button asChild variant="outline"><a href="/data/clinvar_library.csv" download>Download the {lib.records.toLocaleString("en-US")}+ records (CSV)</a></Button><Button asChild variant="outline"><a href="https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz" target="_blank" rel="noreferrer">Original ClinVar raw file</a></Button></div>
     <p className="data-note">The CSV keeps the original fields for these four genes. The original file covers every gene and is very large. ClinVar is public domain (US NCBI).</p>
   </div>;
+}
+
+export function LearnAboutCf() {
+  const [facts, setFacts] = useState<Knowledge[]>([]);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/data/cf_knowledge.json", { signal: controller.signal }).then((r) => r.json()).then((items: Knowledge[]) => {
+      const first = [items.find((item) => item.topic === "condition" && sourcedFact(item)), items.find((item) => item.topic === "genetics" && sourcedFact(item))];
+      setFacts(first.filter((item): item is Knowledge => Boolean(item)));
+    }).catch(() => {});
+    return () => controller.abort();
+  }, []);
+  return <details className="care-section cf-topic"><summary>Learn about CF</summary>
+    <ul>{facts.map((fact) => <li key={fact.id}><p>{fact.text}</p><a className="text-link" href={fact.source_url} target="_blank" rel="noreferrer">{fact.source_name}, {fact.source_year}</a></li>)}</ul>
+    <Button asChild variant="outline"><Link to="/cf">Open CF learning topics<ArrowRight /></Link></Button>
+  </details>;
 }
 
 export function FamilyHelpful({ gene }: { gene: string }) {

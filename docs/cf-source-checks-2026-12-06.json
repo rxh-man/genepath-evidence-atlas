@@ -1,0 +1,134 @@
+[
+  {
+    "id": "checked-20261206-01",
+    "claim": "A gene is the basic physical and functional unit of heredity.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/basics/gene/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "26e587d7ed8fcd0cff25b4781e56cae36a07217b3c0eaef86e015de5bdfa2b0f",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-02",
+    "claim": "Genes are made up of DNA.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/basics/gene/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "26e587d7ed8fcd0cff25b4781e56cae36a07217b3c0eaef86e015de5bdfa2b0f",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-03",
+    "claim": "A gene variant is a permanent change in the DNA sequence that makes up a gene.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "3d9e684e04075bfc732e840f6a7693b4ae4b0aea37fae7fe418bd1f58c4b5c90",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-04",
+    "claim": "Variants can affect one or more DNA building blocks (nucleotides) in a gene.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "3d9e684e04075bfc732e840f6a7693b4ae4b0aea37fae7fe418bd1f58c4b5c90",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-05",
+    "claim": "A sweat test measures the amount of chloride in your sweat.",
+    "source_url": "https://medlineplus.gov/lab-tests/sweat-test-for-cystic-fibrosis/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "85f23f8f0dd3006d39739f898a9e51a394e0d3d871f19eee9a65489b2c54ee30",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-06",
+    "claim": "Chloride and sodium form the salt found in your sweat.",
+    "source_url": "https://medlineplus.gov/lab-tests/sweat-test-for-cystic-fibrosis/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "85f23f8f0dd3006d39739f898a9e51a394e0d3d871f19eee9a65489b2c54ee30",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-07",
+    "claim": "Genetic testing is a type of medical test that identifies changes in genes, chromosomes, or proteins.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/genetictesting/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "f57ddf3e027cdf08b1a9961f39f413fe161422c630ea76fe9e5b41b2f0bae3c4",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-08",
+    "claim": "The results of genetic tests are not always straightforward, which often makes them challenging to interpret and explain.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/interpretingresults/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "5f8771dd90ea3d5daa4ad2d7cfbc588aa8a6461281acafb3c1f5ee6147221329",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-09",
+    "claim": "Also, health care providers typically cannot use a positive test result to predict the course or severity of a condition.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/interpretingresults/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "5f8771dd90ea3d5daa4ad2d7cfbc588aa8a6461281acafb3c1f5ee6147221329",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-10",
+    "claim": "It is possible, however, that the test missed a disease-causing genetic alteration because many tests cannot detect all genetic changes that can cause a particular disorder.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/interpretingresults/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "5f8771dd90ea3d5daa4ad2d7cfbc588aa8a6461281acafb3c1f5ee6147221329",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-11",
+    "claim": "If a genetic test finds a change in DNA that has not been confirmed to play a role in the development of disease, known as a variant of uncertain significance (VUS or VOUS), it can be difficult to tell whether it is a natural polymorphism or a disease-causing variant.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/interpretingresults/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "5f8771dd90ea3d5daa4ad2d7cfbc588aa8a6461281acafb3c1f5ee6147221329",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  },
+  {
+    "id": "checked-20261206-12",
+    "claim": "For these variants, there may not be enough scientific research to confirm or refute a disease association or the research may be conflicting.",
+    "source_url": "https://medlineplus.gov/genetics/understanding/testing/interpretingresults/",
+    "opened_status": 200,
+    "exact_match": true,
+    "checked_on": "2026-12-06",
+    "source_text_sha256": "5f8771dd90ea3d5daa4ad2d7cfbc588aa8a6461281acafb3c1f5ee6147221329",
+    "source_year_note": "Publication year is not stated on the opened page. No year inferred from references.",
+    "licence_url": "https://medlineplus.gov/about/using/usingcontent/"
+  }
+]

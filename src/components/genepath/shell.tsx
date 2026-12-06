@@ -103,6 +103,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </div>
         </header>
         <div className="track-strip"><div className="container"><span>SIDRA MEDICINE · GENEPATH</span><strong>Track 1: rare and paediatric disease</strong><Link to="/upload">Start with an input<ArrowUpRight className="size-3" /></Link></div></div>
+        <div className="prototype-banner"><div className="container">Research prototype. Built from public genetic records. No patient data is used.</div></div>
         <main>{children}</main>
         <AskDrawer />
         <footer className="site-footer">
@@ -133,7 +134,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                   Built from public genetic records. No patient data is used. Each case is a profile
                   constructed from public variant records, not a real patient.{" "}
                   <Link className="footer-credit" to="/skills">
-                    Powered in part by <ClawBio /> · MIT licensed{" "}
+                    Built with <ClawBio /> skills. Each skill's licence is listed on /skills.{" "}
                     <ArrowUpRight className="inline size-2.5" />
                   </Link>
                 </p>

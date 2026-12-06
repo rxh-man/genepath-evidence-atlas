@@ -4,7 +4,7 @@ import { ArrowRight, Download, Printer, Search, Stamp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useProfile } from "./profile-context";
 import { Glossary } from "./family-help";
-import { OWLS, OWL_REASON, GATES, owlLine, owlStatus, routeQuestion, itemStatus, ACCURACY, DISCLAIMER, MATCH_SENTENCE, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
+import { OWLS, OWL_REASON, GATES, owlLine, owlStatus, routeQuestion, cfTopics, ACCURACY, DISCLAIMER, MATCH_SENTENCE, type Knowledge, type AskResult } from "@/lib/genepath/addendum-rules";
 import { cfQuestions } from "@/lib/genepath/cf-rules";
 import { classificationRuleRows } from "@/lib/genepath/classification-rules";
 
@@ -126,19 +126,21 @@ function useKnowledge() {
 
 export function CfHubPage() {
   const items = useKnowledge();
-  const [n, setN] = useState(0);
-  const sources = useMemo(() => [...new Set((items ?? []).map((i) => i.source_name))], [items]);
-  useEffect(() => { if (!items) return; if (reduced()) { setN(items.length); return; } let k = 0; const t = setInterval(() => { k += 1; setN(Math.min(k, items.length)); if (k >= items.length) clearInterval(t); }, 60); return () => clearInterval(t); }, [items]);
-  const group = (t: string) => (items ?? []).filter((i) => i.topic === t);
-  const Item = ({ i }: { i: Knowledge }) => itemStatus(i) === "Verified" ? <li>{i.text} <span className="pill">{i.source_name}, {i.source_year} · Verified</span></li> : <li>{i.text} <span className="pill">Awaiting source</span></li>;
+  const topics = useMemo(() => cfTopics(items ?? []), [items]);
   return <>
-    <div className="page-heading"><div className="container"><div className="eyebrow">Cystic fibrosis knowledge hub</div><h1>Understanding CF, step by step.</h1><p>Plain-language topics. Only verified items appear as answers; others appear as questions to ask the care team.</p></div></div>
+    <div className="page-heading"><div className="container"><div className="eyebrow">Cystic fibrosis knowledge hub</div><h1>Understanding CF, step by step.</h1><p>General information from checked public sources. How it applies to a child is a conversation with their care team.</p></div></div>
     <div className="container page-content">
-      <section className="import-panel" aria-live="polite"><strong>Imported {n} items from {sources.length} sources, 2026-12-06</strong><ul>{sources.map((s) => { const any = (items ?? []).find((i) => i.source_name === s); return <li key={s}>{s} · licence: {any?.licence || "Awaiting source"}</li>; })}</ul></section>
-      <div className="lifecycle" aria-label="Life stages timeline">{["Newborn", "Infant", "Child", "Teenager", "Adult"].map((s) => <span key={s}>{s}</span>)}</div>
-      {[["genetics", "Genetics basics"], ["tests", "Tests: newborn screening, sweat test, genetic test"], ["life", "Life stages"], ["treatment", "Treatment stages (medicine classes only, never dosing)"], ["daily", "Daily care"], ["support", "Support"]].map(([t, h]) => <section key={t} className="care-section"><h2>{h}</h2><ul>{group(t!).map((i) => <Item key={i.id} i={i} />)}</ul></section>)}
-      <p className="data-note">Words: <Glossary term="screening" definition="A first check offered to many babies, followed by other tests if needed.">screening</Glossary>, <Glossary term="gene" definition="A stretch of DNA with instructions.">gene</Glossary>, <Glossary term="protein" definition="Something the body builds from gene instructions.">protein</Glossary>.</p>
-      <GeneStations /><GeneTherapyConcept />
+      {!items && <p role="status">Loading checked sources.</p>}
+      {topics.map((topic) => <details key={topic.id} className="care-section cf-topic">
+        <summary>{topic.title}</summary>
+        <ul>{topic.facts.map((fact) => <li key={fact.id} data-cf-fact={fact.id}>
+          <p>{fact.text}</p>
+          <a className="text-link" href={fact.source_url} target="_blank" rel="noreferrer">{fact.source_name}<ArrowRight className="inline size-3" /></a>
+          <p className="data-note">Source year: {fact.source_year}. Accessed: {fact.accessed}. Licence: {fact.licence}.</p>
+        </li>)}</ul>
+        <p className="data-note">Last checked: {topic.facts.map((fact) => fact.accessed).sort().at(-1)}. Ask your care team to explain how this applies to your child.</p>
+      </details>)}
+      <p className="data-note">Some topics are waiting for a verified source and are not shown yet.</p>
       <Button asChild><Link to="/ask">Ask a general question<ArrowRight /></Link></Button>
     </div>
   </>;
@@ -158,7 +160,7 @@ export function AskPage() {
       <div className="ask-pickers"><label>Age <select value={age} onChange={(e) => setAge(e.target.value)}>{["all", "newborn", "infant", "child", "teen", "adult"].map((a) => <option key={a}>{a}</option>)}</select></label><label>Treatment stage <select value={stage} onChange={(e) => setStage(e.target.value)}>{["all", "starting", "planning", "ongoing"].map((a) => <option key={a}>{a}</option>)}</select></label></div>
       <div className="ask-prebuilt">{prebuilt.map((t) => <Button key={t} variant="outline" size="sm" onClick={() => ask(t)}>{t}</Button>)}</div>
       <div className={`ask-sources ${beam ? "beam" : ""}`}>{[...new Set((items ?? []).map((i) => i.source_name))].map((s) => <span key={s} className="pill">{s}</span>)}</div>
-      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <span key={it.id} className="pill">{it.source_name}, {it.source_year}</span>)}{m.r.closestSource && <a className="text-link" href={m.r.closestSource.source_url} target="_blank" rel="noreferrer">Closest source: {m.r.closestSource.source_name}</a>}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
+      <ol className="ask-log">{log.map((m, i) => <li key={i}><p className="ask-q">{m.q}</p><p>{m.r.text}</p>{m.r.items.map((it) => <a key={it.id} className="pill" href={it.source_url} target="_blank" rel="noreferrer">{it.source_name}, {it.source_year}</a>)}{m.r.closestSource && <a className="text-link" href={m.r.closestSource.source_url} target="_blank" rel="noreferrer">Closest source: {m.r.closestSource.source_name}</a>}{m.r.question && <p className="ask-care"><strong>Ask your care team:</strong> {m.r.question}</p>}</li>)}</ol>
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); ask(q); }}><label htmlFor="ask-input" className="sr-only">Your question</label><input id="ask-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Type a general question" autoComplete="off" /><Button type="submit"><Search />Ask</Button></form>
     </div>
   </>;

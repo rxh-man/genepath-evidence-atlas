@@ -1,5 +1,14 @@
 # GENEPATH
 
+## Uploaded consistency and CF learning fixes
+- [x] Unify saved selection wording, counts, picker details and per-skill licence links.
+- [x] Show collapsed, sourced-only CF topics and check official additional sources.
+- [x] Simplify family learning and add a collapsed CF section on story.
+- [x] Verify all requested pages, source links and both Ask question paths; record the results.
+- [ ] Complete newborn-screening limits, medicine classes and life-stage facts: official CFF pages block access; other opened sources did not verify these topics or their reuse terms.
+
+Checks: 16 pages, 475 links, 62 tests, 20 CF facts with 20 links, dosing refusal, full four-check family release and five phone layouts. Details: docs/targeted-cf-page-checks-2026-12-06.md. Two external destinations remain inaccessible; no internal link errors. New source years not stated on the opened pages are explicitly not invented. Preview only.
+
 ## Targeted site corrections
 - [x] Use one snapshot headline and identical small story/input breakdown on all five requested pages.
 - [x] Allow all 101 evidence stories as simulated inputs and expose their raw ClinVar records.

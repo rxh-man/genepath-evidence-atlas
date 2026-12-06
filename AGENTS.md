@@ -53,3 +53,5 @@ use the editor.
 - The Ask GENEPATH drawer lives in the site shell (in-memory only) and the home library count comes from scripts/build_library_and_knowledge.py output; never hand-edit counts.
 - Public workflow, aggregate charts and unreviewed report previews remain visible before review; family care guidance and final PDF actions require accession-bound release, so public context is not mistaken for clinical approval.
 - Show snapshot, story and picker counts from their respective generated datasets together; they cover different collections and must not be presented as interchangeable totals.
+- Render CF learning from dated, source-linked knowledge facts in collapsed groups of two to four; retain exact-claim checks separately so source access alone never establishes verification.
+- Keep detailed owl roles on the workflow stage and general disease learning in the CF hub; the family process uses three plain steps and the story links only two introductory CF facts to avoid repetition.

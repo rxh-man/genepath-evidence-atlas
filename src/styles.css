@@ -3032,3 +3032,12 @@
 .clinic-question-card ol { margin-top: .6rem; padding-left: 1.25rem; display: grid; gap: .4rem; }
 .app-limits ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 @media(max-width:600px) { .raw-record-grid, .words-used dl { grid-template-columns: 1fr; } }
+
+.cf-topic { margin-block: 0; padding-block: 1.1rem; border-top: 1px solid var(--border); }
+.cf-topic summary { cursor: pointer; color: var(--primary); font-weight: 600; font-size: 1.1rem; }
+.cf-topic ul { display: grid; gap: 1.1rem; margin-block: 1.1rem; }
+.cf-topic li p { margin-block: .4rem; }
+.cf-topic .text-link { overflow-wrap: anywhere; }
+.prototype-banner { padding-block: .65rem; color: var(--muted-foreground); border-bottom: 1px solid var(--border); font-size: .75rem; line-height: 1.6; }
+.cf-topic summary { padding-right: 1rem; overflow-wrap: anywhere; }
+main { padding-bottom: 5rem; }

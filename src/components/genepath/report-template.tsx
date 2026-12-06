@@ -15,7 +15,7 @@ function Legend() {
 
 export function ClassBars() {
   const genes = Object.keys(charts.genes) as Gene[];
-  return <figure className="chart"><figcaption>How the {genes.reduce((a, g) => a + Object.values(charts.genes[g].counts).reduce((x, y) => x + y, 0), 0)} public records are classified, by gene</figcaption>
+  return <figure className="chart"><figcaption>How the {genes.reduce((a, g) => a + Object.values(charts.genes[g].counts).reduce((x, y) => x + y, 0), 0).toLocaleString("en-US")}+ public records are classified, by gene</figcaption>
     <svg viewBox="0 0 600 190" role="img" aria-label="Stacked bars of ClinVar classifications per gene">
       {genes.map((g, row) => { const c = charts.genes[g].counts as Record<string, number>; const total = Object.values(c).reduce((a, b) => a + b, 0); let x = 70; return <g key={g}>
         <text x="0" y={row * 45 + 27} className="chart-label">{g}</text>
