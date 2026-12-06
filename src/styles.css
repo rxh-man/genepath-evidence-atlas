@@ -3101,3 +3101,12 @@ main { padding-bottom: 5rem; }
 @media (max-width: 700px) { .comparison-progress, .research-gene-grid { grid-template-columns: 1fr; } .comparison-progress > div + div { border-left: 0; border-top: 1px solid var(--border); } .genome-comparison .validation-grid, .ancestry-report .validation-grid { grid-template-columns: 1fr; } }
 .lang-switch select { border: 1px solid var(--border); border-radius: .4rem; background: var(--background); padding: .2rem .35rem; font-size: .75rem; max-width: 8.5rem; }
 .translation-badge { display: inline-block; margin-top: .5rem; padding: .15rem .5rem; border: 1px solid var(--border); border-radius: 999px; font-size: .7rem; }
+.genome-scanner { position: relative; margin-block: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: .75rem; background: color-mix(in oklab, var(--primary) 5%, var(--background)); overflow: hidden; }
+.genome-scanner svg { width: 100%; height: 160px; }
+.genome-scanner line { stroke: var(--border); stroke-width: 1.4; }
+.genome-scanner .helix-a { fill: var(--primary); } .genome-scanner .helix-b { fill: var(--foreground); opacity: .7; }
+.helix-rung { animation: rung-pulse 2.4s ease-in-out infinite; }
+.scan-beam { animation: scan-sweep 2.8s linear infinite; }
+@keyframes rung-pulse { 50% { opacity: .35; } }
+@keyframes scan-sweep { to { transform: translateX(680px); } }
+@media (prefers-reduced-motion: reduce) { .helix-rung, .scan-beam { animation: none; } }

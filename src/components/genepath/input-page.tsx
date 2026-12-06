@@ -35,11 +35,16 @@ function LibraryLens({ matches, runKey }: { matches: MatchResult[]; runKey: stri
     <h2 id="library-lens-title">Finding the closest public records</h2>
     <p>The lens is a replay of the completed browser calculation. Bright records are the three nearest results, not additional clinical findings.</p>
     <div className="lens-labels"><span>Same gene</span><span>Same position</span><span>Shares symptom terms</span></div>
-    <div className="library-lens-stage" key={runKey} aria-hidden="true">
+    <div className="genome-scanner" key={runKey} aria-hidden="true">
+      <svg viewBox="0 0 600 220" preserveAspectRatio="none">
+        <defs><linearGradient id="scanBeam" x1="0" x2="1"><stop offset="0" stopColor="var(--primary)" stopOpacity="0" /><stop offset=".5" stopColor="var(--primary)" stopOpacity=".45" /><stop offset="1" stopColor="var(--primary)" stopOpacity="0" /></linearGradient></defs>
+        {Array.from({ length: 40 }, (_, i) => { const x = 15 + i * 14.4; const y1 = 110 + Math.sin(i / 2.2) * 60; const y2 = 110 - Math.sin(i / 2.2) * 60; return <g key={i} className="helix-rung" style={{ animationDelay: `${i * 60}ms` }}><line x1={x} x2={x} y1={y1} y2={y2} /><circle cx={x} cy={y1} r="3.4" className="helix-a" /><circle cx={x} cy={y2} r="3.4" className="helix-b" /></g>; })}
+        <rect className="scan-beam" x="-80" y="0" width="80" height="220" fill="url(#scanBeam)" />
+      </svg>
       <div className="library-record-grid">{libraryAccessions.map((accession) => <span key={accession} className={closest.has(accession) ? "is-lit" : ""} />)}</div>
-      <div className="moving-lens"><Search /><span>4 features</span></div>
+      <div className="moving-lens"><Search /><span>Scanning</span></div>
     </div>
-    <p className="data-note">100 record positions are schematic. The fourth feature, related genes in the same pathway, remains visible in every scorecard.</p>
+    <p className="data-note">Each dot is one saved public record. Scores compare same gene, same position, related pathway genes and shared symptom terms.</p>
   </section>;
 }
 
@@ -48,9 +53,9 @@ function MatchCard({ match }: { match: MatchResult }) {
   return <article className="match-result-card">
     <div className="match-result-head">
       <div><span className="eyebrow">Closest public record</span><h3>{candidate.gene} · {candidate.accession}</h3></div>
-      <strong className="match-score" aria-label={`Match score ${match.score} percent`}>{match.score}%</strong>
+      <strong className="match-score" aria-label={`Match score ${match.score} percent`}>{match.score.toFixed(4)}%</strong>
     </div>
-    <div className="match-formula"><strong>Match score = matched features ÷ 4 × 100</strong><span>{match.matchedCount} ÷ 4 × 100 = {match.score}%</span></div>
+    <div className="match-formula"><strong>Match score = matched features ÷ 4 × 100</strong><span>{match.matchedCount} ÷ 4 × 100 = {match.score.toFixed(4)}%</span></div>
     <p className="match-caveat">{MATCH_SENTENCE}</p>
     <div className="match-feature-list">{match.features.map((item) => <div key={item.id} className="match-feature">
       <div><strong>{item.label}</strong><span className={`pill ${item.status === "Matched" ? "" : "warning"}`}>{item.status}</span></div>

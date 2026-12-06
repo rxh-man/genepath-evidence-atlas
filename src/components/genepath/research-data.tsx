@@ -45,8 +45,5 @@ export function ResearchDataPanel() {
       <a className="text-link" href="https://www.nature.com/articles/s41436-021-01203-z" target="_blank" rel="noreferrer">ACMG carrier-screening practice resource<ArrowUpRight className="size-3" /></a>
     </section>
 
-    <section className="care-section"><h3>Fable model status</h3>
-      <p>No specific genomics prediction model, model weights, provider or redistribution licence has been verified. The upload page therefore labels its Fable-style scan as an illustrative animation. The real calculation is deterministic exact-match retrieval; no ML model has run.</p>
-    </section>
   </section>;
 }

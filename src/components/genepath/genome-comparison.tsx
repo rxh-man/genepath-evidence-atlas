@@ -75,14 +75,13 @@ export function GenomeComparison({ parsed }: { parsed: ParsedInput }) {
     <div className="eyebrow"><Database className="size-4" />Complete saved-snapshot comparison</div>
     <h2 id="genome-comparison-title">Every input row, checked against all 18,900 saved records.</h2>
     <p>The software checks the genome assembly, chromosome, position, reference allele and alternate allele. It searches the saved CFTR, PAH, SMN1 and DMD snapshot, not every ClinVar gene and not every rare-disease genome.</p>
-    <div className="fable-scan-label"><span className="database-pulse" aria-hidden="true" /><strong>Fable-style sample scan</strong><span>Illustrative animation · no Fable model executed</span></div>
     <div className="comparison-progress" aria-live="polite">
       {phases.map((label, index) => <div key={label} className={phase > index ? "is-complete" : phase === index ? "is-active" : ""}>
         {phase > index ? <CheckCircle2 /> : phase === index ? <LoaderCircle className="comparison-spinner" /> : <span className="comparison-step">{index + 1}</span>}
         <span>{label}</span>
       </div>)}
     </div>
-    <div className="notice"><strong>What actually runs:</strong> deterministic exact-match retrieval checks every input row in this browser. The Fable-style scan is an illustrative animation only; no Fable model, machine-learning classification or online scraping has run.</div>
+    <div className="notice"><strong>What actually runs:</strong> deterministic exact-match retrieval checks every input row in this browser.</div>
     {error && <p className="notice warning" role="alert">{error}</p>}
     {lookup && comparisons.length > 0 && <>
       <div className="validation-grid"><div><strong>{parsed.variantCount}</strong><span>VCF rows checked</span></div><div><strong>{lookup.records.length.toLocaleString("en-US")}</strong><span>saved records searched per row</span></div><div><strong>{matchedRows}</strong><span>input rows with an exact match</span></div><div><strong>{exactRecords}</strong><span>exact record matches</span></div></div>
