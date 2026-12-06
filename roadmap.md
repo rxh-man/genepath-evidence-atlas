@@ -1,5 +1,12 @@
 # GENEPATH
 
+## Complete home and family translation
+- [x] Correct missed late content, language-switch races and silently cached failures.
+- [x] Translate ordinary labels and medical wording without appended English; preserve record identifiers.
+- [x] Test translation state changes and verify both pages with the real service.
+
+Four regression tests pass. Arabic home, family preview, released family explanation, learning chapters, English restoration and French home verified with the real service; no browser errors or Arabic phone overflow. Shared menus, glossary, SVG charts, report preview and evidence drawer use the same observed page text. Downloaded PDF generation remains English and is outside this page-content correction; Hindi and Russian were not browser-tested.
+
 ## Newborn sequencing, full ClinVar comparison and carrier cross-linking
 - [x] Replace the 100-record input ranking with a real exact-coordinate and allele search of all 18,900 saved four-gene ClinVar records; export the computed result without live scraping.
 - [x] Add public/simulated multi-variant VCF processing, a truthful checking animation and clear limits for whole-genome files.
